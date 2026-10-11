@@ -1,0 +1,56 @@
+{
+  "question": "How many glyph codes does the Korean script need, and how many can this ROM give?",
+  "demand": {
+    "method": "Heaps fitted on a finished comparable translation rather than on this one.  Fitting on EXE3's own first 503 strings projects 2,007 syllables, but running the same fit on EXE2's first 503 projects 2,117 against an actual 1,138 -- it over-projects 1.86x, because the strings translated first are the most frequent and so the shortest.  EXE2's full curve is the usable estimator.",
+    "exe2_actual": {
+      "distinct_strings": 7333,
+      "syllables": 1138
+    },
+    "exe2_fit": "V = 269.65 * N^0.164  (predicts 1,165 at its own 7,333)",
+    "exe3_projection": 1351,
+    "caveat": "a floor: EXE3's strings are longer on average"
+  },
+  "lead_bytes": {
+    "constraint": "a lead has to satisfy two things at once, and the two nearly exclude each other",
+    "must_be_unused_by_the_archives": "otherwise untranslated Japanese encodes to a lead and the renderer desynchronises",
+    "must_not_be_a_chip_name_code": "otherwise a name holding that syllable is read as a lead and drawn as the marker",
+    "candidates": {
+      "0x46": "chi-dakuten",
+      "0x79": "multiply",
+      "0x7A": "equals",
+      "0xC5": "wi",
+      "0xC6": "we",
+      "0xD4": "di"
+    },
+    "count": 6,
+    "defect_this_found": "0xC5 and 0xC6 were already leads while the chip inventory still had them carrying two syllables, so the two names holding those syllables drew wrong",
+    "cost": "the chip-name syllable budget drops from 175 to 171"
+  },
+  "dispatch": {
+    "was": "range tests.  The blitter's dispatch is 60 bytes with 2 to spare, so a third lead would not have fitted",
+    "now": "a 256-byte table indexed by the byte; 0xFF means not a lead.  The lookup is smaller than even two range tests and does not grow when leads are added, so the lead set is data",
+    "sites": [
+      "main text loop dispatch and handler",
+      "advance-only loop dispatch and tail",
+      "overlay glyph blitter",
+      "overlay tilemap writer"
+    ],
+    "base_correction": "the old blitter put 0 or 1 in the delta register and folded delta_low into the substituted bank base.  The table hands over the whole delta, so the base is plain bank A now -- folding it in again counted it twice",
+    "capacity": {
+      "leads": 8,
+      "new_codes": 1536,
+      "bank_records": 1536
+    },
+    "regression": "NO_BEHAVIOURAL_DIFFERENCE: strict regions 0 bytes, IWRAM outside the mask 0, non-timing state 0, and 1,638 bytes inside the declared copied-code ranges, which is the patch present in the running image"
+  },
+  "chip_name_relocation": {
+    "symptom": "every chip name drew as Japanese katakana in Hangul glyphs",
+    "cause": "TextPet repacks with the patched table, where a symbol moved onto a lead -- the long vowel mark, in almost every katakana chip name -- is two bytes instead of one.  It writes the archive to a new place and leaves the old bytes behind, so the ROM holds the table twice, once per encoding.  The builder encoded with the pristine table, found only the stale copy, and patched that",
+    "fix": "search under both tables and write every copy; the game reads the repacked one at 0x8002F8, the dead one is at 0x7059F8",
+    "verified": [
+      "캐논",
+      "샷건",
+      "에어슛1"
+    ]
+  }
+}

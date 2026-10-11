@@ -1,0 +1,47 @@
+{
+  "scope": "resumed from a supplied savestate, then normal controller input only; no RAM written",
+  "load_state": "D:\\Games\\Kor Patch\\CLude\\록맨 에그제 3\\analysis\\runtime\\white_ko_battle_user.mss",
+  "load_state_sha256": "8741bf158d9815fd5e8bed056ed045dd01292b34c0e60b651e4964c242fa3718",
+  "rom_path": "D:\\Games\\KPatch\\CLude\\exe3\\runtime\\white_ko_fixed.gba",
+  "rom_sha256": "948a7343ada5990cb9ef8afdad15e2d09d01df604de688ec902078d76c152c80",
+  "emulator_path": "C:\\Users\\blari\\AppData\\Local\\emucap\\mesen2\\47801\\portable\\Mesen.exe",
+  "emulator_sha256": "af60a18859e3253f09c8fd32f6b1c04637efbd98780f1427dd94d4629474f640",
+  "audio_enabled": false,
+  "probe": "none",
+  "font_base": "0x867A978",
+  "font_end": "0x8682978",
+  "capture_pc": "0x0",
+  "trace_pc": [],
+  "trace_arg": "",
+  "watch_start": "0x0",
+  "watch_end": "0x0",
+  "command": [
+    "C:\\Users\\blari\\AppData\\Local\\emucap\\mesen2\\47801\\portable\\Mesen.exe",
+    "--testRunner",
+    "--noAudio",
+    "--enableStdout",
+    "--timeout=300",
+    "C:\\Users\\Public\\Documents\\ESTsoft\\CreatorTemp\\exe3-mesen-mkuz3dob\\segment.lua",
+    "D:\\Games\\KPatch\\CLude\\exe3\\runtime\\white_ko_fixed.gba"
+  ],
+  "actions": "none:1:30,right:6:20,right:6:20,right:6:20,right:6:20,right:6:20,none:1:40",
+  "total_frames": 202,
+  "return_code": 0,
+  "actions_total": 7,
+  "capture_steps": [
+    7
+  ],
+  "steps_expected": 1,
+  "steps_captured": 1,
+  "complete": true,
+  "artifacts": {
+    "checkpoint.mss": "1ce45b7313179f99f524c2f6bb5bafa16d231b0b7be443d6e7fc68c296b86907",
+    "complete.txt": "c17edaae86e4016a583e098582f6dbf3eccade8ef83747df9ba617ded9d31309",
+    "load.mss": "8741bf158d9815fd5e8bed056ed045dd01292b34c0e60b651e4964c242fa3718",
+    "segment.lua": "947a2fda7025404a01570b296b50f38d55865f7312f08abda515616f7ef51000",
+    "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout.txt": "11717cea5096b4f554d5f231eb0ee25f35950855a8f44666bcc8f94a453aadb4",
+    "step_007.json": "436091920f8f6e9ca94a895035e7aa6adfe3beab6b63a7e0747ca5f3eeb2d880",
+    "step_007.png": "db6ce906a4f4d95daafb6c29c10a1e4e5151d7e5a0a5b07e56c0d5a0b810fcd8"
+  }
+}

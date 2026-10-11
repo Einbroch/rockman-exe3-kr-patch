@@ -1,0 +1,47 @@
+{
+  "scope": "normal controller input only; no RAM or progress injection",
+  "rom_path": "D:\\Games\\Kor Patch\\CLude\\록맨 에그제 3\\poc\\output\\exe3_white_decoronly.gba",
+  "rom_sha256": "d3651b8a6ebe163d0077af28430010ce5652c7f58be3d0d0395075f0064977e8",
+  "emulator_path": "C:\\Users\\blari\\AppData\\Local\\emucap\\mesen2\\47801\\portable\\Mesen.exe",
+  "emulator_sha256": "af60a18859e3253f09c8fd32f6b1c04637efbd98780f1427dd94d4629474f640",
+  "audio_enabled": false,
+  "probe": "none",
+  "font_base": "0x867A978",
+  "font_end": "0x8682978",
+  "capture_pc": "0x0",
+  "trace_pc": [],
+  "trace_arg": "",
+  "watch_start": "0x0",
+  "watch_end": "0x0",
+  "command": [
+    "C:\\Users\\blari\\AppData\\Local\\emucap\\mesen2\\47801\\portable\\Mesen.exe",
+    "--testRunner",
+    "--noAudio",
+    "--enableStdout",
+    "--timeout=600",
+    "C:\\Users\\Public\\Documents\\ESTsoft\\CreatorTemp\\exe3-mesen-_imb9j26\\segment.lua",
+    "D:\\Games\\Kor Patch\\CLude\\록맨 에그제 3\\poc\\output\\exe3_white_decoronly.gba"
+  ],
+  "actions": "none:1:300,none:1:300,start:6:120,start:6:180,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,start:8:120,b:6:60,start:8:150,a:6:150,b:6:130,down:6:70,down:6:70,a:6:150,b:6:130,down:6:70,a:6:150,b:6:130,b:6:130,none:1:120",
+  "total_frames": 5179,
+  "return_code": 0,
+  "actions_total": 40,
+  "capture_steps": [
+    30,
+    40
+  ],
+  "steps_expected": 2,
+  "steps_captured": 2,
+  "complete": true,
+  "artifacts": {
+    "checkpoint.mss": "ec7130a2fe8aceefd61850ef5effb26b5153d45ebcd165664ce26a97b527f562",
+    "complete.txt": "d554f1a19f5ac3d3144ca19b16bf4051bd6451545fdcb290be87c20e62903a76",
+    "segment.lua": "1e602f3f2dce3e1dfdc480b25ac51f4129ec4d11d16ff5ef9e5de51963d12ca3",
+    "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout.txt": "d8952bffc9dc1a720db80c1c0caeaa10c3025281993dbbe9ba7b9841c8350752",
+    "step_030.json": "3cc0f57448baa2b23546ad4062f4d31b579b02ed766b1bd6777d8d1e2e7a963e",
+    "step_030.png": "21e2c4637e0f2ed5ec50cc2255c97fddc6da26e4a05324da58839c00a6c89ed2",
+    "step_040.json": "d0ff77c4d65df6f7cc825b00d0eb2295db2b5eb98fcca67f3244989ff4ba183c",
+    "step_040.png": "7c154a6d43a40dcb7e454c3982a7a9d1815a4efd1be98601a8ca90d483673740"
+  }
+}

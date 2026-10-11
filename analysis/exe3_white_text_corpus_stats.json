@@ -1,0 +1,191 @@
+{
+  "tpl_dir": "C:\\Users\\blari\\AppData\\Local\\Temp\\claude\\D--Games-Kor-Patch-CLude\\3f9c584b-0b39-4e74-bfd0-09583094224d\\scratchpad\\tpl_white",
+  "archives": 498,
+  "archives_without_japanese": 5,
+  "scripts_total": 15021,
+  "script_languages": {
+    "mmbn3s": 2228,
+    "mmbn3": 12793
+  },
+  "strings_total": 56450,
+  "string_chars_total": 642498,
+  "japanese_chars_total": 458641,
+  "unique_nontrivial_strings": 18005,
+  "largest_archives": [
+    {
+      "archive": "73E890",
+      "scripts": 143,
+      "strings": 849,
+      "chars": 10734,
+      "japanese_chars": 7997
+    },
+    {
+      "archive": "73C520",
+      "scripts": 154,
+      "strings": 815,
+      "chars": 10420,
+      "japanese_chars": 7743
+    },
+    {
+      "archive": "7EC238",
+      "scripts": 193,
+      "strings": 747,
+      "chars": 8954,
+      "japanese_chars": 6868
+    },
+    {
+      "archive": "74777C",
+      "scripts": 149,
+      "strings": 695,
+      "chars": 9049,
+      "japanese_chars": 6594
+    },
+    {
+      "archive": "72BD80",
+      "scripts": 138,
+      "strings": 736,
+      "chars": 8815,
+      "japanese_chars": 6385
+    },
+    {
+      "archive": "729E4C",
+      "scripts": 150,
+      "strings": 733,
+      "chars": 8632,
+      "japanese_chars": 6261
+    },
+    {
+      "archive": "738EA0",
+      "scripts": 84,
+      "strings": 679,
+      "chars": 8349,
+      "japanese_chars": 6114
+    },
+    {
+      "archive": "7618F4",
+      "scripts": 116,
+      "strings": 691,
+      "chars": 8409,
+      "japanese_chars": 5821
+    },
+    {
+      "archive": "7065EC",
+      "scripts": 256,
+      "strings": 768,
+      "chars": 7672,
+      "japanese_chars": 5364
+    },
+    {
+      "archive": "749848",
+      "scripts": 116,
+      "strings": 573,
+      "chars": 7343,
+      "japanese_chars": 5300
+    },
+    {
+      "archive": "76596C",
+      "scripts": 96,
+      "strings": 577,
+      "chars": 7085,
+      "japanese_chars": 5162
+    },
+    {
+      "archive": "737848",
+      "scripts": 101,
+      "strings": 499,
+      "chars": 6381,
+      "japanese_chars": 4726
+    },
+    {
+      "archive": "7E4838",
+      "scripts": 65,
+      "strings": 488,
+      "chars": 6279,
+      "japanese_chars": 4574
+    },
+    {
+      "archive": "79BC44",
+      "scripts": 122,
+      "strings": 604,
+      "chars": 6176,
+      "japanese_chars": 4538
+    },
+    {
+      "archive": "76B098",
+      "scripts": 76,
+      "strings": 507,
+      "chars": 6228,
+      "japanese_chars": 4488
+    },
+    {
+      "archive": "74498C",
+      "scripts": 102,
+      "strings": 461,
+      "chars": 6070,
+      "japanese_chars": 4397
+    },
+    {
+      "archive": "75E388",
+      "scripts": 102,
+      "strings": 572,
+      "chars": 6161,
+      "japanese_chars": 4256
+    },
+    {
+      "archive": "76447C",
+      "scripts": 87,
+      "strings": 489,
+      "chars": 5909,
+      "japanese_chars": 4226
+    },
+    {
+      "archive": "768A24",
+      "scripts": 78,
+      "strings": 446,
+      "chars": 5677,
+      "japanese_chars": 4131
+    },
+    {
+      "archive": "7222F0",
+      "scripts": 144,
+      "strings": 435,
+      "chars": 5831,
+      "japanese_chars": 4124
+    },
+    {
+      "archive": "7143D0",
+      "scripts": 147,
+      "strings": 423,
+      "chars": 5722,
+      "japanese_chars": 4092
+    },
+    {
+      "archive": "71FD14",
+      "scripts": 141,
+      "strings": 415,
+      "chars": 5593,
+      "japanese_chars": 4029
+    },
+    {
+      "archive": "716320",
+      "scripts": 140,
+      "strings": 398,
+      "chars": 5564,
+      "japanese_chars": 3996
+    },
+    {
+      "archive": "7EF31C",
+      "scripts": 48,
+      "strings": 449,
+      "chars": 5452,
+      "japanese_chars": 3948
+    },
+    {
+      "archive": "74CFC8",
+      "scripts": 47,
+      "strings": 555,
+      "chars": 5591,
+      "japanese_chars": 3857
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "japanese_names": 256,
+  "translated": 256,
+  "untranslated": 0,
+  "names_not_in_the_archive": [],
+  "distinct_hangul_syllables": 175,
+  "reserved_literal_codes": 44,
+  "literals_outside_the_reserved_set": [],
+  "codes_needed": 219,
+  "codes_available": 224,
+  "headroom": 5,
+  "names_too_long": [],
+  "verdict": "FITS",
+  "note": "the tilemap writer emits tile 576 + index*2 into a 10-bit field, so index 223 is the last one it can draw"
+}

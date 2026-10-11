@@ -1,0 +1,23 @@
+{
+  "purpose": "title menu words redrawn in Korean",
+  "blob": "0x7F9ABC",
+  "was": 1893,
+  "now": 1872,
+  "font": "Galmuri11 (SIL OFL)",
+  "words": [
+    {
+      "japanese": "はじめから",
+      "korean": "처음부터",
+      "first_obj_tile": 63,
+      "text_px": 47,
+      "canvas_px": 80
+    },
+    {
+      "japanese": "つづきから",
+      "korean": "이어하기",
+      "first_obj_tile": 83,
+      "text_px": 47,
+      "canvas_px": 80
+    }
+  ]
+}

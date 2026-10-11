@@ -1,0 +1,17 @@
+{
+  "purpose": "ROCKMAN panel heading, redrawn Korean",
+  "copies": [
+    "0x7C714C"
+  ],
+  "tiles": [
+    223,
+    224,
+    225,
+    226,
+    227,
+    228
+  ],
+  "font": "Galmuri7 (SIL OFL)",
+  "japanese": "ロックバスター",
+  "korean": "록버스터"
+}

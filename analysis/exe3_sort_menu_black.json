@@ -1,0 +1,52 @@
+{
+  "purpose": "FOLDER EDIT sort menu redrawn in Korean",
+  "sheet": "0x7D8128",
+  "tilemap": "0x7E2028",
+  "font": "Galmuri9 (SIL OFL)",
+  "tiles_used": 38,
+  "tiles_available": 39,
+  "items": [
+    {
+      "japanese": "アイウエオ",
+      "korean": "이름",
+      "text_px": 19,
+      "room_px": 40,
+      "tiles": 6
+    },
+    {
+      "japanese": "コード",
+      "korean": "코드",
+      "text_px": 19,
+      "room_px": 40,
+      "tiles": 6
+    },
+    {
+      "japanese": "攻撃力",
+      "korean": "공격력",
+      "text_px": 29,
+      "room_px": 40,
+      "tiles": 8
+    },
+    {
+      "japanese": "属性",
+      "korean": "속성",
+      "text_px": 19,
+      "room_px": 40,
+      "tiles": 6
+    },
+    {
+      "japanese": "枚数",
+      "korean": "개수",
+      "text_px": 19,
+      "room_px": 40,
+      "tiles": 6
+    },
+    {
+      "japanese": "チップ容量",
+      "korean": "용량",
+      "text_px": 19,
+      "room_px": 40,
+      "tiles": 6
+    }
+  ]
+}

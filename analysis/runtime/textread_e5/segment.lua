@@ -1,0 +1,118 @@
+
+local root="C:/Users/Public/Documents/ESTsoft/CreatorTemp/exe3-mesen-go51o1lu"
+local actions={{start=0,release=1,finish=301,keys={}},{start=301,release=302,finish=602,keys={}},{start=602,release=608,finish=728,keys={"start"}},{start=728,release=734,finish=914,keys={"start"}},{start=914,release=920,finish=1070,keys={"a"}}}
+local total=1070
+local frame=0
+local final=false
+local function write(name,data)
+ local f=assert(io.open(root..'/'..name,'wb'));f:write(data);f:close()
+end
+local fontHits={}
+local fontTotal=0
+local fontFirst={}
+local FONT_BASE=141011328
+local FONT_END=141044096
+local PROBE="textread"
+local WATCH_START=142023470
+local WATCH_END=142023471
+if PROBE=='fontread' then
+ emu.addMemoryCallback(function(address)
+  local idx=math.floor((address-FONT_BASE)/64)
+  fontHits[idx]=(fontHits[idx] or 0)+1
+  if fontFirst[idx]==nil then fontFirst[idx]=frame end
+  fontTotal=fontTotal+1
+ end,emu.callbackType.read,FONT_BASE,FONT_END-1)
+end
+local pcHits={}
+local pcValue={}
+local pcAddr={}
+local pcTotal=0
+if PROBE=='textread' then
+ emu.addMemoryCallback(function(address,value)
+  local pc=emu.getState()['cpu.r15']
+  local key=string.format('%08X',pc)
+  pcHits[key]=(pcHits[key] or 0)+1
+  pcTotal=pcTotal+1
+  if pcValue[key]==nil then
+   pcValue[key]=value or -1
+   pcAddr[key]=address
+  end
+ end,emu.callbackType.read,WATCH_START,WATCH_END)
+end
+local function dumpPc(name)
+ local parts={}
+ for key,count in pairs(pcHits) do
+  parts[#parts+1]=string.format('{"pc":"0x%s","reads":%d,"first_value":%d,"first_address":%d}',
+    key,count,pcValue[key],pcAddr[key])
+ end
+ write(name,string.format('{"total_reads":%d,"watch_start":%d,"watch_end":%d,"sites":[%s]}',
+   pcTotal,WATCH_START,WATCH_END,table.concat(parts,',')))
+end
+local function dumpRam(name)
+ local function region(kind,size)
+  local mt=emu.memType[kind]
+  if mt==nil then return end
+  local data={}
+  for i=0,size-1 do data[#data+1]=string.char(emu.read(i,mt)) end
+  write(name..'_'..kind..'.bin',table.concat(data))
+ end
+ region('gbaWorkRam',0x8000)
+ region('gbaExtWorkRam',0x40000)
+end
+local function dumpFont(name)
+ local parts={}
+ for idx,count in pairs(fontHits) do
+  parts[#parts+1]=string.format('{"index":%d,"reads":%d,"first_frame":%d}',idx,count,fontFirst[idx])
+ end
+ write(name,string.format('{"total_reads":%d,"records":[%s]}',fontTotal,table.concat(parts,',')))
+end
+local function capture(name)
+ write(name..'.png',emu.takeScreenshot())
+ local cpu=emu.getState()
+ write(name..'.json',string.format('{"frame":%d,"pc":%d}',frame,cpu['cpu.r15']))
+ if PROBE=='fontread' then dumpFont(name..'_fontread.json') end
+ if PROBE=='ramdump' then dumpRam(name) end
+ if PROBE=='textread' then dumpPc(name..'_textread.json') end
+end
+if PROBE=='ramdump' then
+ local names={}
+ for k,v in pairs(emu.memType) do names[#names+1]=string.format('"%s":%d',k,v) end
+ write('memtypes.json','{'..table.concat(names,',')..'}')
+end
+local function onceExec(fn)
+ local id
+ id=emu.addMemoryCallback(function()
+  emu.removeMemoryCallback(id,emu.callbackType.exec,0,0x0fffffff)
+  fn()
+ end,emu.callbackType.exec,0,0x0fffffff)
+end
+emu.addEventCallback(function()
+ local keys={a=false,b=false,l=false,r=false,start=false,select=false,
+             up=false,down=false,left=false,right=false}
+ if not final then
+  for _,act in ipairs(actions) do
+   if frame>=act.start and frame<act.release then
+    for _,k in ipairs(act.keys) do keys[k]=true end
+   end
+  end
+ end
+ emu.setInput(keys,0)
+end,emu.eventType.inputPolled)
+emu.addEventCallback(function()
+ if final then return end
+ frame=frame+1
+ for i,act in ipairs(actions) do
+  if frame==act.finish then capture(string.format('step_%03d',i)) end
+ end
+ if frame>=total then
+  final=true
+  onceExec(function()
+   if PROBE=='fontread' then dumpFont('fontread_final.json') end
+   if PROBE=='textread' then dumpPc('textread_final.json') end
+   if PROBE=='ramdump' then dumpRam('final') end
+   write('checkpoint.mss',emu.createSavestate())
+   write('complete.txt',tostring(frame))
+   emu.stop(0)
+  end)
+ end
+end,emu.eventType.endFrame)

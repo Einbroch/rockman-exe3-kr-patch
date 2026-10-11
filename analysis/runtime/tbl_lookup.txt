@@ -1,0 +1,4 @@
+Ҵ U+5E74 code=E5B3  two-byte lead E5 trail B3  predicted record index=408 (0x198)
+Traceback (most recent call last):
+  File "<stdin>", line 18, in <module>
+UnicodeEncodeError: 'cp949' codec can't encode character '\u30fb' in position 0: illegal multibyte sequence

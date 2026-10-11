@@ -1,0 +1,72 @@
+{
+  "purpose": "baked UI labels redrawn in Korean",
+  "font": "Galmuri7 (SIL OFL)",
+  "labels": [
+    {
+      "what": "ROCKMAN panel heading",
+      "japanese": "ロックバスター",
+      "korean": "록버스터",
+      "tiles": [
+        223,
+        224,
+        225,
+        226,
+        227,
+        228
+      ],
+      "copies": [
+        "0x7C7518"
+      ],
+      "text_px": 31,
+      "room_px": 48
+    },
+    {
+      "what": "ROCKMAN status page 2, left tab",
+      "japanese": "フォルダ",
+      "korean": "폴더",
+      "tiles": [
+        234,
+        235,
+        236,
+        237
+      ],
+      "copies": [
+        "0x7C7518"
+      ],
+      "text_px": 15,
+      "room_px": 32
+    },
+    {
+      "what": "ROCKMAN status page 2, right tab",
+      "japanese": "プログラム",
+      "korean": "프로그램",
+      "tiles": [
+        238,
+        239,
+        240,
+        241
+      ],
+      "copies": [
+        "0x7C7518"
+      ],
+      "text_px": 31,
+      "room_px": 32
+    },
+    {
+      "what": "P.A. library counter (OBJ tiles, found through OAM)",
+      "japanese": "パターン",
+      "korean": "패턴",
+      "tiles": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "copies": [
+        "0x7DDF48"
+      ],
+      "text_px": 15,
+      "room_px": 32
+    }
+  ]
+}

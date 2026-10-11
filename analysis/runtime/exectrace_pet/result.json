@@ -1,0 +1,53 @@
+{
+  "scope": "normal controller input only; no RAM or progress injection",
+  "rom_path": "D:\\Games\\Kor Patch\\CLude\\록맨 에그제 3\\Battle Network Rockman EXE 3 (Japan) (Rev 1).gba",
+  "rom_sha256": "416aa3d4be363fa3032343c754c924c4d367735dafb5b9158bb2ec234458d2f4",
+  "emulator_path": "C:\\Users\\blari\\AppData\\Local\\emucap\\mesen2\\47801\\portable\\Mesen.exe",
+  "emulator_sha256": "af60a18859e3253f09c8fd32f6b1c04637efbd98780f1427dd94d4629474f640",
+  "audio_enabled": false,
+  "probe": "exectrace",
+  "font_base": "0x867A978",
+  "font_end": "0x8682978",
+  "capture_pc": "0x0",
+  "trace_pc": [
+    "0x8026A1E",
+    "0x8236670",
+    "0x82366A6",
+    "0x8237174",
+    "0x823718E",
+    "0x823757C",
+    "0x8237596"
+  ],
+  "watch_start": "0x0",
+  "watch_end": "0x0",
+  "command": [
+    "C:\\Users\\blari\\AppData\\Local\\emucap\\mesen2\\47801\\portable\\Mesen.exe",
+    "--testRunner",
+    "--noAudio",
+    "--enableStdout",
+    "--timeout=300",
+    "C:\\Users\\Public\\Documents\\ESTsoft\\CreatorTemp\\exe3-mesen-lko3d46i\\segment.lua",
+    "D:\\Games\\Kor Patch\\CLude\\록맨 에그제 3\\Battle Network Rockman EXE 3 (Japan) (Rev 1).gba"
+  ],
+  "actions": "none:1:300,none:1:300,start:6:120,start:6:180,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,start:8:120,b:6:60,start:8:150,a:6:150,b:6:130,down:6:70,down:6:70,a:6:150,b:6:130,down:6:70,a:6:150,b:6:130,b:6:130,none:1:120",
+  "total_frames": 5179,
+  "return_code": 0,
+  "actions_total": 40,
+  "capture_steps": [
+    39
+  ],
+  "steps_expected": 1,
+  "steps_captured": 1,
+  "complete": true,
+  "artifacts": {
+    "checkpoint.mss": "2f3abb5857809b15180ab3b630782e47b7040d807406f73bf499fb9d7ccf11f2",
+    "complete.txt": "d554f1a19f5ac3d3144ca19b16bf4051bd6451545fdcb290be87c20e62903a76",
+    "exectrace_final.json": "d15098f4cdde36af1de59ad6c04a356088f57db0214c3e11e8817538ef7ffd25",
+    "segment.lua": "8db5d57c40bab5b8218bdaefd934575e4c81d67259355044be1396d3cbf41c73",
+    "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout.txt": "83e9c4e2ac070517c608f188f9500f75c1274786b48efeb857775c739b944a23",
+    "step_039.json": "67b02ed485e6737bb1da49977fa2063b01d7375f4e56b51485b572adf68b945b",
+    "step_039.png": "cb14860084cb9a4151523173468d7906ff41b57ee208613f36f8e14f81af5e39",
+    "step_039_exectrace.json": "d15098f4cdde36af1de59ad6c04a356088f57db0214c3e11e8817538ef7ffd25"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "question": "Which archives does the tilemap writer draw, and what does that cost?",
+  "measurement": {
+    "how": "Searched the ROM for literals pointing at each chip archive.  The two name archives are referenced at consecutive words in every pool that mentions them -- neighbours in one pointer table.  The code at 0x08033992 picks between them with the chip id's high byte (lsrs r7,r1,#8; lsls r7,#2; ldr r0,[r0,r7]) and both go to the same bl 0x08033A1C, whose literal is 0x03007475: the tilemap writer's IWRAM address with the Thumb bit.",
+    "verdict": "both name archives need low codes; the description archive does not"
+  },
+  "archives": {
+    "7057F8": {
+      "what": "chip names 1..256",
+      "drawn_by": "tilemap writer",
+      "needs": "low codes"
+    },
+    "706174": {
+      "what": "Navi and Giga chip names, 114 distinct + empty slots",
+      "drawn_by": "tilemap writer",
+      "needs": "low codes"
+    },
+    "7065EC": {
+      "what": "chip descriptions, 171 distinct",
+      "drawn_by": "the blitter -- proved on screen: the description reads 앞쪽 적 1체를 / 공격하는 / 캐논포 and none of those syllables are in the low inventory, so they came through lead codes",
+      "needs": "lead codes, width 10"
+    }
+  },
+  "cost": {
+    "budget": "224 codes = 47 reserved + 6 leads + 171 syllables",
+    "needed_for_the_extra_114": 25,
+    "resolution": "11 of the 256 respelled so their one distinctive syllable frees a code, and the extra names spend syllables only where a boss name would otherwise be wrong",
+    "respelled": [
+      "프로미넌스->프로미네스",
+      "팔라딘소드->파라딘소드",
+      "흡입->스이코미",
+      "응원가->오우엔카",
+      "스텔스마인->스테루스마인",
+      "포이즌아누비스->포이즌아노비스",
+      "갓스톤->가드스톤",
+      "오지조상->오지조사",
+      "성역->홀리패널",
+      "쇼크웨이브->소크웨이브",
+      "룩->루크"
+    ],
+    "kept_correct": [
+      "드릴맨",
+      "킹맨",
+      "야마토맨",
+      "포르테",
+      "펑크",
+      "세레나데"
+    ],
+    "transliterated_instead": [
+      "델타레이에지->레이에지",
+      "기가카운트봄->G카운트봄",
+      "작전변경->사쿠센체인지",
+      "시카케호주->오브제리턴",
+      "내비리사이클->내비리사이쿠루"
+    ],
+    "result": "370 names, 171 syllables, 0 codes free"
+  },
+  "defect_this_found": {
+    "what": "17 strings from the two name archives had been translated as ordinary text in batches 5 and 7 -- 플레임맨, 드릴맨, 킹맨 and the rest.  TextPet encodes those with lead codes, which the tilemap writer draws as the missing-glyph marker.",
+    "fix": "the gate now rejects any string whose archive is one the tilemap writer draws, rather than testing membership of chip_names_ko.json"
+  },
+  "locator": {
+    "was": "one contiguous run of 256 entries from a byte match",
+    "now": "a layout: the position of every entry, skipping the archive's empty slots (a bare terminator where no chip exists).  706174 has seven of them in a row after entry 56, which is why a straight run found nothing."
+  },
+  "verified_on_screen": [
+    "폴더1",
+    "스탠더드 칩",
+    "캐논",
+    "샷건",
+    "에어슛1",
+    "앞쪽 적 1체를 / 공격하는 / 캐논포"
+  ]
+}

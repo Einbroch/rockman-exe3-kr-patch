@@ -1,0 +1,91 @@
+{
+  "title": "Main-text translation: the groundwork before writing any Korean",
+  "status": "inventory, write-back and the two budgets are established; no Korean written yet",
+  "glyph_budget_correction": {
+    "what_was_believed": "the four-lead codepage gives 1,251 glyph slots",
+    "what_is_true": "1,251 is the count of code points. The records behind them are fewer: the dialogue engine maps index to bank A + index*64, and bank A holds 514 records before bank B starts, so the E6 lead's 256 indices (485..740) only have 29 real records. Actual total 229 + 256 + 29 + 512 = 1,026.",
+    "reference_demand": "EXE2's finished Korean translation used 1,138 distinct syllables",
+    "shortfall": 112,
+    "same_trap_as_bank_b": "addressable is not present",
+    "fix": "relocate bank A as one contiguous 1,253-record bank. Then every lead resolves inside it and delta_low drops from 113 to 2: single byte 0..228, E5 229..484, E6 485..740, C5 741..996, C6 997..1252. The current arrangement - a separate bank parked past the end of the ROM - disappears.",
+    "budget_after_fix": "1,253 records - 44 reserved literals = 1,209 Hangul, against 1,138 demand",
+    "cost": "27 word literals hold bank A's base and 25 of them are loaded pc-relative. Copying rather than moving means any reader missed by the sweep falls back to the original 514-record bank - degraded, not broken.",
+    "when": "not a blocker for translating. Syllable-to-code assignment happens after the text exists, exactly as it did for the chip names; what mattered was proving the capacity can be reached."
+  },
+  "inventory": {
+    "tool": "tools/build_text_inventory.py",
+    "output": "translations/text_inventory.json",
+    "archives": 498,
+    "string_occurrences": 25537,
+    "distinct_strings": 18010,
+    "japanese_chars": 446136,
+    "occurring_once": "16,488 of 18,010 (91.5%)",
+    "batches": "181 of 100, ordered most-repeated first",
+    "coverage": "batch 0 alone covers 17.3% of all occurrences, batch 9 covers 31.4%; after that it is roughly linear",
+    "two_break_forms": "a string breaks lines either as a triple-quoted block with real newlines or with a literal \n escape inside a single-line literal. 11,948 strings use the escape. Anything that measures or rewrites lines has to split on both - measuring on newlines alone reported a 63-char line that is really three lines of about 20."
+  },
+  "typesetting_contract": {
+    "measured_over": "35,535 lines after splitting on both break forms",
+    "max_line": 34,
+    "lines_longer_than_20_chars": 168,
+    "share_longer_than_20": "0.47%",
+    "lines_per_string": {
+      "1": 5637,
+      "2": 7228,
+      "3": 5138,
+      "4": 7
+    },
+    "contract": "20 characters per line and 3 lines covers 99.5% of the original. A Korean syllable is one code and one 8-pixel glyph, the same as a Japanese one, so the character budget carries over directly.",
+    "measured_on_screen": {
+      "method": "the opening narration was replaced with digit rulers of 24, 27 and 30 characters, three lines in one box, separated by the same escape the script itself uses. Whichever line runs past the frame gives the width without counting glyphs off a screenshot.",
+      "build": "poc/output/exe3_white_ruler.gba, tools/build_codepage_expansion.py --ruler 24,27,30",
+      "shot": "analysis/runtime/zoom_ruler2.png",
+      "result": "all three rulers ran off the right edge. The text origin is x=65 and the box's inner frame is x=235, so 170 px = 21.25 cells: the dialogue box holds 21 characters per line.",
+      "agrees_with_the_corpus": "99.5% of the original's 35,535 lines are 20 characters or fewer, which is the writers' own margin against a 21-character box",
+      "the_34_character_lines": "the corpus maximum of 34 cannot be this box. Those lines belong to text the glyph blitter draws into its own buffer - chip descriptions and the like - which is a different width and was not measured here.",
+      "contract": "20 characters per line, 3 lines, for anything in the dialogue box"
+    }
+  },
+  "write_back": {
+    "tool": "tools/apply_translations.py",
+    "keyed_by": "the Japanese string, so one translation lands on every occurrence at once - which also means a mistake propagates",
+    "guard": "after writing, the tree is re-parsed and every translated string must be found in it, or the run fails",
+    "batch_format": "translations/text/batch_NNN.json, inventory id -> Korean"
+  },
+  "next": [
+    "the encoder: assign the dialogue's syllables to codes and emit a TextPet table that maps Korean to them - this is what an on-screen proof needs",
+    "expand bank A to 1,253 records once the syllable count passes 514",
+    "continue batch by batch; batch 1 onward",
+    "measure the blitter's own text width before translating chip descriptions or e-mail"
+  ],
+  "batch_0": {
+    "status": "translated, gated and written back; not yet on screen",
+    "file": "translations/text/batch_000.json",
+    "strings": 100,
+    "occurrence_coverage": "4,422 of 25,854 = 17.10%",
+    "distinct_syllables": 208,
+    "already_in_the_chip_inventory": 76,
+    "new_to_the_dialogue": 132,
+    "fits_without_expanding_bank_a": true,
+    "glossary": "names follow EXE2's finished glossary so the series stays consistent: 록맨, 넷토, 메일, 데카오, 제니, 배틀칩, 미스터리 데이터, 강화 프로그램, 레귤러 메모리, 서브칩, 칩 데이터",
+    "particle_problem": "many strings are fragments that wrap an item name - ロックマンは、/ バトルチップ「 ... 」/ をゲットした!! - so the Korean object particle would have to agree with a noun the fragment cannot see. Written as 획득!! instead, which is a noun phrase and needs no particle.",
+    "comma": "the table has no ASCII comma, so Korean commas are written with the table's own 、 and its glyph gets redrawn later. The batch gate rejects any character with no code, which is how this was caught rather than discovered at build time."
+  },
+  "gate": {
+    "tool": "tools/check_translation_batch.py",
+    "checks": [
+      "every character has a code in the table, or is Hangul",
+      "no line over 20 characters",
+      "no more than 3 lines",
+      "the line-break form matches the one the Japanese used"
+    ],
+    "batch_0_result": "100 entries, 0 problems"
+  },
+  "write_back_result": {
+    "tool": "tools/apply_translations.py",
+    "tree": "analysis/tpl_ko_white",
+    "ids": "100 of 18,010",
+    "occurrences": "4,422 of 25,854 (17.10%)",
+    "readback": "every translated string found in the written tree"
+  }
+}

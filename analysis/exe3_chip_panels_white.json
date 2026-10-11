@@ -1,0 +1,55 @@
+{
+  "purpose": "battle custom screen message panels, redrawn Korean",
+  "font": "Galmuri9 (SIL OFL)",
+  "panels": [
+    {
+      "panel": "no_data",
+      "variant": "white",
+      "base": "0x6BE338",
+      "english_kept": "NO DATA SELECTED",
+      "japanese": [
+        "チップが",
+        "えらばれて",
+        "いません"
+      ],
+      "korean": [
+        "칩이",
+        "선택되지",
+        "않았습니다"
+      ],
+      "widest_line_px": 45
+    },
+    {
+      "panel": "transmission",
+      "variant": "white",
+      "base": "0x6BCDD8",
+      "english_kept": "CHIP DATA TRANSMISSION",
+      "japanese": [
+        "チップデータを",
+        "送信します"
+      ],
+      "korean": [
+        "칩 데이터를",
+        "전송합니다"
+      ],
+      "widest_line_px": 49
+    },
+    {
+      "panel": "additional",
+      "variant": "white",
+      "base": "0x6B76B8",
+      "english_kept": "ADDITIONAL CHIP DATA",
+      "japanese": [
+        "えらんだチップをすてて",
+        "そのまいすうぶん",
+        "フォルダオープン!!"
+      ],
+      "korean": [
+        "고른 칩을",
+        "버린 수만큼",
+        "폴더 오픈!!"
+      ],
+      "widest_line_px": 49
+    }
+  ]
+}

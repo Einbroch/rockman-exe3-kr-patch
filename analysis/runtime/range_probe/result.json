@@ -1,0 +1,43 @@
+{
+  "scope": "normal controller input only; no RAM or progress injection",
+  "rom_path": "D:\\Games\\KPatch\\CLude\\exe3\\runtime\\rangeprobe.gba",
+  "rom_sha256": "10f9bdb20b78cf15407e29ce0d16033e2326236ad64ad7756363458c485890eb",
+  "emulator_path": "C:\\Users\\blari\\AppData\\Local\\emucap\\mesen2\\47801\\portable\\Mesen.exe",
+  "emulator_sha256": "af60a18859e3253f09c8fd32f6b1c04637efbd98780f1427dd94d4629474f640",
+  "audio_enabled": false,
+  "probe": "none",
+  "font_base": "0x867A980",
+  "font_end": "0x8682980",
+  "command": [
+    "C:\\Users\\blari\\AppData\\Local\\emucap\\mesen2\\47801\\portable\\Mesen.exe",
+    "--testRunner",
+    "--noAudio",
+    "--enableStdout",
+    "--timeout=180",
+    "C:\\Users\\Public\\Documents\\ESTsoft\\CreatorTemp\\exe3-mesen-4ea9m9yr\\segment.lua",
+    "D:\\Games\\KPatch\\CLude\\exe3\\runtime\\rangeprobe.gba"
+  ],
+  "actions": "none:1:300,none:1:300,start:6:120,start:6:180,a:6:150",
+  "total_frames": 1070,
+  "return_code": 0,
+  "steps_expected": 5,
+  "steps_captured": 5,
+  "complete": true,
+  "artifacts": {
+    "checkpoint.mss": "861b7b8090e1b4b64554c4e383f4d2a5e022d44a31ecdfbc59d5c2dec3badea1",
+    "complete.txt": "d0f451801443fa1478e1cf080e8d63dead650c9712b2631edf7e1658a98967d9",
+    "segment.lua": "e8e9804867612fcef88f4926b3fb3e7d5b76ea9c77f865b333bd8724fd877217",
+    "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout.txt": "8b7429bc47fdeaaf75789c89b9593feef98c2d32bf48ff1c60688134836206e7",
+    "step_001.json": "6e6d0854364202877d0dcf137116ce8f52547122242be66bbc59ec9eaa9b96db",
+    "step_001.png": "c114fa86548909c012561cf4c3e932b69253b5ce9ebcdfa5ecb4ec5d470710f0",
+    "step_002.json": "07150c59bc047b2333582391bf0e259919bf15b24fad7802cb74b17147153fbf",
+    "step_002.png": "b9470193e6676a830c9b32398751f694237c4d3f41fff01f6d0f4a9359798f08",
+    "step_003.json": "c48cda55a1a4989b9a35ef16d5492bd71314991a5e750ae37de16534fb34dd94",
+    "step_003.png": "9141df7d6b3046cc997445099179f0a30243794c972173bc0b02024914df4214",
+    "step_004.json": "6015701703712c25730c8e4cfb991615f34eca4e8cd0496fa0b4e7ac43998022",
+    "step_004.png": "259eec70cfd290709b43701c8fbcb3be26497d9280ea207b77cfff04e8ba2ce1",
+    "step_005.json": "cfa2fb33691b9c789271997e38b98e72839b25aedd76fc62978162a750071fd7",
+    "step_005.png": "af539026914156d40fa5a813122eca8dfed97fb47d17c379a9e9917f7659408a"
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "rom_a": "D:\\Games\\KPatch\\CLude\\exe3\\runtime\\baseline.gba",
+  "rom_a_sha256": "e6f12607cdd97caf127c7c5849b1103187023e206bca7c40343c51d780dfc3ce",
+  "rom_b": "D:\\Games\\KPatch\\CLude\\exe3\\runtime\\markerB.gba",
+  "rom_b_sha256": "9c71cf1335c8091519405a3bea0fdeb1cad40c1462c4812eedc1126e4891baeb",
+  "emulator_sha256": "af60a18859e3253f09c8fd32f6b1c04637efbd98780f1427dd94d4629474f640",
+  "actions": "none:1:300,none:1:300,start:6:120,start:6:180,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,start:8:120,b:6:60,start:8:150,a:6:150,b:6:130,down:6:70,down:6:70,a:6:150,b:6:130,down:6:70,a:6:150,b:6:130,b:6:130,none:1:120",
+  "capture_steps": "26,29,30,34,37,40",
+  "regions": [
+    "gbaIntWorkRam",
+    "gbaExtWorkRam",
+    "gbaVideoRam",
+    "gbaPaletteRam",
+    "gbaSpriteRam"
+  ],
+  "ignored_state_keys": [
+    "ppu.transform[0].latchOriginX",
+    "ppu.transform[0].latchOriginY",
+    "ppu.transform[1].latchOriginX",
+    "ppu.transform[1].latchOriginY"
+  ],
+  "comparison": {
+    "capture_points_a": 7,
+    "capture_points_b": 7,
+    "capture_points_compared": 7,
+    "points_identical": 2,
+    "points_differing": 5,
+    "missing_captures": [],
+    "differences": [
+      {
+        "capture": "final",
+        "regions": [
+          {
+            "region": "gbaVideoRam",
+            "differing_bytes": 889,
+            "ranges": [
+              "0x6C40..0x6C7F",
+              "0x6E40..0x6E7F",
+              "0x8600..0x863F",
+              "0x8680..0x86FF",
+              "0x8880..0x88BF",
+              "0x90C0..0x90FF",
+              "0x9180..0x923F",
+              "0x9540..0x95FF",
+              "0x9940..0x99FF"
+            ],
+            "range_count": 9,
+            "sha_a": "b23ac081a20ac84a",
+            "sha_b": "f7704ea114a91c2b"
+          }
+        ],
+        "state_keys": []
+      },
+      {
+        "capture": "step_030",
+        "regions": [
+          {
+            "region": "gbaExtWorkRam",
+            "differing_bytes": 224,
+            "ranges": [
+              "0x11080..0x110BF",
+              "0x11600..0x1163F",
+              "0x11680..0x116FF"
+            ],
+            "range_count": 3,
+            "sha_a": "2508f6db1661c19d",
+            "sha_b": "d6f9ba2e347377c6"
+          },
+          {
+            "region": "gbaVideoRam",
+            "differing_bytes": 553,
+            "ranges": [
+              "0x5EC0..0x5EFF",
+              "0x6180..0x61BF",
+              "0x64C0..0x64FF",
+              "0x6940..0x697F",
+              "0x6C40..0x6C7F",
+              "0x6E40..0x6E7F",
+              "0x8600..0x863F",
+              "0x8680..0x86FF",
+              "0x8880..0x88BF"
+            ],
+            "range_count": 9,
+            "sha_a": "925f4812d59d979f",
+            "sha_b": "8c580e9b63046cfe"
+          }
+        ],
+        "state_keys": []
+      },
+      {
+        "capture": "step_034",
+        "regions": [
+          {
+            "region": "gbaExtWorkRam",
+            "differing_bytes": 549,
+            "ranges": [
+              "0x140C0..0x140FF",
+              "0x14180..0x1423F",
+              "0x14540..0x145FF",
+              "0x14940..0x149FF"
+            ],
+            "range_count": 4,
+            "sha_a": "4ce152e54c537d82",
+            "sha_b": "176fc48782d81fab"
+          },
+          {
+            "region": "gbaVideoRam",
+            "differing_bytes": 1102,
+            "ranges": [
+              "0x5EC0..0x5EFF",
+              "0x6180..0x61BF",
+              "0x64C0..0x64FF",
+              "0x6940..0x697F",
+              "0x6C40..0x6C7F",
+              "0x6E40..0x6E7F",
+              "0x8600..0x863F",
+              "0x8680..0x86FF",
+              "0x8880..0x88BF",
+              "0x90C0..0x90FF",
+              "0x9180..0x923F",
+              "0x9540..0x95FF"
+            ],
+            "range_count": 13,
+            "sha_a": "1e2f7a10300d22ba",
+            "sha_b": "55de23bec245dd14"
+          }
+        ],
+        "state_keys": []
+      },
+      {
+        "capture": "step_037",
+        "regions": [
+          {
+            "region": "gbaExtWorkRam",
+            "differing_bytes": 108,
+            "ranges": [
+              "0x12CC0..0x12CFF",
+              "0x12DC0..0x12DFF"
+            ],
+            "range_count": 2,
+            "sha_a": "0f81ed9f42f4da47",
+            "sha_b": "4089d5f5519ff438"
+          },
+          {
+            "region": "gbaVideoRam",
+            "differing_bytes": 1210,
+            "ranges": [
+              "0x24C0..0x24FF",
+              "0x25C0..0x25FF",
+              "0x5EC0..0x5EFF",
+              "0x6180..0x61BF",
+              "0x64C0..0x64FF",
+              "0x6940..0x697F",
+              "0x6C40..0x6C7F",
+              "0x6E40..0x6E7F",
+              "0x8600..0x863F",
+              "0x8680..0x86FF",
+              "0x8880..0x88BF",
+              "0x90C0..0x90FF"
+            ],
+            "range_count": 15,
+            "sha_a": "6c4c50017b3ebe6b",
+            "sha_b": "aafd3659ad2968eb"
+          }
+        ],
+        "state_keys": []
+      },
+      {
+        "capture": "step_040",
+        "regions": [
+          {
+            "region": "gbaVideoRam",
+            "differing_bytes": 889,
+            "ranges": [
+              "0x6C40..0x6C7F",
+              "0x6E40..0x6E7F",
+              "0x8600..0x863F",
+              "0x8680..0x86FF",
+              "0x8880..0x88BF",
+              "0x90C0..0x90FF",
+              "0x9180..0x923F",
+              "0x9540..0x95FF",
+              "0x9940..0x99FF"
+            ],
+            "range_count": 9,
+            "sha_a": "b23ac081a20ac84a",
+            "sha_b": "f7704ea114a91c2b"
+          }
+        ],
+        "state_keys": []
+      }
+    ]
+  },
+  "verdict": "DIFFERS"
+}

@@ -1,0 +1,199 @@
+{
+  "rom": "Battle Network Rockman EXE 3 (Japan) (Rev 1).gba",
+  "rom_sha256": "416aa3d4be363fa3032343c754c924c4d367735dafb5b9158bb2ec234458d2f4",
+  "min_size": 2048,
+  "max_size": 196608,
+  "min_top4_coverage": 0.97,
+  "candidates": [
+    {
+      "offset": 6230032,
+      "offset_hex": "0x5F1010",
+      "compressed_size": 857,
+      "decoded_size": 6144,
+      "records_64": 96.0,
+      "records_32": 192.0,
+      "decoded_sha256": "87dd8c2302ab58b82d1b78cb092a8b0548a1c6b74c265fed4ee1be5269f7650c",
+      "distinct_nibbles": 16,
+      "top_nibbles": [
+        [
+          0,
+          9577
+        ],
+        [
+          2,
+          1143
+        ],
+        [
+          12,
+          1040
+        ],
+        [
+          1,
+          247
+        ],
+        [
+          3,
+          27
+        ],
+        [
+          4,
+          27
+        ]
+      ],
+      "top3_coverage": 0.95703,
+      "top4_coverage": 0.97713
+    },
+    {
+      "offset": 6244988,
+      "offset_hex": "0x5F4A7C",
+      "compressed_size": 787,
+      "decoded_size": 6144,
+      "records_64": 96.0,
+      "records_32": 192.0,
+      "decoded_sha256": "fa2a6f2a4c108c28251328898706f067ec33f99e254292848476e087cc02b186",
+      "distinct_nibbles": 16,
+      "top_nibbles": [
+        [
+          0,
+          9728
+        ],
+        [
+          1,
+          1200
+        ],
+        [
+          9,
+          1040
+        ],
+        [
+          2,
+          32
+        ],
+        [
+          3,
+          32
+        ],
+        [
+          4,
+          32
+        ]
+      ],
+      "top3_coverage": 0.97396,
+      "top4_coverage": 0.97656
+    },
+    {
+      "offset": 6246380,
+      "offset_hex": "0x5F4FEC",
+      "compressed_size": 831,
+      "decoded_size": 6144,
+      "records_64": 96.0,
+      "records_32": 192.0,
+      "decoded_sha256": "6655c36849aed209ed333bdcbe585a55990b77524b31c3a0435dd84467d8ba2c",
+      "distinct_nibbles": 16,
+      "top_nibbles": [
+        [
+          0,
+          9558
+        ],
+        [
+          2,
+          1134
+        ],
+        [
+          7,
+          1048
+        ],
+        [
+          1,
+          226
+        ],
+        [
+          3,
+          34
+        ],
+        [
+          4,
+          34
+        ]
+      ],
+      "top3_coverage": 0.9554,
+      "top4_coverage": 0.9738
+    },
+    {
+      "offset": 6252048,
+      "offset_hex": "0x5F6610",
+      "compressed_size": 793,
+      "decoded_size": 6144,
+      "records_64": 96.0,
+      "records_32": 192.0,
+      "decoded_sha256": "12f597d5444acc56edcaa76804b8eea9627d9df3a811339a868096b1450ef4b8",
+      "distinct_nibbles": 16,
+      "top_nibbles": [
+        [
+          0,
+          9664
+        ],
+        [
+          1,
+          1232
+        ],
+        [
+          11,
+          1040
+        ],
+        [
+          2,
+          32
+        ],
+        [
+          3,
+          32
+        ],
+        [
+          7,
+          32
+        ]
+      ],
+      "top3_coverage": 0.97135,
+      "top4_coverage": 0.97396
+    },
+    {
+      "offset": 6253444,
+      "offset_hex": "0x5F6B84",
+      "compressed_size": 812,
+      "decoded_size": 6144,
+      "records_64": 96.0,
+      "records_32": 192.0,
+      "decoded_sha256": "b97f22b01a08fde21a7d9cd0fef77cd78409dd533ef97cb2ce5ce82cf88825a6",
+      "distinct_nibbles": 16,
+      "top_nibbles": [
+        [
+          0,
+          9790
+        ],
+        [
+          1,
+          1194
+        ],
+        [
+          2,
+          1054
+        ],
+        [
+          3,
+          20
+        ],
+        [
+          4,
+          20
+        ],
+        [
+          5,
+          20
+        ]
+      ],
+      "top3_coverage": 0.97965,
+      "top4_coverage": 0.98128
+    }
+  ]
+}

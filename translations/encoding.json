@@ -1,0 +1,7701 @@
+{
+  "reserved": [
+    " ",
+    "*",
+    "+",
+    "/",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    ":",
+    ";",
+    "?",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z",
+    "[V2]",
+    "[V3]",
+    "[V4]",
+    "[V5]"
+  ],
+  "reserved_note": "characters that keep their single-byte code, taken from low_inventory.json so the two tools cannot disagree",
+  "leads": [
+    "0x46",
+    "0x79",
+    "0x7A",
+    "0xC5",
+    "0xC6",
+    "0xD4"
+  ],
+  "capacity": 1536,
+  "strings_read": 17674,
+  "syllables": 1272,
+  "free": 264,
+  "order": "most-used first",
+  "why_not_single_byte": "the low codes still mean katakana to the table and untranslated Japanese has to keep encoding",
+  "why_not_e5_e6": "226 of E5's trails are already defined and bank A ends at index 513, leaving 35 usable slots",
+  "assignment": {
+    "・": {
+      "lead": "0x46",
+      "trail": "0x00",
+      "uses": 13714,
+      "source": "rom"
+    },
+    "!": {
+      "lead": "0x46",
+      "trail": "0x01",
+      "uses": 10434,
+      "source": "rom"
+    },
+    "이": {
+      "lead": "0x46",
+      "trail": "0x02",
+      "uses": 9370,
+      "source": "exe1k"
+    },
+    "、": {
+      "lead": "0x46",
+      "trail": "0x03",
+      "uses": 8361,
+      "source": "rom"
+    },
+    "다": {
+      "lead": "0x46",
+      "trail": "0x04",
+      "uses": 7196,
+      "source": "exe1k"
+    },
+    "는": {
+      "lead": "0x46",
+      "trail": "0x05",
+      "uses": 5729,
+      "source": "exe1k"
+    },
+    "어": {
+      "lead": "0x46",
+      "trail": "0x06",
+      "uses": 4994,
+      "source": "exe1k"
+    },
+    "가": {
+      "lead": "0x46",
+      "trail": "0x07",
+      "uses": 4794,
+      "source": "exe1k"
+    },
+    "지": {
+      "lead": "0x46",
+      "trail": "0x08",
+      "uses": 4226,
+      "source": "exe1k"
+    },
+    "에": {
+      "lead": "0x46",
+      "trail": "0x09",
+      "uses": 4061,
+      "source": "exe1k"
+    },
+    "아": {
+      "lead": "0x46",
+      "trail": "0x0A",
+      "uses": 3963,
+      "source": "exe1k"
+    },
+    "고": {
+      "lead": "0x46",
+      "trail": "0x0B",
+      "uses": 3590,
+      "source": "exe1k"
+    },
+    "하": {
+      "lead": "0x46",
+      "trail": "0x0C",
+      "uses": 3568,
+      "source": "exe1k"
+    },
+    "그": {
+      "lead": "0x46",
+      "trail": "0x0D",
+      "uses": 3352,
+      "source": "exe1k"
+    },
+    "있": {
+      "lead": "0x46",
+      "trail": "0x0E",
+      "uses": 3331,
+      "source": "exe1k"
+    },
+    "니": {
+      "lead": "0x46",
+      "trail": "0x0F",
+      "uses": 3244,
+      "source": "exe1k"
+    },
+    "로": {
+      "lead": "0x46",
+      "trail": "0x10",
+      "uses": 3199,
+      "source": "exe1k"
+    },
+    "을": {
+      "lead": "0x46",
+      "trail": "0x11",
+      "uses": 3028,
+      "source": "exe1k"
+    },
+    "리": {
+      "lead": "0x46",
+      "trail": "0x12",
+      "uses": 2857,
+      "source": "exe1k"
+    },
+    "서": {
+      "lead": "0x46",
+      "trail": "0x13",
+      "uses": 2541,
+      "source": "exe1k"
+    },
+    "나": {
+      "lead": "0x46",
+      "trail": "0x14",
+      "uses": 2499,
+      "source": "exe1k"
+    },
+    "라": {
+      "lead": "0x46",
+      "trail": "0x15",
+      "uses": 2448,
+      "source": "exe1k"
+    },
+    "은": {
+      "lead": "0x46",
+      "trail": "0x16",
+      "uses": 2436,
+      "source": "exe1k"
+    },
+    "~": {
+      "lead": "0x46",
+      "trail": "0x17",
+      "uses": 2397,
+      "source": "rom"
+    },
+    "기": {
+      "lead": "0x46",
+      "trail": "0x18",
+      "uses": 2285,
+      "source": "exe1k"
+    },
+    "도": {
+      "lead": "0x46",
+      "trail": "0x19",
+      "uses": 2266,
+      "source": "exe1k"
+    },
+    "의": {
+      "lead": "0x46",
+      "trail": "0x1A",
+      "uses": 2216,
+      "source": "exe1k"
+    },
+    "한": {
+      "lead": "0x46",
+      "trail": "0x1B",
+      "uses": 2199,
+      "source": "exe1k"
+    },
+    "야": {
+      "lead": "0x46",
+      "trail": "0x1C",
+      "uses": 2090,
+      "source": "exe1k"
+    },
+    "를": {
+      "lead": "0x46",
+      "trail": "0x1D",
+      "uses": 2002,
+      "source": "exe1k"
+    },
+    "해": {
+      "lead": "0x46",
+      "trail": "0x1E",
+      "uses": 1997,
+      "source": "exe1k"
+    },
+    "스": {
+      "lead": "0x46",
+      "trail": "0x1F",
+      "uses": 1870,
+      "source": "exe1k"
+    },
+    "거": {
+      "lead": "0x46",
+      "trail": "0x20",
+      "uses": 1867,
+      "source": "exe1k"
+    },
+    "요": {
+      "lead": "0x46",
+      "trail": "0x21",
+      "uses": 1840,
+      "source": "exe1k"
+    },
+    "게": {
+      "lead": "0x46",
+      "trail": "0x22",
+      "uses": 1792,
+      "source": "exe1k"
+    },
+    "자": {
+      "lead": "0x46",
+      "trail": "0x23",
+      "uses": 1757,
+      "source": "exe1k"
+    },
+    "오": {
+      "lead": "0x46",
+      "trail": "0x24",
+      "uses": 1743,
+      "source": "exe1k"
+    },
+    "으": {
+      "lead": "0x46",
+      "trail": "0x25",
+      "uses": 1686,
+      "source": "exe1k"
+    },
+    "까": {
+      "lead": "0x46",
+      "trail": "0x26",
+      "uses": 1681,
+      "source": "exe1k"
+    },
+    "면": {
+      "lead": "0x46",
+      "trail": "0x27",
+      "uses": 1637,
+      "source": "exe1k"
+    },
+    "내": {
+      "lead": "0x46",
+      "trail": "0x28",
+      "uses": 1596,
+      "source": "exe1k"
+    },
+    "데": {
+      "lead": "0x46",
+      "trail": "0x29",
+      "uses": 1592,
+      "source": "exe1k"
+    },
+    "러": {
+      "lead": "0x46",
+      "trail": "0x2A",
+      "uses": 1560,
+      "source": "exe1k"
+    },
+    "시": {
+      "lead": "0x46",
+      "trail": "0x2B",
+      "uses": 1499,
+      "source": "exe1k"
+    },
+    "수": {
+      "lead": "0x46",
+      "trail": "0x2C",
+      "uses": 1436,
+      "source": "exe1k"
+    },
+    "일": {
+      "lead": "0x46",
+      "trail": "0x2D",
+      "uses": 1433,
+      "source": "exe1k"
+    },
+    "인": {
+      "lead": "0x46",
+      "trail": "0x2E",
+      "uses": 1418,
+      "source": "exe1k"
+    },
+    "사": {
+      "lead": "0x46",
+      "trail": "0x2F",
+      "uses": 1357,
+      "source": "exe1k"
+    },
+    "만": {
+      "lead": "0x46",
+      "trail": "0x30",
+      "uses": 1339,
+      "source": "exe1k"
+    },
+    "넷": {
+      "lead": "0x46",
+      "trail": "0x31",
+      "uses": 1320,
+      "source": "exe1k"
+    },
+    "」": {
+      "lead": "0x46",
+      "trail": "0x32",
+      "uses": 1290,
+      "source": "rom"
+    },
+    "마": {
+      "lead": "0x46",
+      "trail": "0x33",
+      "uses": 1282,
+      "source": "exe1k"
+    },
+    "네": {
+      "lead": "0x46",
+      "trail": "0x34",
+      "uses": 1244,
+      "source": "exe1k"
+    },
+    "토": {
+      "lead": "0x46",
+      "trail": "0x35",
+      "uses": 1239,
+      "source": "exe1k"
+    },
+    "들": {
+      "lead": "0x46",
+      "trail": "0x36",
+      "uses": 1237,
+      "source": "exe1k"
+    },
+    "「": {
+      "lead": "0x46",
+      "trail": "0x37",
+      "uses": 1205,
+      "source": "rom"
+    },
+    "비": {
+      "lead": "0x46",
+      "trail": "0x38",
+      "uses": 1195,
+      "source": "exe1k"
+    },
+    "안": {
+      "lead": "0x46",
+      "trail": "0x39",
+      "uses": 1170,
+      "source": "exe1k"
+    },
+    "전": {
+      "lead": "0x46",
+      "trail": "0x3A",
+      "uses": 1104,
+      "source": "exe1k"
+    },
+    "버": {
+      "lead": "0x46",
+      "trail": "0x3B",
+      "uses": 1089,
+      "source": "exe1k"
+    },
+    "주": {
+      "lead": "0x46",
+      "trail": "0x3C",
+      "uses": 1077,
+      "source": "exe1k"
+    },
+    "말": {
+      "lead": "0x46",
+      "trail": "0x3D",
+      "uses": 1070,
+      "source": "exe1k"
+    },
+    "모": {
+      "lead": "0x46",
+      "trail": "0x3E",
+      "uses": 1064,
+      "source": "exe1k"
+    },
+    "보": {
+      "lead": "0x46",
+      "trail": "0x3F",
+      "uses": 1037,
+      "source": "exe1k"
+    },
+    "대": {
+      "lead": "0x46",
+      "trail": "0x40",
+      "uses": 1025,
+      "source": "exe1k"
+    },
+    "터": {
+      "lead": "0x46",
+      "trail": "0x41",
+      "uses": 992,
+      "source": "exe1k"
+    },
+    "트": {
+      "lead": "0x46",
+      "trail": "0x42",
+      "uses": 991,
+      "source": "exe1k"
+    },
+    "건": {
+      "lead": "0x46",
+      "trail": "0x43",
+      "uses": 945,
+      "source": "exe1k"
+    },
+    "구": {
+      "lead": "0x46",
+      "trail": "0x44",
+      "uses": 937,
+      "source": "exe1k"
+    },
+    "제": {
+      "lead": "0x46",
+      "trail": "0x45",
+      "uses": 933,
+      "source": "exe1k"
+    },
+    "여": {
+      "lead": "0x46",
+      "trail": "0x46",
+      "uses": 925,
+      "source": "exe1k"
+    },
+    "습": {
+      "lead": "0x46",
+      "trail": "0x47",
+      "uses": 912,
+      "source": "exe1k"
+    },
+    "없": {
+      "lead": "0x46",
+      "trail": "0x48",
+      "uses": 895,
+      "source": "exe1k"
+    },
+    "무": {
+      "lead": "0x46",
+      "trail": "0x49",
+      "uses": 885,
+      "source": "exe1k"
+    },
+    "맨": {
+      "lead": "0x46",
+      "trail": "0x4A",
+      "uses": 880,
+      "source": "exe1k"
+    },
+    "부": {
+      "lead": "0x46",
+      "trail": "0x4B",
+      "uses": 848,
+      "source": "exe1k"
+    },
+    "프": {
+      "lead": "0x46",
+      "trail": "0x4C",
+      "uses": 845,
+      "source": "exe1k"
+    },
+    "드": {
+      "lead": "0x46",
+      "trail": "0x4D",
+      "uses": 844,
+      "source": "exe1k"
+    },
+    "더": {
+      "lead": "0x46",
+      "trail": "0x4E",
+      "uses": 817,
+      "source": "exe1k"
+    },
+    "겠": {
+      "lead": "0x46",
+      "trail": "0x4F",
+      "uses": 813,
+      "source": "exe1k"
+    },
+    "세": {
+      "lead": "0x46",
+      "trail": "0x50",
+      "uses": 804,
+      "source": "exe1k"
+    },
+    "히": {
+      "lead": "0x46",
+      "trail": "0x51",
+      "uses": 801,
+      "source": "exe1k"
+    },
+    "카": {
+      "lead": "0x46",
+      "trail": "0x52",
+      "uses": 783,
+      "source": "exe1k"
+    },
+    "저": {
+      "lead": "0x46",
+      "trail": "0x53",
+      "uses": 771,
+      "source": "exe1k"
+    },
+    "우": {
+      "lead": "0x46",
+      "trail": "0x54",
+      "uses": 765,
+      "source": "exe1k"
+    },
+    "었": {
+      "lead": "0x46",
+      "trail": "0x55",
+      "uses": 764,
+      "source": "exe1k"
+    },
+    "려": {
+      "lead": "0x46",
+      "trail": "0x56",
+      "uses": 744,
+      "source": "exe1k"
+    },
+    "와": {
+      "lead": "0x46",
+      "trail": "0x57",
+      "uses": 741,
+      "source": "exe1k"
+    },
+    "테": {
+      "lead": "0x46",
+      "trail": "0x58",
+      "uses": 737,
+      "source": "exe1k"
+    },
+    "장": {
+      "lead": "0x46",
+      "trail": "0x59",
+      "uses": 727,
+      "source": "exe1k"
+    },
+    "바": {
+      "lead": "0x46",
+      "trail": "0x5A",
+      "uses": 703,
+      "source": "exe1k"
+    },
+    "정": {
+      "lead": "0x46",
+      "trail": "0x5B",
+      "uses": 700,
+      "source": "exe1k"
+    },
+    "록": {
+      "lead": "0x46",
+      "trail": "0x5C",
+      "uses": 686,
+      "source": "exe1k"
+    },
+    "것": {
+      "lead": "0x46",
+      "trail": "0x5D",
+      "uses": 673,
+      "source": "exe1k"
+    },
+    "되": {
+      "lead": "0x46",
+      "trail": "0x5E",
+      "uses": 657,
+      "source": "exe1k"
+    },
+    "과": {
+      "lead": "0x46",
+      "trail": "0x5F",
+      "uses": 627,
+      "source": "exe1k"
+    },
+    "상": {
+      "lead": "0x46",
+      "trail": "0x60",
+      "uses": 621,
+      "source": "exe1k"
+    },
+    "입": {
+      "lead": "0x46",
+      "trail": "0x61",
+      "uses": 619,
+      "source": "exe1k"
+    },
+    "할": {
+      "lead": "0x46",
+      "trail": "0x62",
+      "uses": 610,
+      "source": "exe1k"
+    },
+    "래": {
+      "lead": "0x46",
+      "trail": "0x63",
+      "uses": 599,
+      "source": "exe1k"
+    },
+    "금": {
+      "lead": "0x46",
+      "trail": "0x64",
+      "uses": 598,
+      "source": "exe1k"
+    },
+    "군": {
+      "lead": "0x46",
+      "trail": "0x65",
+      "uses": 595,
+      "source": "exe1k"
+    },
+    "위": {
+      "lead": "0x46",
+      "trail": "0x66",
+      "uses": 584,
+      "source": "exe1k"
+    },
+    "했": {
+      "lead": "0x46",
+      "trail": "0x67",
+      "uses": 583,
+      "source": "exe1k"
+    },
+    "배": {
+      "lead": "0x46",
+      "trail": "0x68",
+      "uses": 571,
+      "source": "exe1k"
+    },
+    "너": {
+      "lead": "0x46",
+      "trail": "0x69",
+      "uses": 565,
+      "source": "exe1k"
+    },
+    "걸": {
+      "lead": "0x46",
+      "trail": "0x6A",
+      "uses": 564,
+      "source": "exe1k"
+    },
+    "조": {
+      "lead": "0x46",
+      "trail": "0x6B",
+      "uses": 561,
+      "source": "exe1k"
+    },
+    "학": {
+      "lead": "0x46",
+      "trail": "0x6C",
+      "uses": 548,
+      "source": "exe1k"
+    },
+    "않": {
+      "lead": "0x46",
+      "trail": "0x6D",
+      "uses": 545,
+      "source": "exe1k"
+    },
+    "생": {
+      "lead": "0x46",
+      "trail": "0x6E",
+      "uses": 540,
+      "source": "exe1k"
+    },
+    "치": {
+      "lead": "0x46",
+      "trail": "0x6F",
+      "uses": 540,
+      "source": "exe1k"
+    },
+    "성": {
+      "lead": "0x46",
+      "trail": "0x70",
+      "uses": 532,
+      "source": "exe1k"
+    },
+    "타": {
+      "lead": "0x46",
+      "trail": "0x71",
+      "uses": 531,
+      "source": "exe1k"
+    },
+    "간": {
+      "lead": "0x46",
+      "trail": "0x72",
+      "uses": 530,
+      "source": "exe1k"
+    },
+    "명": {
+      "lead": "0x46",
+      "trail": "0x73",
+      "uses": 527,
+      "source": "exe1k"
+    },
+    "레": {
+      "lead": "0x46",
+      "trail": "0x74",
+      "uses": 517,
+      "source": "exe1k"
+    },
+    "워": {
+      "lead": "0x46",
+      "trail": "0x75",
+      "uses": 512,
+      "source": "exe1k"
+    },
+    "원": {
+      "lead": "0x46",
+      "trail": "0x76",
+      "uses": 507,
+      "source": "exe1k"
+    },
+    "분": {
+      "lead": "0x46",
+      "trail": "0x77",
+      "uses": 506,
+      "source": "exe1k"
+    },
+    "르": {
+      "lead": "0x46",
+      "trail": "0x78",
+      "uses": 502,
+      "source": "exe1k"
+    },
+    "실": {
+      "lead": "0x46",
+      "trail": "0x79",
+      "uses": 502,
+      "source": "exe1k"
+    },
+    "소": {
+      "lead": "0x46",
+      "trail": "0x7A",
+      "uses": 500,
+      "source": "exe1k"
+    },
+    "좋": {
+      "lead": "0x46",
+      "trail": "0x7B",
+      "uses": 497,
+      "source": "exe1k"
+    },
+    "선": {
+      "lead": "0x46",
+      "trail": "0x7C",
+      "uses": 486,
+      "source": "exe1k"
+    },
+    "물": {
+      "lead": "0x46",
+      "trail": "0x7D",
+      "uses": 484,
+      "source": "exe1k"
+    },
+    "동": {
+      "lead": "0x46",
+      "trail": "0x7E",
+      "uses": 474,
+      "source": "exe1k"
+    },
+    "같": {
+      "lead": "0x46",
+      "trail": "0x7F",
+      "uses": 466,
+      "source": "exe1k"
+    },
+    "진": {
+      "lead": "0x46",
+      "trail": "0x80",
+      "uses": 463,
+      "source": "exe1k"
+    },
+    "런": {
+      "lead": "0x46",
+      "trail": "0x81",
+      "uses": 461,
+      "source": "exe1k"
+    },
+    "메": {
+      "lead": "0x46",
+      "trail": "0x82",
+      "uses": 441,
+      "source": "exe1k"
+    },
+    "램": {
+      "lead": "0x46",
+      "trail": "0x83",
+      "uses": 438,
+      "source": "exe1k"
+    },
+    "음": {
+      "lead": "0x46",
+      "trail": "0x84",
+      "uses": 438,
+      "source": "exe1k"
+    },
+    "계": {
+      "lead": "0x46",
+      "trail": "0x85",
+      "uses": 428,
+      "source": "exe1k"
+    },
+    "뭐": {
+      "lead": "0x46",
+      "trail": "0x86",
+      "uses": 425,
+      "source": "exe1k"
+    },
+    "크": {
+      "lead": "0x46",
+      "trail": "0x87",
+      "uses": 424,
+      "source": "exe1k"
+    },
+    "틀": {
+      "lead": "0x46",
+      "trail": "0x88",
+      "uses": 419,
+      "source": "exe1k"
+    },
+    "칩": {
+      "lead": "0x46",
+      "trail": "0x89",
+      "uses": 413,
+      "source": "exe1k"
+    },
+    "언": {
+      "lead": "0x46",
+      "trail": "0x8A",
+      "uses": 408,
+      "source": "exe1k"
+    },
+    "미": {
+      "lead": "0x46",
+      "trail": "0x8B",
+      "uses": 407,
+      "source": "exe1k"
+    },
+    "신": {
+      "lead": "0x46",
+      "trail": "0x8C",
+      "uses": 397,
+      "source": "exe1k"
+    },
+    "각": {
+      "lead": "0x46",
+      "trail": "0x8D",
+      "uses": 393,
+      "source": "exe1k"
+    },
+    "디": {
+      "lead": "0x46",
+      "trail": "0x8E",
+      "uses": 389,
+      "source": "exe1k"
+    },
+    "방": {
+      "lead": "0x46",
+      "trail": "0x8F",
+      "uses": 387,
+      "source": "exe1k"
+    },
+    "단": {
+      "lead": "0x46",
+      "trail": "0x90",
+      "uses": 383,
+      "source": "exe1k"
+    },
+    "키": {
+      "lead": "0x46",
+      "trail": "0x91",
+      "uses": 380,
+      "source": "exe1k"
+    },
+    "양": {
+      "lead": "0x46",
+      "trail": "0x92",
+      "uses": 368,
+      "source": "exe1k"
+    },
+    "문": {
+      "lead": "0x46",
+      "trail": "0x93",
+      "uses": 367,
+      "source": "exe1k"
+    },
+    "알": {
+      "lead": "0x46",
+      "trail": "0x94",
+      "uses": 365,
+      "source": "exe1k"
+    },
+    "예": {
+      "lead": "0x46",
+      "trail": "0x95",
+      "uses": 365,
+      "source": "exe1k"
+    },
+    "합": {
+      "lead": "0x46",
+      "trail": "0x96",
+      "uses": 360,
+      "source": "exe1k"
+    },
+    "돌": {
+      "lead": "0x46",
+      "trail": "0x97",
+      "uses": 354,
+      "source": "exe1k"
+    },
+    "든": {
+      "lead": "0x46",
+      "trail": "0x98",
+      "uses": 349,
+      "source": "exe1k"
+    },
+    "플": {
+      "lead": "0x46",
+      "trail": "0x99",
+      "uses": 348,
+      "source": "exe1k"
+    },
+    "피": {
+      "lead": "0x46",
+      "trail": "0x9A",
+      "uses": 337,
+      "source": "exe1k"
+    },
+    "냐": {
+      "lead": "0x46",
+      "trail": "0x9B",
+      "uses": 336,
+      "source": "exe1k"
+    },
+    "놈": {
+      "lead": "0x46",
+      "trail": "0x9C",
+      "uses": 328,
+      "source": "exe1k"
+    },
+    "파": {
+      "lead": "0x46",
+      "trail": "0x9D",
+      "uses": 328,
+      "source": "exe1k"
+    },
+    "힘": {
+      "lead": "0x46",
+      "trail": "0x9E",
+      "uses": 326,
+      "source": "exe1k"
+    },
+    "빠": {
+      "lead": "0x46",
+      "trail": "0x9F",
+      "uses": 325,
+      "source": "exe1k"
+    },
+    "설": {
+      "lead": "0x46",
+      "trail": "0xA0",
+      "uses": 324,
+      "source": "exe1k"
+    },
+    "적": {
+      "lead": "0x46",
+      "trail": "0xA1",
+      "uses": 322,
+      "source": "exe1k"
+    },
+    "람": {
+      "lead": "0x46",
+      "trail": "0xA2",
+      "uses": 319,
+      "source": "exe1k"
+    },
+    "때": {
+      "lead": "0x46",
+      "trail": "0xA3",
+      "uses": 317,
+      "source": "exe1k"
+    },
+    "못": {
+      "lead": "0x46",
+      "trail": "0xA4",
+      "uses": 317,
+      "source": "exe1k"
+    },
+    "개": {
+      "lead": "0x46",
+      "trail": "0xA5",
+      "uses": 316,
+      "source": "exe1k"
+    },
+    "렇": {
+      "lead": "0x46",
+      "trail": "0xA6",
+      "uses": 316,
+      "source": "exe1k"
+    },
+    "두": {
+      "lead": "0x46",
+      "trail": "0xA7",
+      "uses": 315,
+      "source": "exe1k"
+    },
+    "랑": {
+      "lead": "0x46",
+      "trail": "0xA8",
+      "uses": 315,
+      "source": "exe1k"
+    },
+    "번": {
+      "lead": "0x46",
+      "trail": "0xA9",
+      "uses": 312,
+      "source": "exe1k"
+    },
+    "럼": {
+      "lead": "0x46",
+      "trail": "0xAA",
+      "uses": 310,
+      "source": "exe1k"
+    },
+    "져": {
+      "lead": "0x46",
+      "trail": "0xAB",
+      "uses": 309,
+      "source": "exe1k"
+    },
+    "커": {
+      "lead": "0x46",
+      "trail": "0xAC",
+      "uses": 308,
+      "source": "exe1k"
+    },
+    "늘": {
+      "lead": "0x46",
+      "trail": "0xAD",
+      "uses": 304,
+      "source": "exe1k"
+    },
+    "찾": {
+      "lead": "0x46",
+      "trail": "0xAE",
+      "uses": 302,
+      "source": "exe1k"
+    },
+    "직": {
+      "lead": "0x46",
+      "trail": "0xAF",
+      "uses": 299,
+      "source": "exe1k"
+    },
+    "님": {
+      "lead": "0x46",
+      "trail": "0xB0",
+      "uses": 298,
+      "source": "exe1k"
+    },
+    "연": {
+      "lead": "0x46",
+      "trail": "0xB1",
+      "uses": 297,
+      "source": "exe1k"
+    },
+    "응": {
+      "lead": "0x46",
+      "trail": "0xB2",
+      "uses": 297,
+      "source": "exe1k"
+    },
+    "코": {
+      "lead": "0x46",
+      "trail": "0xB3",
+      "uses": 295,
+      "source": "exe1k"
+    },
+    "후": {
+      "lead": "0x46",
+      "trail": "0xB4",
+      "uses": 293,
+      "source": "exe1k"
+    },
+    "쪽": {
+      "lead": "0x46",
+      "trail": "0xB5",
+      "uses": 292,
+      "source": "exe1k"
+    },
+    "렸": {
+      "lead": "0x46",
+      "trail": "0xB6",
+      "uses": 291,
+      "source": "exe1k"
+    },
+    "중": {
+      "lead": "0x46",
+      "trail": "0xB7",
+      "uses": 289,
+      "source": "exe1k"
+    },
+    "빨": {
+      "lead": "0x46",
+      "trail": "0xB8",
+      "uses": 285,
+      "source": "exe1k"
+    },
+    "교": {
+      "lead": "0x46",
+      "trail": "0xB9",
+      "uses": 284,
+      "source": "exe1k"
+    },
+    "쓰": {
+      "lead": "0x46",
+      "trail": "0xBA",
+      "uses": 283,
+      "source": "exe1k"
+    },
+    "속": {
+      "lead": "0x46",
+      "trail": "0xBB",
+      "uses": 281,
+      "source": "exe1k"
+    },
+    "씨": {
+      "lead": "0x46",
+      "trail": "0xBC",
+      "uses": 280,
+      "source": "exe1k"
+    },
+    "던": {
+      "lead": "0x46",
+      "trail": "0xBD",
+      "uses": 273,
+      "source": "exe1k"
+    },
+    "헤": {
+      "lead": "0x46",
+      "trail": "0xBE",
+      "uses": 272,
+      "source": "exe1k"
+    },
+    "공": {
+      "lead": "0x46",
+      "trail": "0xBF",
+      "uses": 271,
+      "source": "exe1k"
+    },
+    "받": {
+      "lead": "0x46",
+      "trail": "0xC0",
+      "uses": 271,
+      "source": "exe1k"
+    },
+    "았": {
+      "lead": "0x46",
+      "trail": "0xC1",
+      "uses": 270,
+      "source": "exe1k"
+    },
+    "당": {
+      "lead": "0x46",
+      "trail": "0xC2",
+      "uses": 269,
+      "source": "exe1k"
+    },
+    "역": {
+      "lead": "0x46",
+      "trail": "0xC3",
+      "uses": 269,
+      "source": "exe1k"
+    },
+    "격": {
+      "lead": "0x46",
+      "trail": "0xC4",
+      "uses": 267,
+      "source": "exe1k"
+    },
+    "갈": {
+      "lead": "0x46",
+      "trail": "0xC5",
+      "uses": 265,
+      "source": "exe1k"
+    },
+    "회": {
+      "lead": "0x46",
+      "trail": "0xC6",
+      "uses": 262,
+      "source": "exe1k"
+    },
+    "화": {
+      "lead": "0x46",
+      "trail": "0xC7",
+      "uses": 258,
+      "source": "exe1k"
+    },
+    "발": {
+      "lead": "0x46",
+      "trail": "0xC8",
+      "uses": 254,
+      "source": "exe1k"
+    },
+    "잖": {
+      "lead": "0x46",
+      "trail": "0xC9",
+      "uses": 254,
+      "source": "exe1k"
+    },
+    "차": {
+      "lead": "0x46",
+      "trail": "0xCA",
+      "uses": 254,
+      "source": "exe1k"
+    },
+    "심": {
+      "lead": "0x46",
+      "trail": "0xCB",
+      "uses": 248,
+      "source": "exe1k"
+    },
+    "잘": {
+      "lead": "0x46",
+      "trail": "0xCC",
+      "uses": 245,
+      "source": "exe1k"
+    },
+    "루": {
+      "lead": "0x46",
+      "trail": "0xCD",
+      "uses": 238,
+      "source": "exe1k"
+    },
+    "엔": {
+      "lead": "0x46",
+      "trail": "0xCE",
+      "uses": 238,
+      "source": "exe1k"
+    },
+    "줘": {
+      "lead": "0x46",
+      "trail": "0xCF",
+      "uses": 238,
+      "source": "exe1k"
+    },
+    "앞": {
+      "lead": "0x46",
+      "trail": "0xD0",
+      "uses": 236,
+      "source": "exe1k"
+    },
+    "른": {
+      "lead": "0x46",
+      "trail": "0xD1",
+      "uses": 234,
+      "source": "exe1k"
+    },
+    "된": {
+      "lead": "0x46",
+      "trail": "0xD2",
+      "uses": 233,
+      "source": "exe1k"
+    },
+    "운": {
+      "lead": "0x46",
+      "trail": "0xD3",
+      "uses": 233,
+      "source": "exe1k"
+    },
+    "작": {
+      "lead": "0x46",
+      "trail": "0xD4",
+      "uses": 231,
+      "source": "exe1k"
+    },
+    "병": {
+      "lead": "0x46",
+      "trail": "0xD5",
+      "uses": 230,
+      "source": "exe1k"
+    },
+    "불": {
+      "lead": "0x46",
+      "trail": "0xD6",
+      "uses": 228,
+      "source": "exe1k"
+    },
+    "츠": {
+      "lead": "0x46",
+      "trail": "0xD7",
+      "uses": 228,
+      "source": "exe1k"
+    },
+    "뭔": {
+      "lead": "0x46",
+      "trail": "0xD8",
+      "uses": 225,
+      "source": "exe1k"
+    },
+    "노": {
+      "lead": "0x46",
+      "trail": "0xD9",
+      "uses": 224,
+      "source": "exe1k"
+    },
+    "란": {
+      "lead": "0x46",
+      "trail": "0xDA",
+      "uses": 223,
+      "source": "exe1k"
+    },
+    "돼": {
+      "lead": "0x46",
+      "trail": "0xDB",
+      "uses": 220,
+      "source": "exe1k"
+    },
+    "온": {
+      "lead": "0x46",
+      "trail": "0xDC",
+      "uses": 220,
+      "source": "exe1k"
+    },
+    "블": {
+      "lead": "0x46",
+      "trail": "0xDD",
+      "uses": 219,
+      "source": "exe1k"
+    },
+    "왔": {
+      "lead": "0x46",
+      "trail": "0xDE",
+      "uses": 218,
+      "source": "exe1k"
+    },
+    "용": {
+      "lead": "0x46",
+      "trail": "0xDF",
+      "uses": 218,
+      "source": "exe1k"
+    },
+    "난": {
+      "lead": "0x46",
+      "trail": "0xE0",
+      "uses": 215,
+      "source": "exe1k"
+    },
+    "누": {
+      "lead": "0x46",
+      "trail": "0xE1",
+      "uses": 215,
+      "source": "exe1k"
+    },
+    "열": {
+      "lead": "0x46",
+      "trail": "0xE2",
+      "uses": 211,
+      "source": "exe1k"
+    },
+    "찮": {
+      "lead": "0x46",
+      "trail": "0xE3",
+      "uses": 211,
+      "source": "exe1k"
+    },
+    "린": {
+      "lead": "0x46",
+      "trail": "0xE4",
+      "uses": 208,
+      "source": "exe1k"
+    },
+    "뇌": {
+      "lead": "0x46",
+      "trail": "0xE5",
+      "uses": 206,
+      "source": "exe1k"
+    },
+    "근": {
+      "lead": "0x46",
+      "trail": "0xE6",
+      "uses": 201,
+      "source": "exe1k"
+    },
+    "싶": {
+      "lead": "0x46",
+      "trail": "0xE7",
+      "uses": 200,
+      "source": "exe1k"
+    },
+    "처": {
+      "lead": "0x46",
+      "trail": "0xE8",
+      "uses": 200,
+      "source": "exe1k"
+    },
+    "괜": {
+      "lead": "0x46",
+      "trail": "0xE9",
+      "uses": 198,
+      "source": "exe1k"
+    },
+    "유": {
+      "lead": "0x46",
+      "trail": "0xEA",
+      "uses": 197,
+      "source": "exe1k"
+    },
+    "날": {
+      "lead": "0x46",
+      "trail": "0xEB",
+      "uses": 195,
+      "source": "exe1k"
+    },
+    "느": {
+      "lead": "0x46",
+      "trail": "0xEC",
+      "uses": 193,
+      "source": "exe1k"
+    },
+    "또": {
+      "lead": "0x46",
+      "trail": "0xED",
+      "uses": 191,
+      "source": "exe1k"
+    },
+    "손": {
+      "lead": "0x46",
+      "trail": "0xEE",
+      "uses": 188,
+      "source": "exe1k"
+    },
+    "집": {
+      "lead": "0x46",
+      "trail": "0xEF",
+      "uses": 188,
+      "source": "exe1k"
+    },
+    "감": {
+      "lead": "0x46",
+      "trail": "0xF0",
+      "uses": 186,
+      "source": "exe1k"
+    },
+    "강": {
+      "lead": "0x46",
+      "trail": "0xF1",
+      "uses": 186,
+      "source": "exe1k"
+    },
+    "결": {
+      "lead": "0x46",
+      "trail": "0xF2",
+      "uses": 186,
+      "source": "exe1k"
+    },
+    "탁": {
+      "lead": "0x46",
+      "trail": "0xF3",
+      "uses": 186,
+      "source": "exe1k"
+    },
+    "폴": {
+      "lead": "0x46",
+      "trail": "0xF4",
+      "uses": 185,
+      "source": "exe1k"
+    },
+    "재": {
+      "lead": "0x46",
+      "trail": "0xF5",
+      "uses": 183,
+      "source": "exe1k"
+    },
+    "험": {
+      "lead": "0x46",
+      "trail": "0xF6",
+      "uses": 183,
+      "source": "exe1k"
+    },
+    "임": {
+      "lead": "0x46",
+      "trail": "0xF7",
+      "uses": 180,
+      "source": "exe1k"
+    },
+    "겨": {
+      "lead": "0x46",
+      "trail": "0xF8",
+      "uses": 178,
+      "source": "exe1k"
+    },
+    "머": {
+      "lead": "0x46",
+      "trail": "0xF9",
+      "uses": 177,
+      "source": "exe1k"
+    },
+    "관": {
+      "lead": "0x46",
+      "trail": "0xFA",
+      "uses": 176,
+      "source": "exe1k"
+    },
+    "포": {
+      "lead": "0x46",
+      "trail": "0xFB",
+      "uses": 176,
+      "source": "exe1k"
+    },
+    "봐": {
+      "lead": "0x46",
+      "trail": "0xFC",
+      "uses": 175,
+      "source": "exe1k"
+    },
+    "송": {
+      "lead": "0x46",
+      "trail": "0xFD",
+      "uses": 175,
+      "source": "exe1k"
+    },
+    "남": {
+      "lead": "0x46",
+      "trail": "0xFE",
+      "uses": 174,
+      "source": "exe1k"
+    },
+    "좀": {
+      "lead": "0x46",
+      "trail": "0xFF",
+      "uses": 174,
+      "source": "exe1k"
+    },
+    "반": {
+      "lead": "0x79",
+      "trail": "0x00",
+      "uses": 173,
+      "source": "exe1k"
+    },
+    "체": {
+      "lead": "0x79",
+      "trail": "0x01",
+      "uses": 173,
+      "source": "exe1k"
+    },
+    "패": {
+      "lead": "0x79",
+      "trail": "0x02",
+      "uses": 173,
+      "source": "exe1k"
+    },
+    "질": {
+      "lead": "0x79",
+      "trail": "0x03",
+      "uses": 171,
+      "source": "exe1k"
+    },
+    "승": {
+      "lead": "0x79",
+      "trail": "0x04",
+      "uses": 170,
+      "source": "exe1k"
+    },
+    "약": {
+      "lead": "0x79",
+      "trail": "0x05",
+      "uses": 170,
+      "source": "exe1k"
+    },
+    "엄": {
+      "lead": "0x79",
+      "trail": "0x06",
+      "uses": 165,
+      "source": "exe1k"
+    },
+    "잔": {
+      "lead": "0x79",
+      "trail": "0x07",
+      "uses": 165,
+      "source": "exe1k"
+    },
+    "갖": {
+      "lead": "0x79",
+      "trail": "0x08",
+      "uses": 164,
+      "source": "exe1k"
+    },
+    "뜨": {
+      "lead": "0x79",
+      "trail": "0x09",
+      "uses": 164,
+      "source": "exe1k"
+    },
+    "셜": {
+      "lead": "0x79",
+      "trail": "0x0A",
+      "uses": 162,
+      "source": "exe1k"
+    },
+    "준": {
+      "lead": "0x79",
+      "trail": "0x0B",
+      "uses": 162,
+      "source": "exe1k"
+    },
+    "튼": {
+      "lead": "0x79",
+      "trail": "0x0C",
+      "uses": 162,
+      "source": "exe1k"
+    },
+    "최": {
+      "lead": "0x79",
+      "trail": "0x0D",
+      "uses": 161,
+      "source": "exe1k"
+    },
+    "올": {
+      "lead": "0x79",
+      "trail": "0x0E",
+      "uses": 160,
+      "source": "exe1k"
+    },
+    "줄": {
+      "lead": "0x79",
+      "trail": "0x0F",
+      "uses": 160,
+      "source": "exe1k"
+    },
+    "퀘": {
+      "lead": "0x79",
+      "trail": "0x10",
+      "uses": 160,
+      "source": "exe1k"
+    },
+    "형": {
+      "lead": "0x79",
+      "trail": "0x11",
+      "uses": 160,
+      "source": "exe1k"
+    },
+    "떻": {
+      "lead": "0x79",
+      "trail": "0x12",
+      "uses": 158,
+      "source": "exe1k"
+    },
+    "력": {
+      "lead": "0x79",
+      "trail": "0x13",
+      "uses": 158,
+      "source": "exe1k"
+    },
+    "망": {
+      "lead": "0x79",
+      "trail": "0x14",
+      "uses": 158,
+      "source": "exe1k"
+    },
+    "행": {
+      "lead": "0x79",
+      "trail": "0x15",
+      "uses": 158,
+      "source": "exe1k"
+    },
+    "본": {
+      "lead": "0x79",
+      "trail": "0x16",
+      "uses": 157,
+      "source": "exe1k"
+    },
+    "슬": {
+      "lead": "0x79",
+      "trail": "0x17",
+      "uses": 156,
+      "source": "exe1k"
+    },
+    "맞": {
+      "lead": "0x79",
+      "trail": "0x18",
+      "uses": 155,
+      "source": "exe1k"
+    },
+    "움": {
+      "lead": "0x79",
+      "trail": "0x19",
+      "uses": 155,
+      "source": "exe1k"
+    },
+    "넣": {
+      "lead": "0x79",
+      "trail": "0x1A",
+      "uses": 153,
+      "source": "exe1k"
+    },
+    "볼": {
+      "lead": "0x79",
+      "trail": "0x1B",
+      "uses": 153,
+      "source": "exe1k"
+    },
+    "싸": {
+      "lead": "0x79",
+      "trail": "0x1C",
+      "uses": 153,
+      "source": "exe1k"
+    },
+    "즈": {
+      "lead": "0x79",
+      "trail": "0x1D",
+      "uses": 153,
+      "source": "exe1k"
+    },
+    "밖": {
+      "lead": "0x79",
+      "trail": "0x1E",
+      "uses": 151,
+      "source": "exe1k"
+    },
+    "슨": {
+      "lead": "0x79",
+      "trail": "0x1F",
+      "uses": 151,
+      "source": "exe1k"
+    },
+    "태": {
+      "lead": "0x79",
+      "trail": "0x20",
+      "uses": 151,
+      "source": "exe1k"
+    },
+    "길": {
+      "lead": "0x79",
+      "trail": "0x21",
+      "uses": 150,
+      "source": "exe1k"
+    },
+    "넘": {
+      "lead": "0x79",
+      "trail": "0x22",
+      "uses": 150,
+      "source": "exe1k"
+    },
+    "애": {
+      "lead": "0x79",
+      "trail": "0x23",
+      "uses": 150,
+      "source": "exe1k"
+    },
+    "친": {
+      "lead": "0x79",
+      "trail": "0x24",
+      "uses": 150,
+      "source": "exe1k"
+    },
+    "판": {
+      "lead": "0x79",
+      "trail": "0x25",
+      "uses": 150,
+      "source": "exe1k"
+    },
+    "브": {
+      "lead": "0x79",
+      "trail": "0x26",
+      "uses": 148,
+      "source": "exe1k"
+    },
+    "됐": {
+      "lead": "0x79",
+      "trail": "0x27",
+      "uses": 147,
+      "source": "exe1k"
+    },
+    "식": {
+      "lead": "0x79",
+      "trail": "0x28",
+      "uses": 147,
+      "source": "exe1k"
+    },
+    "달": {
+      "lead": "0x79",
+      "trail": "0x29",
+      "uses": 145,
+      "source": "exe1k"
+    },
+    "먼": {
+      "lead": "0x79",
+      "trail": "0x2A",
+      "uses": 142,
+      "source": "exe1k"
+    },
+    "석": {
+      "lead": "0x79",
+      "trail": "0x2B",
+      "uses": 141,
+      "source": "exe1k"
+    },
+    "였": {
+      "lead": "0x79",
+      "trail": "0x2C",
+      "uses": 140,
+      "source": "exe1k"
+    },
+    "긴": {
+      "lead": "0x79",
+      "trail": "0x2D",
+      "uses": 136,
+      "source": "exe1k"
+    },
+    "청": {
+      "lead": "0x79",
+      "trail": "0x2E",
+      "uses": 136,
+      "source": "exe1k"
+    },
+    "눈": {
+      "lead": "0x79",
+      "trail": "0x2F",
+      "uses": 134,
+      "source": "exe1k"
+    },
+    "끝": {
+      "lead": "0x79",
+      "trail": "0x30",
+      "uses": 133,
+      "source": "exe1k"
+    },
+    "술": {
+      "lead": "0x79",
+      "trail": "0x31",
+      "uses": 132,
+      "source": "exe1k"
+    },
+    "품": {
+      "lead": "0x79",
+      "trail": "0x32",
+      "uses": 132,
+      "source": "exe1k"
+    },
+    "곳": {
+      "lead": "0x79",
+      "trail": "0x33",
+      "uses": 131,
+      "source": "exe1k"
+    },
+    "먹": {
+      "lead": "0x79",
+      "trail": "0x34",
+      "uses": 131,
+      "source": "exe1k"
+    },
+    "새": {
+      "lead": "0x79",
+      "trail": "0x35",
+      "uses": 131,
+      "source": "exe1k"
+    },
+    "종": {
+      "lead": "0x79",
+      "trail": "0x36",
+      "uses": 130,
+      "source": "exe1k"
+    },
+    "꽤": {
+      "lead": "0x79",
+      "trail": "0x37",
+      "uses": 129,
+      "source": "exe1k"
+    },
+    "국": {
+      "lead": "0x79",
+      "trail": "0x38",
+      "uses": 128,
+      "source": "exe1k"
+    },
+    "릴": {
+      "lead": "0x79",
+      "trail": "0x39",
+      "uses": 128,
+      "source": "exe1k"
+    },
+    "삐": {
+      "lead": "0x79",
+      "trail": "0x3A",
+      "uses": 128,
+      "source": "exe1k"
+    },
+    "큰": {
+      "lead": "0x79",
+      "trail": "0x3B",
+      "uses": 128,
+      "source": "exe1k"
+    },
+    "퍼": {
+      "lead": "0x79",
+      "trail": "0x3C",
+      "uses": 127,
+      "source": "exe1k"
+    },
+    "얼": {
+      "lead": "0x79",
+      "trail": "0x3D",
+      "uses": 125,
+      "source": "exe1k"
+    },
+    "(": {
+      "lead": "0x79",
+      "trail": "0x3E",
+      "uses": 124,
+      "source": "rom"
+    },
+    ")": {
+      "lead": "0x79",
+      "trail": "0x3F",
+      "uses": 124,
+      "source": "rom"
+    },
+    "따": {
+      "lead": "0x79",
+      "trail": "0x40",
+      "uses": 124,
+      "source": "exe1k"
+    },
+    "막": {
+      "lead": "0x79",
+      "trail": "0x41",
+      "uses": 124,
+      "source": "exe1k"
+    },
+    "얘": {
+      "lead": "0x79",
+      "trail": "0x42",
+      "uses": 122,
+      "source": "exe1k"
+    },
+    "티": {
+      "lead": "0x79",
+      "trail": "0x43",
+      "uses": 122,
+      "source": "exe1k"
+    },
+    "호": {
+      "lead": "0x79",
+      "trail": "0x44",
+      "uses": 122,
+      "source": "exe1k"
+    },
+    "써": {
+      "lead": "0x79",
+      "trail": "0x45",
+      "uses": 121,
+      "source": "exe1k"
+    },
+    "잠": {
+      "lead": "0x79",
+      "trail": "0x46",
+      "uses": 121,
+      "source": "exe1k"
+    },
+    "숨": {
+      "lead": "0x79",
+      "trail": "0x47",
+      "uses": 120,
+      "source": "exe1k"
+    },
+    "살": {
+      "lead": "0x79",
+      "trail": "0x48",
+      "uses": 119,
+      "source": "exe1k"
+    },
+    "참": {
+      "lead": "0x79",
+      "trail": "0x49",
+      "uses": 119,
+      "source": "exe1k"
+    },
+    "혀": {
+      "lead": "0x79",
+      "trail": "0x4A",
+      "uses": 119,
+      "source": "exe1k"
+    },
+    "환": {
+      "lead": "0x79",
+      "trail": "0x4B",
+      "uses": 118,
+      "source": "exe1k"
+    },
+    "목": {
+      "lead": "0x79",
+      "trail": "0x4C",
+      "uses": 117,
+      "source": "exe1k"
+    },
+    "경": {
+      "lead": "0x79",
+      "trail": "0x4D",
+      "uses": 116,
+      "source": "exe1k"
+    },
+    "폭": {
+      "lead": "0x79",
+      "trail": "0x4E",
+      "uses": 115,
+      "source": "exe1k"
+    },
+    "통": {
+      "lead": "0x79",
+      "trail": "0x4F",
+      "uses": 114,
+      "source": "exe1k"
+    },
+    "녀": {
+      "lead": "0x79",
+      "trail": "0x50",
+      "uses": 113,
+      "source": "exe1k"
+    },
+    "쳐": {
+      "lead": "0x79",
+      "trail": "0x51",
+      "uses": 113,
+      "source": "exe1k"
+    },
+    "갔": {
+      "lead": "0x79",
+      "trail": "0x52",
+      "uses": 112,
+      "source": "exe1k"
+    },
+    "앗": {
+      "lead": "0x79",
+      "trail": "0x53",
+      "uses": 112,
+      "source": "exe1k"
+    },
+    "함": {
+      "lead": "0x79",
+      "trail": "0x54",
+      "uses": 112,
+      "source": "exe1k"
+    },
+    "졌": {
+      "lead": "0x79",
+      "trail": "0x55",
+      "uses": 111,
+      "source": "exe1k"
+    },
+    "끼": {
+      "lead": "0x79",
+      "trail": "0x56",
+      "uses": 110,
+      "source": "exe1k"
+    },
+    "널": {
+      "lead": "0x79",
+      "trail": "0x57",
+      "uses": 110,
+      "source": "exe1k"
+    },
+    "랭": {
+      "lead": "0x79",
+      "trail": "0x58",
+      "uses": 109,
+      "source": "exe1k"
+    },
+    "절": {
+      "lead": "0x79",
+      "trail": "0x59",
+      "uses": 109,
+      "source": "exe1k"
+    },
+    "줬": {
+      "lead": "0x79",
+      "trail": "0x5A",
+      "uses": 109,
+      "source": "exe1k"
+    },
+    "둘": {
+      "lead": "0x79",
+      "trail": "0x5B",
+      "uses": 108,
+      "source": "exe1k"
+    },
+    "많": {
+      "lead": "0x79",
+      "trail": "0x5C",
+      "uses": 108,
+      "source": "exe1k"
+    },
+    "왜": {
+      "lead": "0x79",
+      "trail": "0x5D",
+      "uses": 108,
+      "source": "exe1k"
+    },
+    "편": {
+      "lead": "0x79",
+      "trail": "0x5E",
+      "uses": 108,
+      "source": "exe1k"
+    },
+    "놀": {
+      "lead": "0x79",
+      "trail": "0x5F",
+      "uses": 107,
+      "source": "exe1k"
+    },
+    "났": {
+      "lead": "0x79",
+      "trail": "0x60",
+      "uses": 105,
+      "source": "exe1k"
+    },
+    "답": {
+      "lead": "0x79",
+      "trail": "0x61",
+      "uses": 105,
+      "source": "exe1k"
+    },
+    "악": {
+      "lead": "0x79",
+      "trail": "0x62",
+      "uses": 105,
+      "source": "exe1k"
+    },
+    "짜": {
+      "lead": "0x79",
+      "trail": "0x63",
+      "uses": 105,
+      "source": "exe1k"
+    },
+    "딜": {
+      "lead": "0x79",
+      "trail": "0x64",
+      "uses": 103,
+      "source": "exe1k"
+    },
+    "굴": {
+      "lead": "0x79",
+      "trail": "0x65",
+      "uses": 102,
+      "source": "exe1k"
+    },
+    "매": {
+      "lead": "0x79",
+      "trail": "0x66",
+      "uses": 102,
+      "source": "exe1k"
+    },
+    "초": {
+      "lead": "0x79",
+      "trail": "0x67",
+      "uses": 102,
+      "source": "exe1k"
+    },
+    "굉": {
+      "lead": "0x79",
+      "trail": "0x68",
+      "uses": 101,
+      "source": "exe1k"
+    },
+    "죠": {
+      "lead": "0x79",
+      "trail": "0x69",
+      "uses": 101,
+      "source": "exe1k"
+    },
+    "현": {
+      "lead": "0x79",
+      "trail": "0x6A",
+      "uses": 101,
+      "source": "exe1k"
+    },
+    "료": {
+      "lead": "0x79",
+      "trail": "0x6B",
+      "uses": 100,
+      "source": "exe1k"
+    },
+    "표": {
+      "lead": "0x79",
+      "trail": "0x6C",
+      "uses": 100,
+      "source": "exe1k"
+    },
+    "완": {
+      "lead": "0x79",
+      "trail": "0x6D",
+      "uses": 99,
+      "source": "exe1k"
+    },
+    "될": {
+      "lead": "0x79",
+      "trail": "0x6E",
+      "uses": 98,
+      "source": "exe1k"
+    },
+    "복": {
+      "lead": "0x79",
+      "trail": "0x6F",
+      "uses": 97,
+      "source": "exe1k"
+    },
+    "필": {
+      "lead": "0x79",
+      "trail": "0x70",
+      "uses": 96,
+      "source": "exe1k"
+    },
+    "름": {
+      "lead": "0x79",
+      "trail": "0x71",
+      "uses": 95,
+      "source": "exe1k"
+    },
+    "몸": {
+      "lead": "0x79",
+      "trail": "0x72",
+      "uses": 95,
+      "source": "exe1k"
+    },
+    "능": {
+      "lead": "0x79",
+      "trail": "0x73",
+      "uses": 94,
+      "source": "exe1k"
+    },
+    "림": {
+      "lead": "0x79",
+      "trail": "0x74",
+      "uses": 94,
+      "source": "exe1k"
+    },
+    "립": {
+      "lead": "0x79",
+      "trail": "0x75",
+      "uses": 93,
+      "source": "exe1k"
+    },
+    "울": {
+      "lead": "0x79",
+      "trail": "0x76",
+      "uses": 93,
+      "source": "exe1k"
+    },
+    "출": {
+      "lead": "0x79",
+      "trail": "0x77",
+      "uses": 93,
+      "source": "exe1k"
+    },
+    "혹": {
+      "lead": "0x79",
+      "trail": "0x78",
+      "uses": 93,
+      "source": "exe1k"
+    },
+    "겁": {
+      "lead": "0x79",
+      "trail": "0x79",
+      "uses": 92,
+      "source": "exe1k"
+    },
+    "업": {
+      "lead": "0x79",
+      "trail": "0x7A",
+      "uses": 92,
+      "source": "exe1k"
+    },
+    "뒤": {
+      "lead": "0x79",
+      "trail": "0x7B",
+      "uses": 90,
+      "source": "exe1k"
+    },
+    "떠": {
+      "lead": "0x79",
+      "trail": "0x7C",
+      "uses": 90,
+      "source": "exe1k"
+    },
+    "법": {
+      "lead": "0x79",
+      "trail": "0x7D",
+      "uses": 90,
+      "source": "exe1k"
+    },
+    "외": {
+      "lead": "0x79",
+      "trail": "0x7E",
+      "uses": 89,
+      "source": "exe1k"
+    },
+    "웃": {
+      "lead": "0x79",
+      "trail": "0x7F",
+      "uses": 88,
+      "source": "exe1k"
+    },
+    "뿍": {
+      "lead": "0x79",
+      "trail": "0x80",
+      "uses": 87,
+      "source": "exe1k"
+    },
+    "갑": {
+      "lead": "0x79",
+      "trail": "0x81",
+      "uses": 86,
+      "source": "exe1k"
+    },
+    "뿐": {
+      "lead": "0x79",
+      "trail": "0x82",
+      "uses": 86,
+      "source": "exe1k"
+    },
+    "큐": {
+      "lead": "0x79",
+      "trail": "0x83",
+      "uses": 86,
+      "source": "exe1k"
+    },
+    "급": {
+      "lead": "0x79",
+      "trail": "0x84",
+      "uses": 85,
+      "source": "exe1k"
+    },
+    "돈": {
+      "lead": "0x79",
+      "trail": "0x85",
+      "uses": 85,
+      "source": "exe1k"
+    },
+    "잡": {
+      "lead": "0x79",
+      "trail": "0x86",
+      "uses": 85,
+      "source": "exe1k"
+    },
+    "떨": {
+      "lead": "0x79",
+      "trail": "0x87",
+      "uses": 84,
+      "source": "exe1k"
+    },
+    "뢰": {
+      "lead": "0x79",
+      "trail": "0x88",
+      "uses": 84,
+      "source": "exe1k"
+    },
+    "벌": {
+      "lead": "0x79",
+      "trail": "0x89",
+      "uses": 84,
+      "source": "exe1k"
+    },
+    "컴": {
+      "lead": "0x79",
+      "trail": "0x8A",
+      "uses": 84,
+      "source": "exe1k"
+    },
+    "희": {
+      "lead": "0x79",
+      "trail": "0x8B",
+      "uses": 84,
+      "source": "exe1k"
+    },
+    "떤": {
+      "lead": "0x79",
+      "trail": "0x8C",
+      "uses": 83,
+      "source": "exe1k"
+    },
+    "확": {
+      "lead": "0x79",
+      "trail": "0x8D",
+      "uses": 83,
+      "source": "exe1k"
+    },
+    "글": {
+      "lead": "0x79",
+      "trail": "0x8E",
+      "uses": 82,
+      "source": "exe1k"
+    },
+    "범": {
+      "lead": "0x79",
+      "trail": "0x8F",
+      "uses": 82,
+      "source": "exe1k"
+    },
+    "산": {
+      "lead": "0x79",
+      "trail": "0x90",
+      "uses": 82,
+      "source": "exe1k"
+    },
+    "셨": {
+      "lead": "0x79",
+      "trail": "0x91",
+      "uses": 82,
+      "source": "exe1k"
+    },
+    "순": {
+      "lead": "0x79",
+      "trail": "0x92",
+      "uses": 82,
+      "source": "exe1k"
+    },
+    "추": {
+      "lead": "0x79",
+      "trail": "0x93",
+      "uses": 82,
+      "source": "exe1k"
+    },
+    "점": {
+      "lead": "0x79",
+      "trail": "0x94",
+      "uses": 81,
+      "source": "exe1k"
+    },
+    "냈": {
+      "lead": "0x79",
+      "trail": "0x95",
+      "uses": 80,
+      "source": "exe1k"
+    },
+    "놓": {
+      "lead": "0x79",
+      "trail": "0x96",
+      "uses": 80,
+      "source": "exe1k"
+    },
+    "쓸": {
+      "lead": "0x79",
+      "trail": "0x97",
+      "uses": 80,
+      "source": "exe1k"
+    },
+    "퓨": {
+      "lead": "0x79",
+      "trail": "0x98",
+      "uses": 79,
+      "source": "exe1k"
+    },
+    "혼": {
+      "lead": "0x79",
+      "trail": "0x99",
+      "uses": 79,
+      "source": "exe1k"
+    },
+    "별": {
+      "lead": "0x79",
+      "trail": "0x9A",
+      "uses": 78,
+      "source": "exe1k"
+    },
+    "랜": {
+      "lead": "0x79",
+      "trail": "0x9B",
+      "uses": 77,
+      "source": "exe1k"
+    },
+    "옥": {
+      "lead": "0x79",
+      "trail": "0x9C",
+      "uses": 77,
+      "source": "exe1k"
+    },
+    "침": {
+      "lead": "0x79",
+      "trail": "0x9D",
+      "uses": 77,
+      "source": "exe1k"
+    },
+    "괴": {
+      "lead": "0x79",
+      "trail": "0x9E",
+      "uses": 76,
+      "source": "exe1k"
+    },
+    "께": {
+      "lead": "0x79",
+      "trail": "0x9F",
+      "uses": 76,
+      "source": "exe1k"
+    },
+    "봤": {
+      "lead": "0x79",
+      "trail": "0xA0",
+      "uses": 76,
+      "source": "exe1k"
+    },
+    "딱": {
+      "lead": "0x79",
+      "trail": "0xA1",
+      "uses": 75,
+      "source": "exe1k"
+    },
+    "천": {
+      "lead": "0x79",
+      "trail": "0xA2",
+      "uses": 75,
+      "source": "exe1k"
+    },
+    "몇": {
+      "lead": "0x79",
+      "trail": "0xA3",
+      "uses": 74,
+      "source": "exe1k"
+    },
+    "죄": {
+      "lead": "0x79",
+      "trail": "0xA4",
+      "uses": 74,
+      "source": "exe1k"
+    },
+    "짓": {
+      "lead": "0x79",
+      "trail": "0xA5",
+      "uses": 74,
+      "source": "exe1k"
+    },
+    "견": {
+      "lead": "0x79",
+      "trail": "0xA6",
+      "uses": 73,
+      "source": "exe1k"
+    },
+    "케": {
+      "lead": "0x79",
+      "trail": "0xA7",
+      "uses": 73,
+      "source": "exe1k"
+    },
+    "곤": {
+      "lead": "0x79",
+      "trail": "0xA8",
+      "uses": 72,
+      "source": "exe1k"
+    },
+    "킹": {
+      "lead": "0x79",
+      "trail": "0xA9",
+      "uses": 72,
+      "source": "exe1k"
+    },
+    "베": {
+      "lead": "0x79",
+      "trail": "0xAA",
+      "uses": 71,
+      "source": "exe1k"
+    },
+    "켜": {
+      "lead": "0x79",
+      "trail": "0xAB",
+      "uses": 71,
+      "source": "exe1k"
+    },
+    "딘": {
+      "lead": "0x79",
+      "trail": "0xAC",
+      "uses": 70,
+      "source": "exe1k"
+    },
+    "몰": {
+      "lead": "0x79",
+      "trail": "0xAD",
+      "uses": 70,
+      "source": "exe1k"
+    },
+    "칸": {
+      "lead": "0x79",
+      "trail": "0xAE",
+      "uses": 70,
+      "source": "exe1k"
+    },
+    "향": {
+      "lead": "0x79",
+      "trail": "0xAF",
+      "uses": 70,
+      "source": "exe1k"
+    },
+    "흥": {
+      "lead": "0x79",
+      "trail": "0xB0",
+      "uses": 70,
+      "source": "exe1k"
+    },
+    "등": {
+      "lead": "0x79",
+      "trail": "0xB1",
+      "uses": 69,
+      "source": "exe1k"
+    },
+    "십": {
+      "lead": "0x79",
+      "trail": "0xB2",
+      "uses": 69,
+      "source": "exe1k"
+    },
+    "착": {
+      "lead": "0x79",
+      "trail": "0xB3",
+      "uses": 69,
+      "source": "exe1k"
+    },
+    "풀": {
+      "lead": "0x79",
+      "trail": "0xB4",
+      "uses": 69,
+      "source": "exe1k"
+    },
+    "왠": {
+      "lead": "0x79",
+      "trail": "0xB5",
+      "uses": 68,
+      "source": "exe1k"
+    },
+    "둬": {
+      "lead": "0x79",
+      "trail": "0xB6",
+      "uses": 67,
+      "source": "exe1k"
+    },
+    "멈": {
+      "lead": "0x79",
+      "trail": "0xB7",
+      "uses": 67,
+      "source": "exe1k"
+    },
+    "멍": {
+      "lead": "0x79",
+      "trail": "0xB8",
+      "uses": 66,
+      "source": "exe1k"
+    },
+    "영": {
+      "lead": "0x79",
+      "trail": "0xB9",
+      "uses": 66,
+      "source": "exe1k"
+    },
+    "탈": {
+      "lead": "0x79",
+      "trail": "0xBA",
+      "uses": 66,
+      "source": "exe1k"
+    },
+    "활": {
+      "lead": "0x79",
+      "trail": "0xBB",
+      "uses": 66,
+      "source": "exe1k"
+    },
+    "렉": {
+      "lead": "0x79",
+      "trail": "0xBC",
+      "uses": 65,
+      "source": "exe1k"
+    },
+    "접": {
+      "lead": "0x79",
+      "trail": "0xBD",
+      "uses": 65,
+      "source": "exe1k"
+    },
+    "캐": {
+      "lead": "0x79",
+      "trail": "0xBE",
+      "uses": 64,
+      "source": "exe1k"
+    },
+    "텐": {
+      "lead": "0x79",
+      "trail": "0xBF",
+      "uses": 64,
+      "source": "exe1k"
+    },
+    "맡": {
+      "lead": "0x79",
+      "trail": "0xC0",
+      "uses": 63,
+      "source": "exe1k"
+    },
+    "박": {
+      "lead": "0x79",
+      "trail": "0xC1",
+      "uses": 63,
+      "source": "exe1k"
+    },
+    "쉬": {
+      "lead": "0x79",
+      "trail": "0xC2",
+      "uses": 63,
+      "source": "exe1k"
+    },
+    "담": {
+      "lead": "0x79",
+      "trail": "0xC3",
+      "uses": 62,
+      "source": "exe1k"
+    },
+    "붙": {
+      "lead": "0x79",
+      "trail": "0xC4",
+      "uses": 62,
+      "source": "exe1k"
+    },
+    "채": {
+      "lead": "0x79",
+      "trail": "0xC5",
+      "uses": 62,
+      "source": "exe1k"
+    },
+    "팅": {
+      "lead": "0x79",
+      "trail": "0xC6",
+      "uses": 62,
+      "source": "exe1k"
+    },
+    "득": {
+      "lead": "0x79",
+      "trail": "0xC7",
+      "uses": 60,
+      "source": "exe1k"
+    },
+    "엘": {
+      "lead": "0x79",
+      "trail": "0xC8",
+      "uses": 60,
+      "source": "exe1k"
+    },
+    "육": {
+      "lead": "0x79",
+      "trail": "0xC9",
+      "uses": 60,
+      "source": "exe1k"
+    },
+    "템": {
+      "lead": "0x79",
+      "trail": "0xCA",
+      "uses": 60,
+      "source": "exe1k"
+    },
+    "끄": {
+      "lead": "0x79",
+      "trail": "0xCB",
+      "uses": 59,
+      "source": "exe1k"
+    },
+    "짝": {
+      "lead": "0x79",
+      "trail": "0xCC",
+      "uses": 59,
+      "source": "exe1k"
+    },
+    "책": {
+      "lead": "0x79",
+      "trail": "0xCD",
+      "uses": 59,
+      "source": "exe1k"
+    },
+    "축": {
+      "lead": "0x79",
+      "trail": "0xCE",
+      "uses": 59,
+      "source": "exe1k"
+    },
+    "걱": {
+      "lead": "0x79",
+      "trail": "0xCF",
+      "uses": 58,
+      "source": "exe1k"
+    },
+    "론": {
+      "lead": "0x79",
+      "trail": "0xD0",
+      "uses": 58,
+      "source": "exe1k"
+    },
+    "변": {
+      "lead": "0x79",
+      "trail": "0xD1",
+      "uses": 58,
+      "source": "exe1k"
+    },
+    "칠": {
+      "lead": "0x79",
+      "trail": "0xD2",
+      "uses": 58,
+      "source": "exe1k"
+    },
+    "깐": {
+      "lead": "0x79",
+      "trail": "0xD3",
+      "uses": 57,
+      "source": "exe1k"
+    },
+    "년": {
+      "lead": "0x79",
+      "trail": "0xD4",
+      "uses": 57,
+      "source": "exe1k"
+    },
+    "숙": {
+      "lead": "0x79",
+      "trail": "0xD5",
+      "uses": 57,
+      "source": "exe1k"
+    },
+    "클": {
+      "lead": "0x79",
+      "trail": "0xD6",
+      "uses": 57,
+      "source": "exe1k"
+    },
+    "핫": {
+      "lead": "0x79",
+      "trail": "0xD7",
+      "uses": 57,
+      "source": "exe1k"
+    },
+    "젠": {
+      "lead": "0x79",
+      "trail": "0xD8",
+      "uses": 56,
+      "source": "exe1k"
+    },
+    "꼬": {
+      "lead": "0x79",
+      "trail": "0xD9",
+      "uses": 55,
+      "source": "exe1k"
+    },
+    "낸": {
+      "lead": "0x79",
+      "trail": "0xDA",
+      "uses": 55,
+      "source": "exe1k"
+    },
+    "낼": {
+      "lead": "0x79",
+      "trail": "0xDB",
+      "uses": 55,
+      "source": "exe1k"
+    },
+    "짱": {
+      "lead": "0x79",
+      "trail": "0xDC",
+      "uses": 55,
+      "source": "exe1k"
+    },
+    "션": {
+      "lead": "0x79",
+      "trail": "0xDD",
+      "uses": 54,
+      "source": "exe1k"
+    },
+    "싫": {
+      "lead": "0x79",
+      "trail": "0xDE",
+      "uses": 54,
+      "source": "exe1k"
+    },
+    "뭘": {
+      "lead": "0x79",
+      "trail": "0xDF",
+      "uses": 53,
+      "source": "exe1k"
+    },
+    "쇠": {
+      "lead": "0x79",
+      "trail": "0xE0",
+      "uses": 53,
+      "source": "exe1k"
+    },
+    "텀": {
+      "lead": "0x79",
+      "trail": "0xE1",
+      "uses": 53,
+      "source": "exe1k"
+    },
+    "평": {
+      "lead": "0x79",
+      "trail": "0xE2",
+      "uses": 53,
+      "source": "exe1k"
+    },
+    "귤": {
+      "lead": "0x79",
+      "trail": "0xE3",
+      "uses": 52,
+      "source": "exe1k"
+    },
+    "웠": {
+      "lead": "0x79",
+      "trail": "0xE4",
+      "uses": 52,
+      "source": "exe1k"
+    },
+    "즐": {
+      "lead": "0x79",
+      "trail": "0xE5",
+      "uses": 52,
+      "source": "exe1k"
+    },
+    "증": {
+      "lead": "0x79",
+      "trail": "0xE6",
+      "uses": 52,
+      "source": "exe1k"
+    },
+    "찍": {
+      "lead": "0x79",
+      "trail": "0xE7",
+      "uses": 52,
+      "source": "exe1k"
+    },
+    "춰": {
+      "lead": "0x79",
+      "trail": "0xE8",
+      "uses": 52,
+      "source": "exe1k"
+    },
+    "켓": {
+      "lead": "0x79",
+      "trail": "0xE9",
+      "uses": 52,
+      "source": "exe1k"
+    },
+    "례": {
+      "lead": "0x79",
+      "trail": "0xEA",
+      "uses": 51,
+      "source": "exe1k"
+    },
+    "잊": {
+      "lead": "0x79",
+      "trail": "0xEB",
+      "uses": 51,
+      "source": "exe1k"
+    },
+    "특": {
+      "lead": "0x79",
+      "trail": "0xEC",
+      "uses": 51,
+      "source": "exe1k"
+    },
+    "논": {
+      "lead": "0x79",
+      "trail": "0xED",
+      "uses": 50,
+      "source": "exe1k"
+    },
+    "랐": {
+      "lead": "0x79",
+      "trail": "0xEE",
+      "uses": 50,
+      "source": "exe1k"
+    },
+    "밀": {
+      "lead": "0x79",
+      "trail": "0xEF",
+      "uses": 50,
+      "source": "exe1k"
+    },
+    "쩌": {
+      "lead": "0x79",
+      "trail": "0xF0",
+      "uses": 50,
+      "source": "exe1k"
+    },
+    "흠": {
+      "lead": "0x79",
+      "trail": "0xF1",
+      "uses": 50,
+      "source": "exe1k"
+    },
+    "럴": {
+      "lead": "0x79",
+      "trail": "0xF2",
+      "uses": 49,
+      "source": "exe1k"
+    },
+    "맛": {
+      "lead": "0x79",
+      "trail": "0xF3",
+      "uses": 49,
+      "source": "exe1k"
+    },
+    "쿠": {
+      "lead": "0x79",
+      "trail": "0xF4",
+      "uses": 49,
+      "source": "exe1k"
+    },
+    "락": {
+      "lead": "0x79",
+      "trail": "0xF5",
+      "uses": 48,
+      "source": "exe1k"
+    },
+    "쩔": {
+      "lead": "0x79",
+      "trail": "0xF6",
+      "uses": 48,
+      "source": "exe1k"
+    },
+    "켄": {
+      "lead": "0x79",
+      "trail": "0xF7",
+      "uses": 48,
+      "source": "exe1k"
+    },
+    "겟": {
+      "lead": "0x79",
+      "trail": "0xF8",
+      "uses": 47,
+      "source": "exe1k"
+    },
+    "꾸": {
+      "lead": "0x79",
+      "trail": "0xF9",
+      "uses": 47,
+      "source": "exe1k"
+    },
+    "듣": {
+      "lead": "0x79",
+      "trail": "0xFA",
+      "uses": 47,
+      "source": "exe1k"
+    },
+    "렴": {
+      "lead": "0x79",
+      "trail": "0xFB",
+      "uses": 47,
+      "source": "exe1k"
+    },
+    "민": {
+      "lead": "0x79",
+      "trail": "0xFC",
+      "uses": 46,
+      "source": "exe1k"
+    },
+    "압": {
+      "lead": "0x79",
+      "trail": "0xFD",
+      "uses": 46,
+      "source": "exe1k"
+    },
+    "녕": {
+      "lead": "0x79",
+      "trail": "0xFE",
+      "uses": 45,
+      "source": "exe1k"
+    },
+    "늦": {
+      "lead": "0x79",
+      "trail": "0xFF",
+      "uses": 45,
+      "source": "exe1k"
+    },
+    "럽": {
+      "lead": "0x7A",
+      "trail": "0x00",
+      "uses": 45,
+      "source": "exe1k"
+    },
+    "밤": {
+      "lead": "0x7A",
+      "trail": "0x01",
+      "uses": 45,
+      "source": "exe1k"
+    },
+    "벨": {
+      "lead": "0x7A",
+      "trail": "0x02",
+      "uses": 45,
+      "source": "exe1k"
+    },
+    "빼": {
+      "lead": "0x7A",
+      "trail": "0x03",
+      "uses": 45,
+      "source": "exe1k"
+    },
+    "뿌": {
+      "lead": "0x7A",
+      "trail": "0x04",
+      "uses": 45,
+      "source": "exe1k"
+    },
+    "쁜": {
+      "lead": "0x7A",
+      "trail": "0x05",
+      "uses": 45,
+      "source": "exe1k"
+    },
+    "섬": {
+      "lead": "0x7A",
+      "trail": "0x06",
+      "uses": 45,
+      "source": "exe1k"
+    },
+    "억": {
+      "lead": "0x7A",
+      "trail": "0x07",
+      "uses": 45,
+      "source": "exe1k"
+    },
+    "즘": {
+      "lead": "0x7A",
+      "trail": "0x08",
+      "uses": 45,
+      "source": "exe1k"
+    },
+    "큼": {
+      "lead": "0x7A",
+      "trail": "0x09",
+      "uses": 45,
+      "source": "exe1k"
+    },
+    "훌": {
+      "lead": "0x7A",
+      "trail": "0x0A",
+      "uses": 45,
+      "source": "exe1k"
+    },
+    "귀": {
+      "lead": "0x7A",
+      "trail": "0x0B",
+      "uses": 44,
+      "source": "exe1k"
+    },
+    "꺼": {
+      "lead": "0x7A",
+      "trail": "0x0C",
+      "uses": 44,
+      "source": "exe1k"
+    },
+    "멀": {
+      "lead": "0x7A",
+      "trail": "0x0D",
+      "uses": 43,
+      "source": "exe1k"
+    },
+    "색": {
+      "lead": "0x7A",
+      "trail": "0x0E",
+      "uses": 43,
+      "source": "exe1k"
+    },
+    "킬": {
+      "lead": "0x7A",
+      "trail": "0x0F",
+      "uses": 43,
+      "source": "exe1k"
+    },
+    "덕": {
+      "lead": "0x7A",
+      "trail": "0x10",
+      "uses": 42,
+      "source": "exe1k"
+    },
+    "뛰": {
+      "lead": "0x7A",
+      "trail": "0x11",
+      "uses": 42,
+      "source": "exe1k"
+    },
+    "덜": {
+      "lead": "0x7A",
+      "trail": "0x12",
+      "uses": 41,
+      "source": "exe1k"
+    },
+    "며": {
+      "lead": "0x7A",
+      "trail": "0x13",
+      "uses": 41,
+      "source": "exe1k"
+    },
+    "빛": {
+      "lead": "0x7A",
+      "trail": "0x14",
+      "uses": 41,
+      "source": "exe1k"
+    },
+    "퀴": {
+      "lead": "0x7A",
+      "trail": "0x15",
+      "uses": 41,
+      "source": "exe1k"
+    },
+    "획": {
+      "lead": "0x7A",
+      "trail": "0x16",
+      "uses": 41,
+      "source": "exe1k"
+    },
+    "흐": {
+      "lead": "0x7A",
+      "trail": "0x17",
+      "uses": 41,
+      "source": "exe1k"
+    },
+    "광": {
+      "lead": "0x7A",
+      "trail": "0x18",
+      "uses": 40,
+      "source": "exe1k"
+    },
+    "셔": {
+      "lead": "0x7A",
+      "trail": "0x19",
+      "uses": 40,
+      "source": "exe1k"
+    },
+    "척": {
+      "lead": "0x7A",
+      "trail": "0x1A",
+      "uses": 40,
+      "source": "exe1k"
+    },
+    "빌": {
+      "lead": "0x7A",
+      "trail": "0x1B",
+      "uses": 39,
+      "source": "exe1k"
+    },
+    "쉽": {
+      "lead": "0x7A",
+      "trail": "0x1C",
+      "uses": 39,
+      "source": "exe1k"
+    },
+    "쓴": {
+      "lead": "0x7A",
+      "trail": "0x1D",
+      "uses": 39,
+      "source": "exe1k"
+    },
+    "째": {
+      "lead": "0x7A",
+      "trail": "0x1E",
+      "uses": 39,
+      "source": "exe1k"
+    },
+    "듯": {
+      "lead": "0x7A",
+      "trail": "0x1F",
+      "uses": 38,
+      "source": "exe1k"
+    },
+    "족": {
+      "lead": "0x7A",
+      "trail": "0x20",
+      "uses": 38,
+      "source": "exe1k"
+    },
+    "멋": {
+      "lead": "0x7A",
+      "trail": "0x21",
+      "uses": 37,
+      "source": "exe1k"
+    },
+    "믿": {
+      "lead": "0x7A",
+      "trail": "0x22",
+      "uses": 37,
+      "source": "exe1k"
+    },
+    "탄": {
+      "lead": "0x7A",
+      "trail": "0x23",
+      "uses": 37,
+      "source": "exe1k"
+    },
+    "골": {
+      "lead": "0x7A",
+      "trail": "0x24",
+      "uses": 36,
+      "source": "exe1k"
+    },
+    "덩": {
+      "lead": "0x7A",
+      "trail": "0x25",
+      "uses": 36,
+      "source": "exe1k"
+    },
+    "롤": {
+      "lead": "0x7A",
+      "trail": "0x26",
+      "uses": 36,
+      "source": "exe1k"
+    },
+    "죽": {
+      "lead": "0x7A",
+      "trail": "0x27",
+      "uses": 36,
+      "source": "exe1k"
+    },
+    "찬": {
+      "lead": "0x7A",
+      "trail": "0x28",
+      "uses": 36,
+      "source": "exe1k"
+    },
+    "충": {
+      "lead": "0x7A",
+      "trail": "0x29",
+      "uses": 36,
+      "source": "exe1k"
+    },
+    "콘": {
+      "lead": "0x7A",
+      "trail": "0x2A",
+      "uses": 36,
+      "source": "exe1k"
+    },
+    "택": {
+      "lead": "0x7A",
+      "trail": "0x2B",
+      "uses": 36,
+      "source": "exe1k"
+    },
+    "읽": {
+      "lead": "0x7A",
+      "trail": "0x2C",
+      "uses": 35,
+      "source": "exe1k"
+    },
+    "쨌": {
+      "lead": "0x7A",
+      "trail": "0x2D",
+      "uses": 35,
+      "source": "exe1k"
+    },
+    "틈": {
+      "lead": "0x7A",
+      "trail": "0x2E",
+      "uses": 35,
+      "source": "exe1k"
+    },
+    "높": {
+      "lead": "0x7A",
+      "trail": "0x2F",
+      "uses": 34,
+      "source": "exe1k"
+    },
+    "됩": {
+      "lead": "0x7A",
+      "trail": "0x30",
+      "uses": 34,
+      "source": "exe1k"
+    },
+    "맹": {
+      "lead": "0x7A",
+      "trail": "0x31",
+      "uses": 34,
+      "source": "exe1k"
+    },
+    "창": {
+      "lead": "0x7A",
+      "trail": "0x32",
+      "uses": 34,
+      "source": "exe1k"
+    },
+    "팔": {
+      "lead": "0x7A",
+      "trail": "0x33",
+      "uses": 34,
+      "source": "exe1k"
+    },
+    "핑": {
+      "lead": "0x7A",
+      "trail": "0x34",
+      "uses": 34,
+      "source": "exe1k"
+    },
+    "허": {
+      "lead": "0x7A",
+      "trail": "0x35",
+      "uses": 34,
+      "source": "exe1k"
+    },
+    "휴": {
+      "lead": "0x7A",
+      "trail": "0x36",
+      "uses": 34,
+      "source": "exe1k"
+    },
+    "겉": {
+      "lead": "0x7A",
+      "trail": "0x37",
+      "uses": 33,
+      "source": "exe1k"
+    },
+    "뜩": {
+      "lead": "0x7A",
+      "trail": "0x38",
+      "uses": 33,
+      "source": "exe1k"
+    },
+    "령": {
+      "lead": "0x7A",
+      "trail": "0x39",
+      "uses": 33,
+      "source": "exe1k"
+    },
+    "쇼": {
+      "lead": "0x7A",
+      "trail": "0x3A",
+      "uses": 33,
+      "source": "exe1k"
+    },
+    "윽": {
+      "lead": "0x7A",
+      "trail": "0x3B",
+      "uses": 33,
+      "source": "exe1k"
+    },
+    "봉": {
+      "lead": "0x7A",
+      "trail": "0x3C",
+      "uses": 32,
+      "source": "exe1k"
+    },
+    "효": {
+      "lead": "0x7A",
+      "trail": "0x3D",
+      "uses": 32,
+      "source": "exe1k"
+    },
+    "꼭": {
+      "lead": "0x7A",
+      "trail": "0x3E",
+      "uses": 31,
+      "source": "exe1k"
+    },
+    "닌": {
+      "lead": "0x7A",
+      "trail": "0x3F",
+      "uses": 31,
+      "source": "exe1k"
+    },
+    "룰": {
+      "lead": "0x7A",
+      "trail": "0x40",
+      "uses": 31,
+      "source": "exe1k"
+    },
+    "류": {
+      "lead": "0x7A",
+      "trail": "0x41",
+      "uses": 31,
+      "source": "exe1k"
+    },
+    "쁘": {
+      "lead": "0x7A",
+      "trail": "0x42",
+      "uses": 31,
+      "source": "exe1k"
+    },
+    "삼": {
+      "lead": "0x7A",
+      "trail": "0x43",
+      "uses": 31,
+      "source": "exe1k"
+    },
+    "왼": {
+      "lead": "0x7A",
+      "trail": "0x44",
+      "uses": 31,
+      "source": "exe1k"
+    },
+    "페": {
+      "lead": "0x7A",
+      "trail": "0x45",
+      "uses": 31,
+      "source": "exe1k"
+    },
+    "힌": {
+      "lead": "0x7A",
+      "trail": "0x46",
+      "uses": 31,
+      "source": "exe1k"
+    },
+    "덮": {
+      "lead": "0x7A",
+      "trail": "0x47",
+      "uses": 30,
+      "source": "exe1k"
+    },
+    "옆": {
+      "lead": "0x7A",
+      "trail": "0x48",
+      "uses": 30,
+      "source": "exe1k"
+    },
+    "옷": {
+      "lead": "0x7A",
+      "trail": "0x49",
+      "uses": 30,
+      "source": "exe1k"
+    },
+    "탕": {
+      "lead": "0x7A",
+      "trail": "0x4A",
+      "uses": 30,
+      "source": "exe1k"
+    },
+    "투": {
+      "lead": "0x7A",
+      "trail": "0x4B",
+      "uses": 30,
+      "source": "exe1k"
+    },
+    "닥": {
+      "lead": "0x7A",
+      "trail": "0x4C",
+      "uses": 29,
+      "source": "exe1k"
+    },
+    "덴": {
+      "lead": "0x7A",
+      "trail": "0x4D",
+      "uses": 29,
+      "source": "exe1k"
+    },
+    "둥": {
+      "lead": "0x7A",
+      "trail": "0x4E",
+      "uses": 29,
+      "source": "exe1k"
+    },
+    "량": {
+      "lead": "0x7A",
+      "trail": "0x4F",
+      "uses": 29,
+      "source": "exe1k"
+    },
+    "릿": {
+      "lead": "0x7A",
+      "trail": "0x50",
+      "uses": 29,
+      "source": "exe1k"
+    },
+    "킨": {
+      "lead": "0x7A",
+      "trail": "0x51",
+      "uses": 29,
+      "source": "exe1k"
+    },
+    "렁": {
+      "lead": "0x7A",
+      "trail": "0x52",
+      "uses": 28,
+      "source": "exe1k"
+    },
+    "륭": {
+      "lead": "0x7A",
+      "trail": "0x53",
+      "uses": 28,
+      "source": "exe1k"
+    },
+    "밌": {
+      "lead": "0x7A",
+      "trail": "0x54",
+      "uses": 28,
+      "source": "exe1k"
+    },
+    "샷": {
+      "lead": "0x7A",
+      "trail": "0x55",
+      "uses": 28,
+      "source": "exe1k"
+    },
+    "즉": {
+      "lead": "0x7A",
+      "trail": "0x56",
+      "uses": 28,
+      "source": "exe1k"
+    },
+    "쫓": {
+      "lead": "0x7A",
+      "trail": "0x57",
+      "uses": 28,
+      "source": "exe1k"
+    },
+    "철": {
+      "lead": "0x7A",
+      "trail": "0x58",
+      "uses": 28,
+      "source": "exe1k"
+    },
+    "흔": {
+      "lead": "0x7A",
+      "trail": "0x59",
+      "uses": 28,
+      "source": "exe1k"
+    },
+    "ー": {
+      "lead": "0x7A",
+      "trail": "0x5A",
+      "uses": 27,
+      "source": "rom"
+    },
+    "검": {
+      "lead": "0x7A",
+      "trail": "0x5B",
+      "uses": 27,
+      "source": "exe1k"
+    },
+    "겼": {
+      "lead": "0x7A",
+      "trail": "0x5C",
+      "uses": 27,
+      "source": "exe1k"
+    },
+    "꿈": {
+      "lead": "0x7A",
+      "trail": "0x5D",
+      "uses": 27,
+      "source": "exe1k"
+    },
+    "냥": {
+      "lead": "0x7A",
+      "trail": "0x5E",
+      "uses": 27,
+      "source": "exe1k"
+    },
+    "쟁": {
+      "lead": "0x7A",
+      "trail": "0x5F",
+      "uses": 27,
+      "source": "exe1k"
+    },
+    "쳤": {
+      "lead": "0x7A",
+      "trail": "0x60",
+      "uses": 27,
+      "source": "exe1k"
+    },
+    "취": {
+      "lead": "0x7A",
+      "trail": "0x61",
+      "uses": 27,
+      "source": "exe1k"
+    },
+    "황": {
+      "lead": "0x7A",
+      "trail": "0x62",
+      "uses": 27,
+      "source": "exe1k"
+    },
+    "흑": {
+      "lead": "0x7A",
+      "trail": "0x63",
+      "uses": 27,
+      "source": "exe1k"
+    },
+    "끔": {
+      "lead": "0x7A",
+      "trail": "0x64",
+      "uses": 26,
+      "source": "exe1k"
+    },
+    "덤": {
+      "lead": "0x7A",
+      "trail": "0x65",
+      "uses": 26,
+      "source": "exe1k"
+    },
+    "벼": {
+      "lead": "0x7A",
+      "trail": "0x66",
+      "uses": 26,
+      "source": "exe1k"
+    },
+    "얻": {
+      "lead": "0x7A",
+      "trail": "0x67",
+      "uses": 26,
+      "source": "exe1k"
+    },
+    "엇": {
+      "lead": "0x7A",
+      "trail": "0x68",
+      "uses": 26,
+      "source": "exe1k"
+    },
+    "짐": {
+      "lead": "0x7A",
+      "trail": "0x69",
+      "uses": 26,
+      "source": "exe1k"
+    },
+    "쩍": {
+      "lead": "0x7A",
+      "trail": "0x6A",
+      "uses": 26,
+      "source": "exe1k"
+    },
+    "쭉": {
+      "lead": "0x7A",
+      "trail": "0x6B",
+      "uses": 26,
+      "source": "exe1k"
+    },
+    "긋": {
+      "lead": "0x7A",
+      "trail": "0x6C",
+      "uses": 25,
+      "source": "exe1k"
+    },
+    "깨": {
+      "lead": "0x7A",
+      "trail": "0x6D",
+      "uses": 25,
+      "source": "exe1k"
+    },
+    "숭": {
+      "lead": "0x7A",
+      "trail": "0x6E",
+      "uses": 25,
+      "source": "exe1k"
+    },
+    "탓": {
+      "lead": "0x7A",
+      "trail": "0x6F",
+      "uses": 25,
+      "source": "exe1k"
+    },
+    "껏": {
+      "lead": "0x7A",
+      "trail": "0x70",
+      "uses": 24,
+      "source": "exe1k"
+    },
+    "껴": {
+      "lead": "0x7A",
+      "trail": "0x71",
+      "uses": 24,
+      "source": "exe1k"
+    },
+    "낌": {
+      "lead": "0x7A",
+      "trail": "0x72",
+      "uses": 24,
+      "source": "exe1k"
+    },
+    "떡": {
+      "lead": "0x7A",
+      "trail": "0x73",
+      "uses": 24,
+      "source": "exe1k"
+    },
+    "멸": {
+      "lead": "0x7A",
+      "trail": "0x74",
+      "uses": 24,
+      "source": "exe1k"
+    },
+    "밍": {
+      "lead": "0x7A",
+      "trail": "0x75",
+      "uses": 24,
+      "source": "exe1k"
+    },
+    "섀": {
+      "lead": "0x7A",
+      "trail": "0x76",
+      "uses": 24,
+      "source": "exe1k"
+    },
+    "옛": {
+      "lead": "0x7A",
+      "trail": "0x77",
+      "uses": 24,
+      "source": "exe1k"
+    },
+    "햐": {
+      "lead": "0x7A",
+      "trail": "0x78",
+      "uses": 24,
+      "source": "exe1k"
+    },
+    "꽃": {
+      "lead": "0x7A",
+      "trail": "0x79",
+      "uses": 23,
+      "source": "exe1k"
+    },
+    "똑": {
+      "lead": "0x7A",
+      "trail": "0x7A",
+      "uses": 23,
+      "source": "exe1k"
+    },
+    "랍": {
+      "lead": "0x7A",
+      "trail": "0x7B",
+      "uses": 23,
+      "source": "exe1k"
+    },
+    "존": {
+      "lead": "0x7A",
+      "trail": "0x7C",
+      "uses": 23,
+      "source": "exe1k"
+    },
+    "쥐": {
+      "lead": "0x7A",
+      "trail": "0x7D",
+      "uses": 23,
+      "source": "exe1k"
+    },
+    "층": {
+      "lead": "0x7A",
+      "trail": "0x7E",
+      "uses": 23,
+      "source": "exe1k"
+    },
+    "컷": {
+      "lead": "0x7A",
+      "trail": "0x7F",
+      "uses": 23,
+      "source": "exe1k"
+    },
+    "퇴": {
+      "lead": "0x7A",
+      "trail": "0x80",
+      "uses": 23,
+      "source": "exe1k"
+    },
+    "튜": {
+      "lead": "0x7A",
+      "trail": "0x81",
+      "uses": 23,
+      "source": "exe1k"
+    },
+    "농": {
+      "lead": "0x7A",
+      "trail": "0x82",
+      "uses": 22,
+      "source": "exe1k"
+    },
+    "뉴": {
+      "lead": "0x7A",
+      "trail": "0x83",
+      "uses": 22,
+      "source": "exe1k"
+    },
+    "렀": {
+      "lead": "0x7A",
+      "trail": "0x84",
+      "uses": 22,
+      "source": "exe1k"
+    },
+    "슈": {
+      "lead": "0x7A",
+      "trail": "0x85",
+      "uses": 22,
+      "source": "exe1k"
+    },
+    "앉": {
+      "lead": "0x7A",
+      "trail": "0x86",
+      "uses": 22,
+      "source": "exe1k"
+    },
+    "톤": {
+      "lead": "0x7A",
+      "trail": "0x87",
+      "uses": 22,
+      "source": "exe1k"
+    },
+    "팬": {
+      "lead": "0x7A",
+      "trail": "0x88",
+      "uses": 22,
+      "source": "exe1k"
+    },
+    "푸": {
+      "lead": "0x7A",
+      "trail": "0x89",
+      "uses": 22,
+      "source": "exe1k"
+    },
+    "깜": {
+      "lead": "0x7A",
+      "trail": "0x8A",
+      "uses": 21,
+      "source": "exe1k"
+    },
+    "냄": {
+      "lead": "0x7A",
+      "trail": "0x8B",
+      "uses": 21,
+      "source": "exe1k"
+    },
+    "독": {
+      "lead": "0x7A",
+      "trail": "0x8C",
+      "uses": 21,
+      "source": "exe1k"
+    },
+    "뜻": {
+      "lead": "0x7A",
+      "trail": "0x8D",
+      "uses": 21,
+      "source": "exe1k"
+    },
+    "섭": {
+      "lead": "0x7A",
+      "trail": "0x8E",
+      "uses": 21,
+      "source": "exe1k"
+    },
+    "왓": {
+      "lead": "0x7A",
+      "trail": "0x8F",
+      "uses": 21,
+      "source": "exe1k"
+    },
+    "웅": {
+      "lead": "0x7A",
+      "trail": "0x90",
+      "uses": 21,
+      "source": "exe1k"
+    },
+    "찰": {
+      "lead": "0x7A",
+      "trail": "0x91",
+      "uses": 21,
+      "source": "exe1k"
+    },
+    "쳇": {
+      "lead": "0x7A",
+      "trail": "0x92",
+      "uses": 21,
+      "source": "exe1k"
+    },
+    "컨": {
+      "lead": "0x7A",
+      "trail": "0x93",
+      "uses": 21,
+      "source": "exe1k"
+    },
+    "탬": {
+      "lead": "0x7A",
+      "trail": "0x94",
+      "uses": 21,
+      "source": "exe1k"
+    },
+    "풍": {
+      "lead": "0x7A",
+      "trail": "0x95",
+      "uses": 21,
+      "source": "exe1k"
+    },
+    "곧": {
+      "lead": "0x7A",
+      "trail": "0x96",
+      "uses": 20,
+      "source": "exe1k"
+    },
+    "꺄": {
+      "lead": "0x7A",
+      "trail": "0x97",
+      "uses": 20,
+      "source": "exe1k"
+    },
+    "념": {
+      "lead": "0x7A",
+      "trail": "0x98",
+      "uses": 20,
+      "source": "exe1k"
+    },
+    "닐": {
+      "lead": "0x7A",
+      "trail": "0x99",
+      "uses": 20,
+      "source": "exe1k"
+    },
+    "둠": {
+      "lead": "0x7A",
+      "trail": "0x9A",
+      "uses": 20,
+      "source": "exe1k"
+    },
+    "밥": {
+      "lead": "0x7A",
+      "trail": "0x9B",
+      "uses": 20,
+      "source": "exe1k"
+    },
+    "벽": {
+      "lead": "0x7A",
+      "trail": "0x9C",
+      "uses": 20,
+      "source": "exe1k"
+    },
+    "액": {
+      "lead": "0x7A",
+      "trail": "0x9D",
+      "uses": 20,
+      "source": "exe1k"
+    },
+    "쯤": {
+      "lead": "0x7A",
+      "trail": "0x9E",
+      "uses": 20,
+      "source": "exe1k"
+    },
+    "컬": {
+      "lead": "0x7A",
+      "trail": "0x9F",
+      "uses": 20,
+      "source": "exe1k"
+    },
+    "펀": {
+      "lead": "0x7A",
+      "trail": "0xA0",
+      "uses": 20,
+      "source": "exe1k"
+    },
+    "항": {
+      "lead": "0x7A",
+      "trail": "0xA1",
+      "uses": 20,
+      "source": "exe1k"
+    },
+    "깊": {
+      "lead": "0x7A",
+      "trail": "0xA2",
+      "uses": 19,
+      "source": "exe1k"
+    },
+    "꿀": {
+      "lead": "0x7A",
+      "trail": "0xA3",
+      "uses": 19,
+      "source": "exe1k"
+    },
+    "롭": {
+      "lead": "0x7A",
+      "trail": "0xA4",
+      "uses": 19,
+      "source": "exe1k"
+    },
+    "링": {
+      "lead": "0x7A",
+      "trail": "0xA5",
+      "uses": 19,
+      "source": "exe1k"
+    },
+    "묘": {
+      "lead": "0x7A",
+      "trail": "0xA6",
+      "uses": 19,
+      "source": "exe1k"
+    },
+    "빈": {
+      "lead": "0x7A",
+      "trail": "0xA7",
+      "uses": 19,
+      "source": "exe1k"
+    },
+    "씀": {
+      "lead": "0x7A",
+      "trail": "0xA8",
+      "uses": 19,
+      "source": "exe1k"
+    },
+    "콜": {
+      "lead": "0x7A",
+      "trail": "0xA9",
+      "uses": 19,
+      "source": "exe1k"
+    },
+    "협": {
+      "lead": "0x7A",
+      "trail": "0xAA",
+      "uses": 19,
+      "source": "exe1k"
+    },
+    "끌": {
+      "lead": "0x7A",
+      "trail": "0xAB",
+      "uses": 18,
+      "source": "exe1k"
+    },
+    "낡": {
+      "lead": "0x7A",
+      "trail": "0xAC",
+      "uses": 18,
+      "source": "exe1k"
+    },
+    "눌": {
+      "lead": "0x7A",
+      "trail": "0xAD",
+      "uses": 18,
+      "source": "exe1k"
+    },
+    "닉": {
+      "lead": "0x7A",
+      "trail": "0xAE",
+      "uses": 18,
+      "source": "exe1k"
+    },
+    "뚫": {
+      "lead": "0x7A",
+      "trail": "0xAF",
+      "uses": 18,
+      "source": "exe1k"
+    },
+    "백": {
+      "lead": "0x7A",
+      "trail": "0xB0",
+      "uses": 18,
+      "source": "exe1k"
+    },
+    "엉": {
+      "lead": "0x7A",
+      "trail": "0xB1",
+      "uses": 18,
+      "source": "exe1k"
+    },
+    "익": {
+      "lead": "0x7A",
+      "trail": "0xB2",
+      "uses": 18,
+      "source": "exe1k"
+    },
+    "잃": {
+      "lead": "0x7A",
+      "trail": "0xB3",
+      "uses": 18,
+      "source": "exe1k"
+    },
+    "칭": {
+      "lead": "0x7A",
+      "trail": "0xB4",
+      "uses": 18,
+      "source": "exe1k"
+    },
+    "폐": {
+      "lead": "0x7A",
+      "trail": "0xB5",
+      "uses": 18,
+      "source": "exe1k"
+    },
+    "헉": {
+      "lead": "0x7A",
+      "trail": "0xB6",
+      "uses": 18,
+      "source": "exe1k"
+    },
+    "헷": {
+      "lead": "0x7A",
+      "trail": "0xB7",
+      "uses": 18,
+      "source": "exe1k"
+    },
+    "흡": {
+      "lead": "0x7A",
+      "trail": "0xB8",
+      "uses": 18,
+      "source": "exe1k"
+    },
+    "갉": {
+      "lead": "0x7A",
+      "trail": "0xB9",
+      "uses": 17,
+      "source": "exe1k"
+    },
+    "밝": {
+      "lead": "0x7A",
+      "trail": "0xBA",
+      "uses": 17,
+      "source": "exe1k"
+    },
+    "봄": {
+      "lead": "0x7A",
+      "trail": "0xBB",
+      "uses": 17,
+      "source": "exe1k"
+    },
+    "봇": {
+      "lead": "0x7A",
+      "trail": "0xBC",
+      "uses": 17,
+      "source": "exe1k"
+    },
+    "센": {
+      "lead": "0x7A",
+      "trail": "0xBD",
+      "uses": 17,
+      "source": "exe1k"
+    },
+    "암": {
+      "lead": "0x7A",
+      "trail": "0xBE",
+      "uses": 17,
+      "source": "exe1k"
+    },
+    "욕": {
+      "lead": "0x7A",
+      "trail": "0xBF",
+      "uses": 17,
+      "source": "exe1k"
+    },
+    "첨": {
+      "lead": "0x7A",
+      "trail": "0xC0",
+      "uses": 17,
+      "source": "exe1k"
+    },
+    "츄": {
+      "lead": "0x7A",
+      "trail": "0xC1",
+      "uses": 17,
+      "source": "exe1k"
+    },
+    "훗": {
+      "lead": "0x7A",
+      "trail": "0xC2",
+      "uses": 17,
+      "source": "exe1k"
+    },
+    ".": {
+      "lead": "0x7A",
+      "trail": "0xC3",
+      "uses": 16,
+      "source": "rom"
+    },
+    "권": {
+      "lead": "0x7A",
+      "trail": "0xC4",
+      "uses": 16,
+      "source": "exe1k"
+    },
+    "뀌": {
+      "lead": "0x7A",
+      "trail": "0xC5",
+      "uses": 16,
+      "source": "exe1k"
+    },
+    "끊": {
+      "lead": "0x7A",
+      "trail": "0xC6",
+      "uses": 16,
+      "source": "exe1k"
+    },
+    "녁": {
+      "lead": "0x7A",
+      "trail": "0xC7",
+      "uses": 16,
+      "source": "exe1k"
+    },
+    "뒀": {
+      "lead": "0x7A",
+      "trail": "0xC8",
+      "uses": 16,
+      "source": "exe1k"
+    },
+    "땡": {
+      "lead": "0x7A",
+      "trail": "0xC9",
+      "uses": 16,
+      "source": "exe1k"
+    },
+    "략": {
+      "lead": "0x7A",
+      "trail": "0xCA",
+      "uses": 16,
+      "source": "exe1k"
+    },
+    "맙": {
+      "lead": "0x7A",
+      "trail": "0xCB",
+      "uses": 16,
+      "source": "exe1k"
+    },
+    "뿜": {
+      "lead": "0x7A",
+      "trail": "0xCC",
+      "uses": 16,
+      "source": "exe1k"
+    },
+    "셈": {
+      "lead": "0x7A",
+      "trail": "0xCD",
+      "uses": 16,
+      "source": "exe1k"
+    },
+    "쌓": {
+      "lead": "0x7A",
+      "trail": "0xCE",
+      "uses": 16,
+      "source": "exe1k"
+    },
+    "젤": {
+      "lead": "0x7A",
+      "trail": "0xCF",
+      "uses": 16,
+      "source": "exe1k"
+    },
+    "켰": {
+      "lead": "0x7A",
+      "trail": "0xD0",
+      "uses": 16,
+      "source": "exe1k"
+    },
+    "텍": {
+      "lead": "0x7A",
+      "trail": "0xD1",
+      "uses": 16,
+      "source": "exe1k"
+    },
+    "팍": {
+      "lead": "0x7A",
+      "trail": "0xD2",
+      "uses": 16,
+      "source": "exe1k"
+    },
+    "갚": {
+      "lead": "0x7A",
+      "trail": "0xD3",
+      "uses": 15,
+      "source": "exe1k"
+    },
+    "끓": {
+      "lead": "0x7A",
+      "trail": "0xD4",
+      "uses": 15,
+      "source": "exe1k"
+    },
+    "낮": {
+      "lead": "0x7A",
+      "trail": "0xD5",
+      "uses": 15,
+      "source": "exe1k"
+    },
+    "닫": {
+      "lead": "0x7A",
+      "trail": "0xD6",
+      "uses": 15,
+      "source": "exe1k"
+    },
+    "땅": {
+      "lead": "0x7A",
+      "trail": "0xD7",
+      "uses": 15,
+      "source": "exe1k"
+    },
+    "뻐": {
+      "lead": "0x7A",
+      "trail": "0xD8",
+      "uses": 15,
+      "source": "exe1k"
+    },
+    "웨": {
+      "lead": "0x7A",
+      "trail": "0xD9",
+      "uses": 15,
+      "source": "exe1k"
+    },
+    "졸": {
+      "lead": "0x7A",
+      "trail": "0xDA",
+      "uses": 15,
+      "source": "exe1k"
+    },
+    "컹": {
+      "lead": "0x7A",
+      "trail": "0xDB",
+      "uses": 15,
+      "source": "exe1k"
+    },
+    "텅": {
+      "lead": "0x7A",
+      "trail": "0xDC",
+      "uses": 15,
+      "source": "exe1k"
+    },
+    "펄": {
+      "lead": "0x7A",
+      "trail": "0xDD",
+      "uses": 15,
+      "source": "exe1k"
+    },
+    "휘": {
+      "lead": "0x7A",
+      "trail": "0xDE",
+      "uses": 15,
+      "source": "exe1k"
+    },
+    "냉": {
+      "lead": "0x7A",
+      "trail": "0xDF",
+      "uses": 14,
+      "source": "exe1k"
+    },
+    "둑": {
+      "lead": "0x7A",
+      "trail": "0xE0",
+      "uses": 14,
+      "source": "exe1k"
+    },
+    "랬": {
+      "lead": "0x7A",
+      "trail": "0xE1",
+      "uses": 14,
+      "source": "exe1k"
+    },
+    "렵": {
+      "lead": "0x7A",
+      "trail": "0xE2",
+      "uses": 14,
+      "source": "exe1k"
+    },
+    "릅": {
+      "lead": "0x7A",
+      "trail": "0xE3",
+      "uses": 14,
+      "source": "exe1k"
+    },
+    "뱀": {
+      "lead": "0x7A",
+      "trail": "0xE4",
+      "uses": 14,
+      "source": "exe1k"
+    },
+    "뵙": {
+      "lead": "0x7A",
+      "trail": "0xE5",
+      "uses": 14,
+      "source": "exe1k"
+    },
+    "뽀": {
+      "lead": "0x7A",
+      "trail": "0xE6",
+      "uses": 14,
+      "source": "exe1k"
+    },
+    "쌀": {
+      "lead": "0x7A",
+      "trail": "0xE7",
+      "uses": 14,
+      "source": "exe1k"
+    },
+    "앙": {
+      "lead": "0x7A",
+      "trail": "0xE8",
+      "uses": 14,
+      "source": "exe1k"
+    },
+    "왕": {
+      "lead": "0x7A",
+      "trail": "0xE9",
+      "uses": 14,
+      "source": "exe1k"
+    },
+    "잇": {
+      "lead": "0x7A",
+      "trail": "0xEA",
+      "uses": 14,
+      "source": "exe1k"
+    },
+    "쿡": {
+      "lead": "0x7A",
+      "trail": "0xEB",
+      "uses": 14,
+      "source": "exe1k"
+    },
+    "큭": {
+      "lead": "0x7A",
+      "trail": "0xEC",
+      "uses": 14,
+      "source": "exe1k"
+    },
+    "툴": {
+      "lead": "0x7A",
+      "trail": "0xED",
+      "uses": 14,
+      "source": "exe1k"
+    },
+    "홀": {
+      "lead": "0x7A",
+      "trail": "0xEE",
+      "uses": 14,
+      "source": "exe1k"
+    },
+    "궁": {
+      "lead": "0x7A",
+      "trail": "0xEF",
+      "uses": 13,
+      "source": "exe1k"
+    },
+    "꼴": {
+      "lead": "0x7A",
+      "trail": "0xF0",
+      "uses": 13,
+      "source": "exe1k"
+    },
+    "낙": {
+      "lead": "0x7A",
+      "trail": "0xF1",
+      "uses": 13,
+      "source": "exe1k"
+    },
+    "랄": {
+      "lead": "0x7A",
+      "trail": "0xF2",
+      "uses": 13,
+      "source": "exe1k"
+    },
+    "밑": {
+      "lead": "0x7A",
+      "trail": "0xF3",
+      "uses": 13,
+      "source": "exe1k"
+    },
+    "씬": {
+      "lead": "0x7A",
+      "trail": "0xF4",
+      "uses": 13,
+      "source": "exe1k"
+    },
+    "월": {
+      "lead": "0x7A",
+      "trail": "0xF5",
+      "uses": 13,
+      "source": "exe1k"
+    },
+    "윈": {
+      "lead": "0x7A",
+      "trail": "0xF6",
+      "uses": 13,
+      "source": "exe1k"
+    },
+    "춘": {
+      "lead": "0x7A",
+      "trail": "0xF7",
+      "uses": 13,
+      "source": "exe1k"
+    },
+    "틸": {
+      "lead": "0x7A",
+      "trail": "0xF8",
+      "uses": 13,
+      "source": "exe1k"
+    },
+    "객": {
+      "lead": "0x7A",
+      "trail": "0xF9",
+      "uses": 12,
+      "source": "exe1k"
+    },
+    "극": {
+      "lead": "0x7A",
+      "trail": "0xFA",
+      "uses": 12,
+      "source": "exe1k"
+    },
+    "꿔": {
+      "lead": "0x7A",
+      "trail": "0xFB",
+      "uses": 12,
+      "source": "exe1k"
+    },
+    "납": {
+      "lead": "0x7A",
+      "trail": "0xFC",
+      "uses": 12,
+      "source": "exe1k"
+    },
+    "닦": {
+      "lead": "0x7A",
+      "trail": "0xFD",
+      "uses": 12,
+      "source": "exe1k"
+    },
+    "뒷": {
+      "lead": "0x7A",
+      "trail": "0xFE",
+      "uses": 12,
+      "source": "exe1k"
+    },
+    "렌": {
+      "lead": "0x7A",
+      "trail": "0xFF",
+      "uses": 12,
+      "source": "exe1k"
+    },
+    "련": {
+      "lead": "0xC5",
+      "trail": "0x00",
+      "uses": 12,
+      "source": "exe1k"
+    },
+    "묻": {
+      "lead": "0xC5",
+      "trail": "0x01",
+      "uses": 12,
+      "source": "exe1k"
+    },
+    "솔": {
+      "lead": "0xC5",
+      "trail": "0x02",
+      "uses": 12,
+      "source": "exe1k"
+    },
+    "톱": {
+      "lead": "0xC5",
+      "trail": "0x03",
+      "uses": 12,
+      "source": "exe1k"
+    },
+    "픈": {
+      "lead": "0xC5",
+      "trail": "0x04",
+      "uses": 12,
+      "source": "exe1k"
+    },
+    "핀": {
+      "lead": "0xC5",
+      "trail": "0x05",
+      "uses": 12,
+      "source": "exe1k"
+    },
+    "흉": {
+      "lead": "0xC5",
+      "trail": "0x06",
+      "uses": 12,
+      "source": "exe1k"
+    },
+    "규": {
+      "lead": "0xC5",
+      "trail": "0x07",
+      "uses": 11,
+      "source": "exe1k"
+    },
+    "깔": {
+      "lead": "0xC5",
+      "trail": "0x08",
+      "uses": 11,
+      "source": "exe1k"
+    },
+    "꾼": {
+      "lead": "0xC5",
+      "trail": "0x09",
+      "uses": 11,
+      "source": "exe1k"
+    },
+    "닙": {
+      "lead": "0xC5",
+      "trail": "0x0A",
+      "uses": 11,
+      "source": "exe1k"
+    },
+    "딸": {
+      "lead": "0xC5",
+      "trail": "0x0B",
+      "uses": 11,
+      "source": "exe1k"
+    },
+    "띄": {
+      "lead": "0xC5",
+      "trail": "0x0C",
+      "uses": 11,
+      "source": "exe1k"
+    },
+    "렬": {
+      "lead": "0xC5",
+      "trail": "0x0D",
+      "uses": 11,
+      "source": "exe1k"
+    },
+    "몫": {
+      "lead": "0xC5",
+      "trail": "0x0E",
+      "uses": 11,
+      "source": "exe1k"
+    },
+    "묵": {
+      "lead": "0xC5",
+      "trail": "0x0F",
+      "uses": 11,
+      "source": "exe1k"
+    },
+    "북": {
+      "lead": "0xC5",
+      "trail": "0x10",
+      "uses": 11,
+      "source": "exe1k"
+    },
+    "셀": {
+      "lead": "0xC5",
+      "trail": "0x11",
+      "uses": 11,
+      "source": "exe1k"
+    },
+    "슴": {
+      "lead": "0xC5",
+      "trail": "0x12",
+      "uses": 11,
+      "source": "exe1k"
+    },
+    "쌍": {
+      "lead": "0xC5",
+      "trail": "0x13",
+      "uses": 11,
+      "source": "exe1k"
+    },
+    "엽": {
+      "lead": "0xC5",
+      "trail": "0x14",
+      "uses": 11,
+      "source": "exe1k"
+    },
+    "젊": {
+      "lead": "0xC5",
+      "trail": "0x15",
+      "uses": 11,
+      "source": "exe1k"
+    },
+    "콤": {
+      "lead": "0xC5",
+      "trail": "0x16",
+      "uses": 11,
+      "source": "exe1k"
+    },
+    "텔": {
+      "lead": "0xC5",
+      "trail": "0x17",
+      "uses": 11,
+      "source": "exe1k"
+    },
+    "팩": {
+      "lead": "0xC5",
+      "trail": "0x18",
+      "uses": 11,
+      "source": "exe1k"
+    },
+    "펑": {
+      "lead": "0xC5",
+      "trail": "0x19",
+      "uses": 11,
+      "source": "exe1k"
+    },
+    "혔": {
+      "lead": "0xC5",
+      "trail": "0x1A",
+      "uses": 11,
+      "source": "exe1k"
+    },
+    "갯": {
+      "lead": "0xC5",
+      "trail": "0x1B",
+      "uses": 10,
+      "source": "exe1k"
+    },
+    "낭": {
+      "lead": "0xC5",
+      "trail": "0x1C",
+      "uses": 10,
+      "source": "exe1k"
+    },
+    "닝": {
+      "lead": "0xC5",
+      "trail": "0x1D",
+      "uses": 10,
+      "source": "exe1k"
+    },
+    "닮": {
+      "lead": "0xC5",
+      "trail": "0x1E",
+      "uses": 10,
+      "source": "exe1k"
+    },
+    "둔": {
+      "lead": "0xC5",
+      "trail": "0x1F",
+      "uses": 10,
+      "source": "exe1k"
+    },
+    "땐": {
+      "lead": "0xC5",
+      "trail": "0x20",
+      "uses": 10,
+      "source": "exe1k"
+    },
+    "뚝": {
+      "lead": "0xC5",
+      "trail": "0x21",
+      "uses": 10,
+      "source": "exe1k"
+    },
+    "럭": {
+      "lead": "0xC5",
+      "trail": "0x22",
+      "uses": 10,
+      "source": "exe1k"
+    },
+    "뻔": {
+      "lead": "0xC5",
+      "trail": "0x23",
+      "uses": 10,
+      "source": "exe1k"
+    },
+    "샀": {
+      "lead": "0xC5",
+      "trail": "0x24",
+      "uses": 10,
+      "source": "exe1k"
+    },
+    "셋": {
+      "lead": "0xC5",
+      "trail": "0x25",
+      "uses": 10,
+      "source": "exe1k"
+    },
+    "솜": {
+      "lead": "0xC5",
+      "trail": "0x26",
+      "uses": 10,
+      "source": "exe1k"
+    },
+    "싹": {
+      "lead": "0xC5",
+      "trail": "0x27",
+      "uses": 10,
+      "source": "exe1k"
+    },
+    "쎄": {
+      "lead": "0xC5",
+      "trail": "0x28",
+      "uses": 10,
+      "source": "exe1k"
+    },
+    "씩": {
+      "lead": "0xC5",
+      "trail": "0x29",
+      "uses": 10,
+      "source": "exe1k"
+    },
+    "엿": {
+      "lead": "0xC5",
+      "trail": "0x2A",
+      "uses": 10,
+      "source": "exe1k"
+    },
+    "옮": {
+      "lead": "0xC5",
+      "trail": "0x2B",
+      "uses": 10,
+      "source": "exe1k"
+    },
+    "율": {
+      "lead": "0xC5",
+      "trail": "0x2C",
+      "uses": 10,
+      "source": "exe1k"
+    },
+    "좁": {
+      "lead": "0xC5",
+      "trail": "0x2D",
+      "uses": 10,
+      "source": "exe1k"
+    },
+    "좌": {
+      "lead": "0xC5",
+      "trail": "0x2E",
+      "uses": 10,
+      "source": "exe1k"
+    },
+    "찢": {
+      "lead": "0xC5",
+      "trail": "0x2F",
+      "uses": 10,
+      "source": "exe1k"
+    },
+    "칙": {
+      "lead": "0xC5",
+      "trail": "0x30",
+      "uses": 10,
+      "source": "exe1k"
+    },
+    "턴": {
+      "lead": "0xC5",
+      "trail": "0x31",
+      "uses": 10,
+      "source": "exe1k"
+    },
+    "폰": {
+      "lead": "0xC5",
+      "trail": "0x32",
+      "uses": 10,
+      "source": "exe1k"
+    },
+    "헛": {
+      "lead": "0xC5",
+      "trail": "0x33",
+      "uses": 10,
+      "source": "exe1k"
+    },
+    "김": {
+      "lead": "0xC5",
+      "trail": "0x34",
+      "uses": 9,
+      "source": "exe1k"
+    },
+    "띠": {
+      "lead": "0xC5",
+      "trail": "0x35",
+      "uses": 9,
+      "source": "exe1k"
+    },
+    "랙": {
+      "lead": "0xC5",
+      "trail": "0x36",
+      "uses": 9,
+      "source": "exe1k"
+    },
+    "룸": {
+      "lead": "0xC5",
+      "trail": "0x37",
+      "uses": 9,
+      "source": "exe1k"
+    },
+    "률": {
+      "lead": "0xC5",
+      "trail": "0x38",
+      "uses": 9,
+      "source": "exe1k"
+    },
+    "벤": {
+      "lead": "0xC5",
+      "trail": "0x39",
+      "uses": 9,
+      "source": "exe1k"
+    },
+    "붕": {
+      "lead": "0xC5",
+      "trail": "0x3A",
+      "uses": 9,
+      "source": "exe1k"
+    },
+    "뻗": {
+      "lead": "0xC5",
+      "trail": "0x3B",
+      "uses": 9,
+      "source": "exe1k"
+    },
+    "쇄": {
+      "lead": "0xC5",
+      "trail": "0x3C",
+      "uses": 9,
+      "source": "exe1k"
+    },
+    "숏": {
+      "lead": "0xC5",
+      "trail": "0x3D",
+      "uses": 9,
+      "source": "exe1k"
+    },
+    "쑥": {
+      "lead": "0xC5",
+      "trail": "0x3E",
+      "uses": 9,
+      "source": "exe1k"
+    },
+    "얀": {
+      "lead": "0xC5",
+      "trail": "0x3F",
+      "uses": 9,
+      "source": "exe1k"
+    },
+    "칫": {
+      "lead": "0xC5",
+      "trail": "0x40",
+      "uses": 9,
+      "source": "exe1k"
+    },
+    "캇": {
+      "lead": "0xC5",
+      "trail": "0x41",
+      "uses": 9,
+      "source": "exe1k"
+    },
+    "쿵": {
+      "lead": "0xC5",
+      "trail": "0x42",
+      "uses": 9,
+      "source": "exe1k"
+    },
+    "튀": {
+      "lead": "0xC5",
+      "trail": "0x43",
+      "uses": 9,
+      "source": "exe1k"
+    },
+    "폼": {
+      "lead": "0xC5",
+      "trail": "0x44",
+      "uses": 9,
+      "source": "exe1k"
+    },
+    "퐁": {
+      "lead": "0xC5",
+      "trail": "0x45",
+      "uses": 9,
+      "source": "exe1k"
+    },
+    "훙": {
+      "lead": "0xC5",
+      "trail": "0x46",
+      "uses": 9,
+      "source": "exe1k"
+    },
+    "흘": {
+      "lead": "0xC5",
+      "trail": "0x47",
+      "uses": 9,
+      "source": "exe1k"
+    },
+    "흩": {
+      "lead": "0xC5",
+      "trail": "0x48",
+      "uses": 9,
+      "source": "exe1k"
+    },
+    "곡": {
+      "lead": "0xC5",
+      "trail": "0x49",
+      "uses": 8,
+      "source": "exe1k"
+    },
+    "낀": {
+      "lead": "0xC5",
+      "trail": "0x4A",
+      "uses": 8,
+      "source": "exe1k"
+    },
+    "눗": {
+      "lead": "0xC5",
+      "trail": "0x4B",
+      "uses": 8,
+      "source": "exe1k"
+    },
+    "댈": {
+      "lead": "0xC5",
+      "trail": "0x4C",
+      "uses": 8,
+      "source": "exe1k"
+    },
+    "뜬": {
+      "lead": "0xC5",
+      "trail": "0x4D",
+      "uses": 8,
+      "source": "exe1k"
+    },
+    "랠": {
+      "lead": "0xC5",
+      "trail": "0x4E",
+      "uses": 8,
+      "source": "exe1k"
+    },
+    "룩": {
+      "lead": "0xC5",
+      "trail": "0x4F",
+      "uses": 8,
+      "source": "exe1k"
+    },
+    "릭": {
+      "lead": "0xC5",
+      "trail": "0x50",
+      "uses": 8,
+      "source": "exe1k"
+    },
+    "맥": {
+      "lead": "0xC5",
+      "trail": "0x51",
+      "uses": 8,
+      "source": "exe1k"
+    },
+    "몽": {
+      "lead": "0xC5",
+      "trail": "0x52",
+      "uses": 8,
+      "source": "exe1k"
+    },
+    "삭": {
+      "lead": "0xC5",
+      "trail": "0x53",
+      "uses": 8,
+      "source": "exe1k"
+    },
+    "솟": {
+      "lead": "0xC5",
+      "trail": "0x54",
+      "uses": 8,
+      "source": "exe1k"
+    },
+    "싱": {
+      "lead": "0xC5",
+      "trail": "0x55",
+      "uses": 8,
+      "source": "exe1k"
+    },
+    "옹": {
+      "lead": "0xC5",
+      "trail": "0x56",
+      "uses": 8,
+      "source": "exe1k"
+    },
+    "잉": {
+      "lead": "0xC5",
+      "trail": "0x57",
+      "uses": 8,
+      "source": "exe1k"
+    },
+    "쪼": {
+      "lead": "0xC5",
+      "trail": "0x58",
+      "uses": 8,
+      "source": "exe1k"
+    },
+    "쭐": {
+      "lead": "0xC5",
+      "trail": "0x59",
+      "uses": 8,
+      "source": "exe1k"
+    },
+    "찌": {
+      "lead": "0xC5",
+      "trail": "0x5A",
+      "uses": 8,
+      "source": "exe1k"
+    },
+    "췄": {
+      "lead": "0xC5",
+      "trail": "0x5B",
+      "uses": 8,
+      "source": "exe1k"
+    },
+    "칵": {
+      "lead": "0xC5",
+      "trail": "0x5C",
+      "uses": 8,
+      "source": "exe1k"
+    },
+    "쿨": {
+      "lead": "0xC5",
+      "trail": "0x5D",
+      "uses": 8,
+      "source": "exe1k"
+    },
+    "퀸": {
+      "lead": "0xC5",
+      "trail": "0x5E",
+      "uses": 8,
+      "source": "exe1k"
+    },
+    "탐": {
+      "lead": "0xC5",
+      "trail": "0x5F",
+      "uses": 8,
+      "source": "exe1k"
+    },
+    "털": {
+      "lead": "0xC5",
+      "trail": "0x60",
+      "uses": 8,
+      "source": "exe1k"
+    },
+    "갇": {
+      "lead": "0xC5",
+      "trail": "0x61",
+      "uses": 7,
+      "source": "exe1k"
+    },
+    "낫": {
+      "lead": "0xC5",
+      "trail": "0x62",
+      "uses": 7,
+      "source": "exe1k"
+    },
+    "넓": {
+      "lead": "0xC5",
+      "trail": "0x63",
+      "uses": 7,
+      "source": "exe1k"
+    },
+    "둡": {
+      "lead": "0xC5",
+      "trail": "0x64",
+      "uses": 7,
+      "source": "exe1k"
+    },
+    "롯": {
+      "lead": "0xC5",
+      "trail": "0x65",
+      "uses": 7,
+      "source": "exe1k"
+    },
+    "몬": {
+      "lead": "0xC5",
+      "trail": "0x66",
+      "uses": 7,
+      "source": "exe1k"
+    },
+    "벅": {
+      "lead": "0xC5",
+      "trail": "0x67",
+      "uses": 7,
+      "source": "exe1k"
+    },
+    "뷔": {
+      "lead": "0xC5",
+      "trail": "0x68",
+      "uses": 7,
+      "source": "exe1k"
+    },
+    "뷰": {
+      "lead": "0xC5",
+      "trail": "0x69",
+      "uses": 7,
+      "source": "exe1k"
+    },
+    "빤": {
+      "lead": "0xC5",
+      "trail": "0x6A",
+      "uses": 7,
+      "source": "exe1k"
+    },
+    "뺏": {
+      "lead": "0xC5",
+      "trail": "0x6B",
+      "uses": 7,
+      "source": "exe1k"
+    },
+    "샤": {
+      "lead": "0xC5",
+      "trail": "0x6C",
+      "uses": 7,
+      "source": "exe1k"
+    },
+    "숫": {
+      "lead": "0xC5",
+      "trail": "0x6D",
+      "uses": 7,
+      "source": "exe1k"
+    },
+    "썩": {
+      "lead": "0xC5",
+      "trail": "0x6E",
+      "uses": 7,
+      "source": "exe1k"
+    },
+    "욱": {
+      "lead": "0xC5",
+      "trail": "0x6F",
+      "uses": 7,
+      "source": "exe1k"
+    },
+    "잎": {
+      "lead": "0xC5",
+      "trail": "0x70",
+      "uses": 7,
+      "source": "exe1k"
+    },
+    "줌": {
+      "lead": "0xC5",
+      "trail": "0x71",
+      "uses": 7,
+      "source": "exe1k"
+    },
+    "쥔": {
+      "lead": "0xC5",
+      "trail": "0x72",
+      "uses": 7,
+      "source": "exe1k"
+    },
+    "캔": {
+      "lead": "0xC5",
+      "trail": "0x73",
+      "uses": 7,
+      "source": "exe1k"
+    },
+    "펜": {
+      "lead": "0xC5",
+      "trail": "0x74",
+      "uses": 7,
+      "source": "exe1k"
+    },
+    "펼": {
+      "lead": "0xC5",
+      "trail": "0x75",
+      "uses": 7,
+      "source": "exe1k"
+    },
+    "푹": {
+      "lead": "0xC5",
+      "trail": "0x76",
+      "uses": 7,
+      "source": "exe1k"
+    },
+    "헴": {
+      "lead": "0xC5",
+      "trail": "0x77",
+      "uses": 7,
+      "source": "exe1k"
+    },
+    "혈": {
+      "lead": "0xC5",
+      "trail": "0x78",
+      "uses": 7,
+      "source": "exe1k"
+    },
+    "훨": {
+      "lead": "0xC5",
+      "trail": "0x79",
+      "uses": 7,
+      "source": "exe1k"
+    },
+    "힛": {
+      "lead": "0xC5",
+      "trail": "0x7A",
+      "uses": 7,
+      "source": "exe1k"
+    },
+    "걷": {
+      "lead": "0xC5",
+      "trail": "0x7B",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "괘": {
+      "lead": "0xC5",
+      "trail": "0x7C",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "굳": {
+      "lead": "0xC5",
+      "trail": "0x7D",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "꽁": {
+      "lead": "0xC5",
+      "trail": "0x7E",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "꽂": {
+      "lead": "0xC5",
+      "trail": "0x7F",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "끗": {
+      "lead": "0xC5",
+      "trail": "0x80",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "끙": {
+      "lead": "0xC5",
+      "trail": "0x81",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "낳": {
+      "lead": "0xC5",
+      "trail": "0x82",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "녹": {
+      "lead": "0xC5",
+      "trail": "0x83",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "눕": {
+      "lead": "0xC5",
+      "trail": "0x84",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "늬": {
+      "lead": "0xC5",
+      "trail": "0x85",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "댄": {
+      "lead": "0xC5",
+      "trail": "0x86",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "델": {
+      "lead": "0xC5",
+      "trail": "0x87",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "돕": {
+      "lead": "0xC5",
+      "trail": "0x88",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "땠": {
+      "lead": "0xC5",
+      "trail": "0x89",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "맣": {
+      "lead": "0xC5",
+      "trail": "0x8A",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "므": {
+      "lead": "0xC5",
+      "trail": "0x8B",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "빅": {
+      "lead": "0xC5",
+      "trail": "0x8C",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "뽑": {
+      "lead": "0xC5",
+      "trail": "0x8D",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "뿔": {
+      "lead": "0xC5",
+      "trail": "0x8E",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "삑": {
+      "lead": "0xC5",
+      "trail": "0x8F",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "샅": {
+      "lead": "0xC5",
+      "trail": "0x90",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "숲": {
+      "lead": "0xC5",
+      "trail": "0x91",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "쉿": {
+      "lead": "0xC5",
+      "trail": "0x92",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "슷": {
+      "lead": "0xC5",
+      "trail": "0x93",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "쏟": {
+      "lead": "0xC5",
+      "trail": "0x94",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "얌": {
+      "lead": "0xC5",
+      "trail": "0x95",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "얕": {
+      "lead": "0xC5",
+      "trail": "0x96",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "옵": {
+      "lead": "0xC5",
+      "trail": "0x97",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "줍": {
+      "lead": "0xC5",
+      "trail": "0x98",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "짚": {
+      "lead": "0xC5",
+      "trail": "0x99",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "쩡": {
+      "lead": "0xC5",
+      "trail": "0x9A",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "첫": {
+      "lead": "0xC5",
+      "trail": "0x9B",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "촉": {
+      "lead": "0xC5",
+      "trail": "0x9C",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "쾅": {
+      "lead": "0xC5",
+      "trail": "0x9D",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "탑": {
+      "lead": "0xC5",
+      "trail": "0x9E",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "헌": {
+      "lead": "0xC5",
+      "trail": "0x9F",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "헬": {
+      "lead": "0xC5",
+      "trail": "0xA0",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "홈": {
+      "lead": "0xC5",
+      "trail": "0xA1",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "휠": {
+      "lead": "0xC5",
+      "trail": "0xA2",
+      "uses": 6,
+      "source": "exe1k"
+    },
+    "갬": {
+      "lead": "0xC5",
+      "trail": "0xA3",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "걔": {
+      "lead": "0xC5",
+      "trail": "0xA4",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "겸": {
+      "lead": "0xC5",
+      "trail": "0xA5",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "곰": {
+      "lead": "0xC5",
+      "trail": "0xA6",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "괭": {
+      "lead": "0xC5",
+      "trail": "0xA7",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "깝": {
+      "lead": "0xC5",
+      "trail": "0xA8",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "꼼": {
+      "lead": "0xC5",
+      "trail": "0xA9",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "꽝": {
+      "lead": "0xC5",
+      "trail": "0xAA",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "끈": {
+      "lead": "0xC5",
+      "trail": "0xAB",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "냅": {
+      "lead": "0xC5",
+      "trail": "0xAC",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "눠": {
+      "lead": "0xC5",
+      "trail": "0xAD",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "늙": {
+      "lead": "0xC5",
+      "trail": "0xAE",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "닿": {
+      "lead": "0xC5",
+      "trail": "0xAF",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "덥": {
+      "lead": "0xC5",
+      "trail": "0xB0",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "듭": {
+      "lead": "0xC5",
+      "trail": "0xB1",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "딩": {
+      "lead": "0xC5",
+      "trail": "0xB2",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "롱": {
+      "lead": "0xC5",
+      "trail": "0xB3",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "뤄": {
+      "lead": "0xC5",
+      "trail": "0xB4",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "밟": {
+      "lead": "0xC5",
+      "trail": "0xB5",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "밴": {
+      "lead": "0xC5",
+      "trail": "0xB6",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "벗": {
+      "lead": "0xC5",
+      "trail": "0xB7",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "봅": {
+      "lead": "0xC5",
+      "trail": "0xB8",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "빡": {
+      "lead": "0xC5",
+      "trail": "0xB9",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "뼈": {
+      "lead": "0xC5",
+      "trail": "0xBA",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "섣": {
+      "lead": "0xC5",
+      "trail": "0xBB",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "섯": {
+      "lead": "0xC5",
+      "trail": "0xBC",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "싼": {
+      "lead": "0xC5",
+      "trail": "0xBD",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "썼": {
+      "lead": "0xC5",
+      "trail": "0xBE",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "앵": {
+      "lead": "0xC5",
+      "trail": "0xBF",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "얄": {
+      "lead": "0xC5",
+      "trail": "0xC0",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "얽": {
+      "lead": "0xC5",
+      "trail": "0xC1",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "염": {
+      "lead": "0xC5",
+      "trail": "0xC2",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "챌": {
+      "lead": "0xC5",
+      "trail": "0xC3",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "챠": {
+      "lead": "0xC5",
+      "trail": "0xC4",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "캡": {
+      "lead": "0xC5",
+      "trail": "0xC5",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "컥": {
+      "lead": "0xC5",
+      "trail": "0xC6",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "톨": {
+      "lead": "0xC5",
+      "trail": "0xC7",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "팡": {
+      "lead": "0xC5",
+      "trail": "0xC8",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "펠": {
+      "lead": "0xC5",
+      "trail": "0xC9",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "햇": {
+      "lead": "0xC5",
+      "trail": "0xCA",
+      "uses": 5,
+      "source": "exe1k"
+    },
+    "갸": {
+      "lead": "0xC5",
+      "trail": "0xCB",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "겪": {
+      "lead": "0xC5",
+      "trail": "0xCC",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "겹": {
+      "lead": "0xC5",
+      "trail": "0xCD",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "곁": {
+      "lead": "0xC5",
+      "trail": "0xCE",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "굵": {
+      "lead": "0xC5",
+      "trail": "0xCF",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "굿": {
+      "lead": "0xC5",
+      "trail": "0xD0",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "꼈": {
+      "lead": "0xC5",
+      "trail": "0xD1",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "꿍": {
+      "lead": "0xC5",
+      "trail": "0xD2",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "꿨": {
+      "lead": "0xC5",
+      "trail": "0xD3",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "낯": {
+      "lead": "0xC5",
+      "trail": "0xD4",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "넌": {
+      "lead": "0xC5",
+      "trail": "0xD5",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "넬": {
+      "lead": "0xC5",
+      "trail": "0xD6",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "놔": {
+      "lead": "0xC5",
+      "trail": "0xD7",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "놨": {
+      "lead": "0xC5",
+      "trail": "0xD8",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "눅": {
+      "lead": "0xC5",
+      "trail": "0xD9",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "뉘": {
+      "lead": "0xC5",
+      "trail": "0xDA",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "닛": {
+      "lead": "0xC5",
+      "trail": "0xDB",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "닷": {
+      "lead": "0xC5",
+      "trail": "0xDC",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "댔": {
+      "lead": "0xC5",
+      "trail": "0xDD",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "덫": {
+      "lead": "0xC5",
+      "trail": "0xDE",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "듦": {
+      "lead": "0xC5",
+      "trail": "0xDF",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "딴": {
+      "lead": "0xC5",
+      "trail": "0xE0",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "떴": {
+      "lead": "0xC5",
+      "trail": "0xE1",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "떼": {
+      "lead": "0xC5",
+      "trail": "0xE2",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "뚱": {
+      "lead": "0xC5",
+      "trail": "0xE3",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "랏": {
+      "lead": "0xC5",
+      "trail": "0xE4",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "멧": {
+      "lead": "0xC5",
+      "trail": "0xE5",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "볍": {
+      "lead": "0xC5",
+      "trail": "0xE6",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "빚": {
+      "lead": "0xC5",
+      "trail": "0xE7",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "빵": {
+      "lead": "0xC5",
+      "trail": "0xE8",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "빽": {
+      "lead": "0xC5",
+      "trail": "0xE9",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "샌": {
+      "lead": "0xC5",
+      "trail": "0xEA",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "숍": {
+      "lead": "0xC5",
+      "trail": "0xEB",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "숴": {
+      "lead": "0xC5",
+      "trail": "0xEC",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "슐": {
+      "lead": "0xC5",
+      "trail": "0xED",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "앤": {
+      "lead": "0xC5",
+      "trail": "0xEE",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "앨": {
+      "lead": "0xC5",
+      "trail": "0xEF",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "엣": {
+      "lead": "0xC5",
+      "trail": "0xF0",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "읏": {
+      "lead": "0xC5",
+      "trail": "0xF1",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "짖": {
+      "lead": "0xC5",
+      "trail": "0xF2",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "챘": {
+      "lead": "0xC5",
+      "trail": "0xF3",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "컸": {
+      "lead": "0xC5",
+      "trail": "0xF4",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "킷": {
+      "lead": "0xC5",
+      "trail": "0xF5",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "팟": {
+      "lead": "0xC5",
+      "trail": "0xF6",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "팽": {
+      "lead": "0xC5",
+      "trail": "0xF7",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "픔": {
+      "lead": "0xC5",
+      "trail": "0xF8",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "혜": {
+      "lead": "0xC5",
+      "trail": "0xF9",
+      "uses": 4,
+      "source": "exe1k"
+    },
+    "%": {
+      "lead": "0xC5",
+      "trail": "0xFA",
+      "uses": 3,
+      "source": "rom"
+    },
+    "값": {
+      "lead": "0xC5",
+      "trail": "0xFB",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "갓": {
+      "lead": "0xC5",
+      "trail": "0xFC",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "궂": {
+      "lead": "0xC5",
+      "trail": "0xFD",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "긁": {
+      "lead": "0xC5",
+      "trail": "0xFE",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "깃": {
+      "lead": "0xC5",
+      "trail": "0xFF",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "깍": {
+      "lead": "0xC6",
+      "trail": "0x00",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "꺾": {
+      "lead": "0xC6",
+      "trail": "0x01",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "꽉": {
+      "lead": "0xC6",
+      "trail": "0x02",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "꿩": {
+      "lead": "0xC6",
+      "trail": "0x03",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "뇨": {
+      "lead": "0xC6",
+      "trail": "0x04",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "늠": {
+      "lead": "0xC6",
+      "trail": "0x05",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "댁": {
+      "lead": "0xC6",
+      "trail": "0x06",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "뎌": {
+      "lead": "0xC6",
+      "trail": "0x07",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "돋": {
+      "lead": "0xC6",
+      "trail": "0x08",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "듬": {
+      "lead": "0xC6",
+      "trail": "0x09",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "뜯": {
+      "lead": "0xC6",
+      "trail": "0x0A",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "뜰": {
+      "lead": "0xC6",
+      "trail": "0x0B",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "랫": {
+      "lead": "0xC6",
+      "trail": "0x0C",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "랴": {
+      "lead": "0xC6",
+      "trail": "0x0D",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "릇": {
+      "lead": "0xC6",
+      "trail": "0x0E",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "몹": {
+      "lead": "0xC6",
+      "trail": "0x0F",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "뭣": {
+      "lead": "0xC6",
+      "trail": "0x10",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "밈": {
+      "lead": "0xC6",
+      "trail": "0x11",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "볕": {
+      "lead": "0xC6",
+      "trail": "0x12",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "봬": {
+      "lead": "0xC6",
+      "trail": "0x13",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "붐": {
+      "lead": "0xC6",
+      "trail": "0x14",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "뻤": {
+      "lead": "0xC6",
+      "trail": "0x15",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "섞": {
+      "lead": "0xC6",
+      "trail": "0x16",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "쉼": {
+      "lead": "0xC6",
+      "trail": "0x17",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "썽": {
+      "lead": "0xC6",
+      "trail": "0x18",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "쏭": {
+      "lead": "0xC6",
+      "trail": "0x19",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "쐬": {
+      "lead": "0xC6",
+      "trail": "0x1A",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "씻": {
+      "lead": "0xC6",
+      "trail": "0x1B",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "엌": {
+      "lead": "0xC6",
+      "trail": "0x1C",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "옅": {
+      "lead": "0xC6",
+      "trail": "0x1D",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "옐": {
+      "lead": "0xC6",
+      "trail": "0x1E",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "젯": {
+      "lead": "0xC6",
+      "trail": "0x1F",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "즌": {
+      "lead": "0xC6",
+      "trail": "0x20",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "짊": {
+      "lead": "0xC6",
+      "trail": "0x21",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "짧": {
+      "lead": "0xC6",
+      "trail": "0x22",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "쩐": {
+      "lead": "0xC6",
+      "trail": "0x23",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "쩜": {
+      "lead": "0xC6",
+      "trail": "0x24",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "쫄": {
+      "lead": "0xC6",
+      "trail": "0x25",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "쬐": {
+      "lead": "0xC6",
+      "trail": "0x26",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "쭈": {
+      "lead": "0xC6",
+      "trail": "0x27",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "쯧": {
+      "lead": "0xC6",
+      "trail": "0x28",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "총": {
+      "lead": "0xC6",
+      "trail": "0x29",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "춤": {
+      "lead": "0xC6",
+      "trail": "0x2A",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "측": {
+      "lead": "0xC6",
+      "trail": "0x2B",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "칼": {
+      "lead": "0xC6",
+      "trail": "0x2C",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "캥": {
+      "lead": "0xC6",
+      "trail": "0x2D",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "콩": {
+      "lead": "0xC6",
+      "trail": "0x2E",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "쾌": {
+      "lead": "0xC6",
+      "trail": "0x2F",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "킴": {
+      "lead": "0xC6",
+      "trail": "0x30",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "텟": {
+      "lead": "0xC6",
+      "trail": "0x31",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "팝": {
+      "lead": "0xC6",
+      "trail": "0x32",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "펙": {
+      "lead": "0xC6",
+      "trail": "0x33",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "펴": {
+      "lead": "0xC6",
+      "trail": "0x34",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "훈": {
+      "lead": "0xC6",
+      "trail": "0x35",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "휙": {
+      "lead": "0xC6",
+      "trail": "0x36",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "휩": {
+      "lead": "0xC6",
+      "trail": "0x37",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "흰": {
+      "lead": "0xC6",
+      "trail": "0x38",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "힐": {
+      "lead": "0xC6",
+      "trail": "0x39",
+      "uses": 3,
+      "source": "exe1k"
+    },
+    "갱": {
+      "lead": "0xC6",
+      "trail": "0x3A",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "긍": {
+      "lead": "0xC6",
+      "trail": "0x3B",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "깥": {
+      "lead": "0xC6",
+      "trail": "0x3C",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "꺽": {
+      "lead": "0xC6",
+      "trail": "0x3D",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "껄": {
+      "lead": "0xC6",
+      "trail": "0x3E",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "껐": {
+      "lead": "0xC6",
+      "trail": "0x3F",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "낚": {
+      "lead": "0xC6",
+      "trail": "0x40",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "넨": {
+      "lead": "0xC6",
+      "trail": "0x41",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "늪": {
+      "lead": "0xC6",
+      "trail": "0x42",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "닳": {
+      "lead": "0xC6",
+      "trail": "0x43",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "덟": {
+      "lead": "0xC6",
+      "trail": "0x44",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "덱": {
+      "lead": "0xC6",
+      "trail": "0x45",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "뎠": {
+      "lead": "0xC6",
+      "trail": "0x46",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "돔": {
+      "lead": "0xC6",
+      "trail": "0x47",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "딪": {
+      "lead": "0xC6",
+      "trail": "0x48",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "땀": {
+      "lead": "0xC6",
+      "trail": "0x49",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "땋": {
+      "lead": "0xC6",
+      "trail": "0x4A",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "뗄": {
+      "lead": "0xC6",
+      "trail": "0x4B",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "똥": {
+      "lead": "0xC6",
+      "trail": "0x4C",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "뚜": {
+      "lead": "0xC6",
+      "trail": "0x4D",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "뜸": {
+      "lead": "0xC6",
+      "trail": "0x4E",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "룹": {
+      "lead": "0xC6",
+      "trail": "0x4F",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "룻": {
+      "lead": "0xC6",
+      "trail": "0x50",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "룽": {
+      "lead": "0xC6",
+      "trail": "0x51",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "륵": {
+      "lead": "0xC6",
+      "trail": "0x52",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "맑": {
+      "lead": "0xC6",
+      "trail": "0x53",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "맘": {
+      "lead": "0xC6",
+      "trail": "0x54",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "맵": {
+      "lead": "0xC6",
+      "trail": "0x55",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "맺": {
+      "lead": "0xC6",
+      "trail": "0x56",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "멤": {
+      "lead": "0xC6",
+      "trail": "0x57",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "뭇": {
+      "lead": "0xC6",
+      "trail": "0x58",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "뭉": {
+      "lead": "0xC6",
+      "trail": "0x59",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "밋": {
+      "lead": "0xC6",
+      "trail": "0x5A",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "및": {
+      "lead": "0xC6",
+      "trail": "0x5B",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "밸": {
+      "lead": "0xC6",
+      "trail": "0x5C",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "벙": {
+      "lead": "0xC6",
+      "trail": "0x5D",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "빙": {
+      "lead": "0xC6",
+      "trail": "0x5E",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "빴": {
+      "lead": "0xC6",
+      "trail": "0x5F",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "쁠": {
+      "lead": "0xC6",
+      "trail": "0x60",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "쁩": {
+      "lead": "0xC6",
+      "trail": "0x61",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "샘": {
+      "lead": "0xC6",
+      "trail": "0x62",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "섰": {
+      "lead": "0xC6",
+      "trail": "0x63",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "쉴": {
+      "lead": "0xC6",
+      "trail": "0x64",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "싣": {
+      "lead": "0xC6",
+      "trail": "0x65",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "쏘": {
+      "lead": "0xC6",
+      "trail": "0x66",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "얍": {
+      "lead": "0xC6",
+      "trail": "0x67",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "얏": {
+      "lead": "0xC6",
+      "trail": "0x68",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "엥": {
+      "lead": "0xC6",
+      "trail": "0x69",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "옳": {
+      "lead": "0xC6",
+      "trail": "0x6A",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "욧": {
+      "lead": "0xC6",
+      "trail": "0x6B",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "잣": {
+      "lead": "0xC6",
+      "trail": "0x6C",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "잤": {
+      "lead": "0xC6",
+      "trail": "0x6D",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "징": {
+      "lead": "0xC6",
+      "trail": "0x6E",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "짠": {
+      "lead": "0xC6",
+      "trail": "0x6F",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "짤": {
+      "lead": "0xC6",
+      "trail": "0x70",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "짹": {
+      "lead": "0xC6",
+      "trail": "0x71",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "쩨": {
+      "lead": "0xC6",
+      "trail": "0x72",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "찔": {
+      "lead": "0xC6",
+      "trail": "0x73",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "찼": {
+      "lead": "0xC6",
+      "trail": "0x74",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "챈": {
+      "lead": "0xC6",
+      "trail": "0x75",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "챔": {
+      "lead": "0xC6",
+      "trail": "0x76",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "촌": {
+      "lead": "0xC6",
+      "trail": "0x77",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "캄": {
+      "lead": "0xC6",
+      "trail": "0x78",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "캉": {
+      "lead": "0xC6",
+      "trail": "0x79",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "콱": {
+      "lead": "0xC6",
+      "trail": "0x7A",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "콸": {
+      "lead": "0xC6",
+      "trail": "0x7B",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "큠": {
+      "lead": "0xC6",
+      "trail": "0x7C",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "킁": {
+      "lead": "0xC6",
+      "trail": "0x7D",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "탠": {
+      "lead": "0xC6",
+      "trail": "0x7E",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "텨": {
+      "lead": "0xC6",
+      "trail": "0x7F",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "톡": {
+      "lead": "0xC6",
+      "trail": "0x80",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "툭": {
+      "lead": "0xC6",
+      "trail": "0x81",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "풋": {
+      "lead": "0xC6",
+      "trail": "0x82",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "햄": {
+      "lead": "0xC6",
+      "trail": "0x83",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "홍": {
+      "lead": "0xC6",
+      "trail": "0x84",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "훔": {
+      "lead": "0xC6",
+      "trail": "0x85",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "흙": {
+      "lead": "0xC6",
+      "trail": "0x86",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "힉": {
+      "lead": "0xC6",
+      "trail": "0x87",
+      "uses": 2,
+      "source": "exe1k"
+    },
+    "&": {
+      "lead": "0xC6",
+      "trail": "0x88",
+      "uses": 1,
+      "source": "rom"
+    },
+    "÷": {
+      "lead": "0xC6",
+      "trail": "0x89",
+      "uses": 1,
+      "source": "rom"
+    },
+    "※": {
+      "lead": "0xC6",
+      "trail": "0x8A",
+      "uses": 1,
+      "source": "rom"
+    },
+    "♪": {
+      "lead": "0xC6",
+      "trail": "0x8B",
+      "uses": 1,
+      "source": "rom"
+    },
+    "え": {
+      "lead": "0xC6",
+      "trail": "0x8C",
+      "uses": 1,
+      "source": "rom"
+    },
+    "갛": {
+      "lead": "0xC6",
+      "trail": "0x8D",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "곱": {
+      "lead": "0xC6",
+      "trail": "0x8E",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "괄": {
+      "lead": "0xC6",
+      "trail": "0x8F",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "굽": {
+      "lead": "0xC6",
+      "trail": "0x90",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "귐": {
+      "lead": "0xC6",
+      "trail": "0x91",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "깁": {
+      "lead": "0xC6",
+      "trail": "0x92",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "깅": {
+      "lead": "0xC6",
+      "trail": "0x93",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "깎": {
+      "lead": "0xC6",
+      "trail": "0x94",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "꾀": {
+      "lead": "0xC6",
+      "trail": "0x95",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "꿰": {
+      "lead": "0xC6",
+      "trail": "0x96",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "꿴": {
+      "lead": "0xC6",
+      "trail": "0x97",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "뀐": {
+      "lead": "0xC6",
+      "trail": "0x98",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "낍": {
+      "lead": "0xC6",
+      "trail": "0x99",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "넸": {
+      "lead": "0xC6",
+      "trail": "0x9A",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "녔": {
+      "lead": "0xC6",
+      "trail": "0x9B",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "닭": {
+      "lead": "0xC6",
+      "trail": "0x9C",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "덧": {
+      "lead": "0xC6",
+      "trail": "0x9D",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "뎅": {
+      "lead": "0xC6",
+      "trail": "0x9E",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "듀": {
+      "lead": "0xC6",
+      "trail": "0x9F",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "뛴": {
+      "lead": "0xC6",
+      "trail": "0xA0",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "띈": {
+      "lead": "0xC6",
+      "trail": "0xA1",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "띌": {
+      "lead": "0xC6",
+      "trail": "0xA2",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "랗": {
+      "lead": "0xC6",
+      "trail": "0xA3",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "랩": {
+      "lead": "0xC6",
+      "trail": "0xA4",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "럇": {
+      "lead": "0xC6",
+      "trail": "0xA5",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "룬": {
+      "lead": "0xC6",
+      "trail": "0xA6",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "륜": {
+      "lead": "0xC6",
+      "trail": "0xA7",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "맬": {
+      "lead": "0xC6",
+      "trail": "0xA8",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "맸": {
+      "lead": "0xC6",
+      "trail": "0xA9",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "밉": {
+      "lead": "0xC6",
+      "trail": "0xAA",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "뱉": {
+      "lead": "0xC6",
+      "trail": "0xAB",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "벳": {
+      "lead": "0xC6",
+      "trail": "0xAC",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "뵈": {
+      "lead": "0xC6",
+      "trail": "0xAD",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "븐": {
+      "lead": "0xC6",
+      "trail": "0xAE",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "빗": {
+      "lead": "0xC6",
+      "trail": "0xAF",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "뻑": {
+      "lead": "0xC6",
+      "trail": "0xB0",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "뻘": {
+      "lead": "0xC6",
+      "trail": "0xB1",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "뻥": {
+      "lead": "0xC6",
+      "trail": "0xB2",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "삔": {
+      "lead": "0xC6",
+      "trail": "0xB3",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "삶": {
+      "lead": "0xC6",
+      "trail": "0xB4",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "삿": {
+      "lead": "0xC6",
+      "trail": "0xB5",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "샛": {
+      "lead": "0xC6",
+      "trail": "0xB6",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "섹": {
+      "lead": "0xC6",
+      "trail": "0xB7",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "셌": {
+      "lead": "0xC6",
+      "trail": "0xB8",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "숯": {
+      "lead": "0xC6",
+      "trail": "0xB9",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "쌔": {
+      "lead": "0xC6",
+      "trail": "0xBA",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "썰": {
+      "lead": "0xC6",
+      "trail": "0xBB",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "쏜": {
+      "lead": "0xC6",
+      "trail": "0xBC",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "쏴": {
+      "lead": "0xC6",
+      "trail": "0xBD",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "씁": {
+      "lead": "0xC6",
+      "trail": "0xBE",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "씸": {
+      "lead": "0xC6",
+      "trail": "0xBF",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "앓": {
+      "lead": "0xC6",
+      "trail": "0xC0",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "엾": {
+      "lead": "0xC6",
+      "trail": "0xC1",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "옜": {
+      "lead": "0xC6",
+      "trail": "0xC2",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "옴": {
+      "lead": "0xC6",
+      "trail": "0xC3",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "웁": {
+      "lead": "0xC6",
+      "trail": "0xC4",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "웩": {
+      "lead": "0xC6",
+      "trail": "0xC5",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "웬": {
+      "lead": "0xC6",
+      "trail": "0xC6",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "웰": {
+      "lead": "0xC6",
+      "trail": "0xC7",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "윗": {
+      "lead": "0xC6",
+      "trail": "0xC8",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "윙": {
+      "lead": "0xC6",
+      "trail": "0xC9",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "윤": {
+      "lead": "0xC6",
+      "trail": "0xCA",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "융": {
+      "lead": "0xC6",
+      "trail": "0xCB",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "읍": {
+      "lead": "0xC6",
+      "trail": "0xCC",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "젖": {
+      "lead": "0xC6",
+      "trail": "0xCD",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "젝": {
+      "lead": "0xC6",
+      "trail": "0xCE",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "젬": {
+      "lead": "0xC6",
+      "trail": "0xCF",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "짭": {
+      "lead": "0xC6",
+      "trail": "0xD0",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "쪄": {
+      "lead": "0xC6",
+      "trail": "0xD1",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "쫙": {
+      "lead": "0xC6",
+      "trail": "0xD2",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "쬔": {
+      "lead": "0xC6",
+      "trail": "0xD3",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "쭤": {
+      "lead": "0xC6",
+      "trail": "0xD4",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "찜": {
+      "lead": "0xC6",
+      "trail": "0xD5",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "찡": {
+      "lead": "0xC6",
+      "trail": "0xD6",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "찻": {
+      "lead": "0xC6",
+      "trail": "0xD7",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "촬": {
+      "lead": "0xC6",
+      "trail": "0xD8",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "촹": {
+      "lead": "0xC6",
+      "trail": "0xD9",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "쵸": {
+      "lead": "0xC6",
+      "trail": "0xDA",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "춥": {
+      "lead": "0xC6",
+      "trail": "0xDB",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "캘": {
+      "lead": "0xC6",
+      "trail": "0xDC",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "켕": {
+      "lead": "0xC6",
+      "trail": "0xDD",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "퀵": {
+      "lead": "0xC6",
+      "trail": "0xDE",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "큘": {
+      "lead": "0xC6",
+      "trail": "0xDF",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "큽": {
+      "lead": "0xC6",
+      "trail": "0xE0",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "킥": {
+      "lead": "0xC6",
+      "trail": "0xE1",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "탔": {
+      "lead": "0xC6",
+      "trail": "0xE2",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "탤": {
+      "lead": "0xC6",
+      "trail": "0xE3",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "탱": {
+      "lead": "0xC6",
+      "trail": "0xE4",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "톰": {
+      "lead": "0xC6",
+      "trail": "0xE5",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "툽": {
+      "lead": "0xC6",
+      "trail": "0xE6",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "퉁": {
+      "lead": "0xC6",
+      "trail": "0xE7",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "퉤": {
+      "lead": "0xC6",
+      "trail": "0xE8",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "튄": {
+      "lead": "0xC6",
+      "trail": "0xE9",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "튈": {
+      "lead": "0xC6",
+      "trail": "0xEA",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "튕": {
+      "lead": "0xC6",
+      "trail": "0xEB",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "틴": {
+      "lead": "0xC6",
+      "trail": "0xEC",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "팁": {
+      "lead": "0xC6",
+      "trail": "0xED",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "팠": {
+      "lead": "0xC6",
+      "trail": "0xEE",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "팸": {
+      "lead": "0xC6",
+      "trail": "0xEF",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "펫": {
+      "lead": "0xC6",
+      "trail": "0xF0",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "폿": {
+      "lead": "0xC6",
+      "trail": "0xF1",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "푼": {
+      "lead": "0xC6",
+      "trail": "0xF2",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "핸": {
+      "lead": "0xC6",
+      "trail": "0xF3",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "혐": {
+      "lead": "0xC6",
+      "trail": "0xF4",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "횡": {
+      "lead": "0xC6",
+      "trail": "0xF5",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "훤": {
+      "lead": "0xC6",
+      "trail": "0xF6",
+      "uses": 1,
+      "source": "exe1k"
+    },
+    "힙": {
+      "lead": "0xC6",
+      "trail": "0xF7",
+      "uses": 1,
+      "source": "exe1k"
+    }
+  }
+}

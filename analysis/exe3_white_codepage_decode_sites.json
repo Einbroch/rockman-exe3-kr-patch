@@ -1,0 +1,1391 @@
+{
+  "rom": "Battle Network Rockman EXE 3 (Japan) (Rev 1).gba",
+  "rom_sha256": "416aa3d4be363fa3032343c754c924c4d367735dafb5b9158bb2ec234458d2f4",
+  "data_spans": 500,
+  "pair_window_bytes": 24,
+  "sites_total": 97,
+  "sites_in_data_spans": 5,
+  "sites_in_code": 92,
+  "pair_sites_in_code": 5,
+  "index_sites_in_code": 87,
+  "routine_clusters": 77,
+  "scanner_check_expected": [
+    "0x08026A1E",
+    "0x08026AAC",
+    "0x08026A36",
+    "0x08026A48"
+  ],
+  "scanner_check_missing": [],
+  "scanner_check_passed": true,
+  "clusters": [
+    {
+      "first": "0x08026A1E",
+      "last": "0x08026AAC",
+      "site_count": 4,
+      "sites": [
+        "0x08026A1E",
+        "0x08026A36",
+        "0x08026A48",
+        "0x08026AAC"
+      ]
+    },
+    {
+      "first": "0x0807364C",
+      "last": "0x08073650",
+      "site_count": 2,
+      "sites": [
+        "0x0807364C",
+        "0x08073650"
+      ]
+    },
+    {
+      "first": "0x08093024",
+      "last": "0x08093024",
+      "site_count": 1,
+      "sites": [
+        "0x08093024"
+      ]
+    },
+    {
+      "first": "0x080936E0",
+      "last": "0x080936E0",
+      "site_count": 1,
+      "sites": [
+        "0x080936E0"
+      ]
+    },
+    {
+      "first": "0x080B35E0",
+      "last": "0x080B35E0",
+      "site_count": 1,
+      "sites": [
+        "0x080B35E0"
+      ]
+    },
+    {
+      "first": "0x080E3324",
+      "last": "0x080E3324",
+      "site_count": 1,
+      "sites": [
+        "0x080E3324"
+      ]
+    },
+    {
+      "first": "0x080F32D8",
+      "last": "0x080F32D8",
+      "site_count": 1,
+      "sites": [
+        "0x080F32D8"
+      ]
+    },
+    {
+      "first": "0x08167B24",
+      "last": "0x08167B24",
+      "site_count": 1,
+      "sites": [
+        "0x08167B24"
+      ]
+    },
+    {
+      "first": "0x081697EC",
+      "last": "0x081697EC",
+      "site_count": 1,
+      "sites": [
+        "0x081697EC"
+      ]
+    },
+    {
+      "first": "0x0817099E",
+      "last": "0x0817099E",
+      "site_count": 1,
+      "sites": [
+        "0x0817099E"
+      ]
+    },
+    {
+      "first": "0x08170E06",
+      "last": "0x08170E06",
+      "site_count": 1,
+      "sites": [
+        "0x08170E06"
+      ]
+    },
+    {
+      "first": "0x0817B55E",
+      "last": "0x0817B55E",
+      "site_count": 1,
+      "sites": [
+        "0x0817B55E"
+      ]
+    },
+    {
+      "first": "0x0818C446",
+      "last": "0x0818C446",
+      "site_count": 1,
+      "sites": [
+        "0x0818C446"
+      ]
+    },
+    {
+      "first": "0x081AF9DE",
+      "last": "0x081AF9DE",
+      "site_count": 1,
+      "sites": [
+        "0x081AF9DE"
+      ]
+    },
+    {
+      "first": "0x081B9956",
+      "last": "0x081B9956",
+      "site_count": 1,
+      "sites": [
+        "0x081B9956"
+      ]
+    },
+    {
+      "first": "0x081C2BCC",
+      "last": "0x081C2BCC",
+      "site_count": 1,
+      "sites": [
+        "0x081C2BCC"
+      ]
+    },
+    {
+      "first": "0x081C32FC",
+      "last": "0x081C32FC",
+      "site_count": 1,
+      "sites": [
+        "0x081C32FC"
+      ]
+    },
+    {
+      "first": "0x081CE744",
+      "last": "0x081CE744",
+      "site_count": 1,
+      "sites": [
+        "0x081CE744"
+      ]
+    },
+    {
+      "first": "0x081D6E1A",
+      "last": "0x081D6E1A",
+      "site_count": 1,
+      "sites": [
+        "0x081D6E1A"
+      ]
+    },
+    {
+      "first": "0x081DF0F2",
+      "last": "0x081DF0F2",
+      "site_count": 1,
+      "sites": [
+        "0x081DF0F2"
+      ]
+    },
+    {
+      "first": "0x081E5012",
+      "last": "0x081E5012",
+      "site_count": 1,
+      "sites": [
+        "0x081E5012"
+      ]
+    },
+    {
+      "first": "0x081F4730",
+      "last": "0x081F4730",
+      "site_count": 1,
+      "sites": [
+        "0x081F4730"
+      ]
+    },
+    {
+      "first": "0x081F5FE0",
+      "last": "0x081F5FE0",
+      "site_count": 1,
+      "sites": [
+        "0x081F5FE0"
+      ]
+    },
+    {
+      "first": "0x081F68CC",
+      "last": "0x081F68CC",
+      "site_count": 1,
+      "sites": [
+        "0x081F68CC"
+      ]
+    },
+    {
+      "first": "0x081F8D24",
+      "last": "0x081F8D24",
+      "site_count": 1,
+      "sites": [
+        "0x081F8D24"
+      ]
+    },
+    {
+      "first": "0x082015B4",
+      "last": "0x082015B4",
+      "site_count": 1,
+      "sites": [
+        "0x082015B4"
+      ]
+    },
+    {
+      "first": "0x08201896",
+      "last": "0x08201896",
+      "site_count": 1,
+      "sites": [
+        "0x08201896"
+      ]
+    },
+    {
+      "first": "0x0820696A",
+      "last": "0x0820696A",
+      "site_count": 1,
+      "sites": [
+        "0x0820696A"
+      ]
+    },
+    {
+      "first": "0x08207820",
+      "last": "0x08207820",
+      "site_count": 1,
+      "sites": [
+        "0x08207820"
+      ]
+    },
+    {
+      "first": "0x08208700",
+      "last": "0x08208700",
+      "site_count": 1,
+      "sites": [
+        "0x08208700"
+      ]
+    },
+    {
+      "first": "0x0820D1FC",
+      "last": "0x0820D1FC",
+      "site_count": 1,
+      "sites": [
+        "0x0820D1FC"
+      ]
+    },
+    {
+      "first": "0x0821B5D2",
+      "last": "0x0821B5D2",
+      "site_count": 1,
+      "sites": [
+        "0x0821B5D2"
+      ]
+    },
+    {
+      "first": "0x08222B1A",
+      "last": "0x08222B1A",
+      "site_count": 1,
+      "sites": [
+        "0x08222B1A"
+      ]
+    },
+    {
+      "first": "0x0822C12C",
+      "last": "0x0822C12C",
+      "site_count": 1,
+      "sites": [
+        "0x0822C12C"
+      ]
+    },
+    {
+      "first": "0x0822CCE6",
+      "last": "0x0822CE60",
+      "site_count": 2,
+      "sites": [
+        "0x0822CCE6",
+        "0x0822CE60"
+      ]
+    },
+    {
+      "first": "0x082366A6",
+      "last": "0x082366D0",
+      "site_count": 3,
+      "sites": [
+        "0x082366A6",
+        "0x082366BE",
+        "0x082366D0"
+      ]
+    },
+    {
+      "first": "0x0823718E",
+      "last": "0x082371C4",
+      "site_count": 3,
+      "sites": [
+        "0x0823718E",
+        "0x082371AC",
+        "0x082371C4"
+      ]
+    },
+    {
+      "first": "0x08237596",
+      "last": "0x082375CC",
+      "site_count": 3,
+      "sites": [
+        "0x08237596",
+        "0x082375B4",
+        "0x082375CC"
+      ]
+    },
+    {
+      "first": "0x08257B6A",
+      "last": "0x08257B6A",
+      "site_count": 1,
+      "sites": [
+        "0x08257B6A"
+      ]
+    },
+    {
+      "first": "0x08275F46",
+      "last": "0x08275F46",
+      "site_count": 1,
+      "sites": [
+        "0x08275F46"
+      ]
+    },
+    {
+      "first": "0x0828736E",
+      "last": "0x0828736E",
+      "site_count": 1,
+      "sites": [
+        "0x0828736E"
+      ]
+    },
+    {
+      "first": "0x0829DCFE",
+      "last": "0x0829DCFE",
+      "site_count": 1,
+      "sites": [
+        "0x0829DCFE"
+      ]
+    },
+    {
+      "first": "0x083C61AC",
+      "last": "0x083C61AC",
+      "site_count": 1,
+      "sites": [
+        "0x083C61AC"
+      ]
+    },
+    {
+      "first": "0x0843DDFA",
+      "last": "0x0843DDFA",
+      "site_count": 1,
+      "sites": [
+        "0x0843DDFA"
+      ]
+    },
+    {
+      "first": "0x0845CB7E",
+      "last": "0x0845CB7E",
+      "site_count": 1,
+      "sites": [
+        "0x0845CB7E"
+      ]
+    },
+    {
+      "first": "0x08462BE2",
+      "last": "0x08462BE2",
+      "site_count": 1,
+      "sites": [
+        "0x08462BE2"
+      ]
+    },
+    {
+      "first": "0x0847DAEA",
+      "last": "0x0847DAEA",
+      "site_count": 1,
+      "sites": [
+        "0x0847DAEA"
+      ]
+    },
+    {
+      "first": "0x0847EC5E",
+      "last": "0x0847EC5E",
+      "site_count": 1,
+      "sites": [
+        "0x0847EC5E"
+      ]
+    },
+    {
+      "first": "0x0847EF50",
+      "last": "0x0847EF50",
+      "site_count": 1,
+      "sites": [
+        "0x0847EF50"
+      ]
+    },
+    {
+      "first": "0x084BAD62",
+      "last": "0x084BAD62",
+      "site_count": 1,
+      "sites": [
+        "0x084BAD62"
+      ]
+    },
+    {
+      "first": "0x084C0002",
+      "last": "0x084C0002",
+      "site_count": 1,
+      "sites": [
+        "0x084C0002"
+      ]
+    },
+    {
+      "first": "0x084DA33E",
+      "last": "0x084DA33E",
+      "site_count": 1,
+      "sites": [
+        "0x084DA33E"
+      ]
+    },
+    {
+      "first": "0x084DAABA",
+      "last": "0x084DAABA",
+      "site_count": 1,
+      "sites": [
+        "0x084DAABA"
+      ]
+    },
+    {
+      "first": "0x084F8042",
+      "last": "0x084F8042",
+      "site_count": 1,
+      "sites": [
+        "0x084F8042"
+      ]
+    },
+    {
+      "first": "0x08510BA0",
+      "last": "0x08510BA0",
+      "site_count": 1,
+      "sites": [
+        "0x08510BA0"
+      ]
+    },
+    {
+      "first": "0x08532BDE",
+      "last": "0x08532BDE",
+      "site_count": 1,
+      "sites": [
+        "0x08532BDE"
+      ]
+    },
+    {
+      "first": "0x08559DE2",
+      "last": "0x08559DE2",
+      "site_count": 1,
+      "sites": [
+        "0x08559DE2"
+      ]
+    },
+    {
+      "first": "0x0855B3CE",
+      "last": "0x0855B3CE",
+      "site_count": 1,
+      "sites": [
+        "0x0855B3CE"
+      ]
+    },
+    {
+      "first": "0x08562232",
+      "last": "0x08562232",
+      "site_count": 1,
+      "sites": [
+        "0x08562232"
+      ]
+    },
+    {
+      "first": "0x08564D20",
+      "last": "0x08564D20",
+      "site_count": 1,
+      "sites": [
+        "0x08564D20"
+      ]
+    },
+    {
+      "first": "0x0856B67A",
+      "last": "0x0856B67A",
+      "site_count": 1,
+      "sites": [
+        "0x0856B67A"
+      ]
+    },
+    {
+      "first": "0x085849EC",
+      "last": "0x085849EC",
+      "site_count": 1,
+      "sites": [
+        "0x085849EC"
+      ]
+    },
+    {
+      "first": "0x08585F14",
+      "last": "0x08585F14",
+      "site_count": 1,
+      "sites": [
+        "0x08585F14"
+      ]
+    },
+    {
+      "first": "0x08589C76",
+      "last": "0x08589CCA",
+      "site_count": 2,
+      "sites": [
+        "0x08589C76",
+        "0x08589CCA"
+      ]
+    },
+    {
+      "first": "0x0858ABA4",
+      "last": "0x0858ABA4",
+      "site_count": 1,
+      "sites": [
+        "0x0858ABA4"
+      ]
+    },
+    {
+      "first": "0x08592176",
+      "last": "0x08592176",
+      "site_count": 1,
+      "sites": [
+        "0x08592176"
+      ]
+    },
+    {
+      "first": "0x08599F58",
+      "last": "0x08599FB2",
+      "site_count": 2,
+      "sites": [
+        "0x08599F58",
+        "0x08599FB2"
+      ]
+    },
+    {
+      "first": "0x0859A442",
+      "last": "0x0859A442",
+      "site_count": 1,
+      "sites": [
+        "0x0859A442"
+      ]
+    },
+    {
+      "first": "0x0859AF1E",
+      "last": "0x0859AF1E",
+      "site_count": 1,
+      "sites": [
+        "0x0859AF1E"
+      ]
+    },
+    {
+      "first": "0x0859E0E2",
+      "last": "0x0859E12E",
+      "site_count": 2,
+      "sites": [
+        "0x0859E0E2",
+        "0x0859E12E"
+      ]
+    },
+    {
+      "first": "0x085A462A",
+      "last": "0x085A462A",
+      "site_count": 1,
+      "sites": [
+        "0x085A462A"
+      ]
+    },
+    {
+      "first": "0x085BA776",
+      "last": "0x085BA776",
+      "site_count": 1,
+      "sites": [
+        "0x085BA776"
+      ]
+    },
+    {
+      "first": "0x085C1782",
+      "last": "0x085C1782",
+      "site_count": 1,
+      "sites": [
+        "0x085C1782"
+      ]
+    },
+    {
+      "first": "0x085F7962",
+      "last": "0x085F7962",
+      "site_count": 1,
+      "sites": [
+        "0x085F7962"
+      ]
+    },
+    {
+      "first": "0x0869757A",
+      "last": "0x0869757A",
+      "site_count": 1,
+      "sites": [
+        "0x0869757A"
+      ]
+    },
+    {
+      "first": "0x0869781A",
+      "last": "0x0869789A",
+      "site_count": 2,
+      "sites": [
+        "0x0869781A",
+        "0x0869789A"
+      ]
+    },
+    {
+      "first": "0x087A0590",
+      "last": "0x087A0590",
+      "site_count": 1,
+      "sites": [
+        "0x087A0590"
+      ]
+    }
+  ],
+  "code_sites": [
+    {
+      "kind": "pair",
+      "reg": 1,
+      "offset": 158238,
+      "partner": 158242,
+      "span": null,
+      "bus": "0x08026A1E"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 1,
+      "offset": 158262,
+      "span": null,
+      "bus": "0x08026A36"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E6",
+      "reg": 1,
+      "offset": 158280,
+      "span": null,
+      "bus": "0x08026A48"
+    },
+    {
+      "kind": "pair",
+      "reg": 1,
+      "offset": 158380,
+      "partner": 158384,
+      "span": null,
+      "bus": "0x08026AAC"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 6,
+      "offset": 472652,
+      "span": null,
+      "bus": "0x0807364C"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 6,
+      "offset": 472656,
+      "span": null,
+      "bus": "0x08073650"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 0,
+      "offset": 602148,
+      "span": null,
+      "bus": "0x08093024"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 6,
+      "offset": 603872,
+      "span": null,
+      "bus": "0x080936E0"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 5,
+      "offset": 734688,
+      "span": null,
+      "bus": "0x080B35E0"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 3,
+      "offset": 930596,
+      "span": null,
+      "bus": "0x080E3324"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 2,
+      "offset": 996056,
+      "span": null,
+      "bus": "0x080F32D8"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 1,
+      "offset": 1473316,
+      "span": null,
+      "bus": "0x08167B24"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 2,
+      "offset": 1480684,
+      "span": null,
+      "bus": "0x081697EC"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 1,
+      "offset": 1509790,
+      "span": null,
+      "bus": "0x0817099E"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 3,
+      "offset": 1510918,
+      "span": null,
+      "bus": "0x08170E06"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 0,
+      "offset": 1553758,
+      "span": null,
+      "bus": "0x0817B55E"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 6,
+      "offset": 1623110,
+      "span": null,
+      "bus": "0x0818C446"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 4,
+      "offset": 1767902,
+      "span": null,
+      "bus": "0x081AF9DE"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 1,
+      "offset": 1808726,
+      "span": null,
+      "bus": "0x081B9956"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 7,
+      "offset": 1846220,
+      "span": null,
+      "bus": "0x081C2BCC"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 2,
+      "offset": 1848060,
+      "span": null,
+      "bus": "0x081C32FC"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 1,
+      "offset": 1894212,
+      "span": null,
+      "bus": "0x081CE744"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 6,
+      "offset": 1928730,
+      "span": null,
+      "bus": "0x081D6E1A"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 4,
+      "offset": 1962226,
+      "span": null,
+      "bus": "0x081DF0F2"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 5,
+      "offset": 1986578,
+      "span": null,
+      "bus": "0x081E5012"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 2,
+      "offset": 2049840,
+      "span": null,
+      "bus": "0x081F4730"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 6,
+      "offset": 2056160,
+      "span": null,
+      "bus": "0x081F5FE0"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 5,
+      "offset": 2058444,
+      "span": null,
+      "bus": "0x081F68CC"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 4,
+      "offset": 2067748,
+      "span": null,
+      "bus": "0x081F8D24"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 1,
+      "offset": 2102708,
+      "span": null,
+      "bus": "0x082015B4"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 0,
+      "offset": 2103446,
+      "span": null,
+      "bus": "0x08201896"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 3,
+      "offset": 2124138,
+      "span": null,
+      "bus": "0x0820696A"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 5,
+      "offset": 2127904,
+      "span": null,
+      "bus": "0x08207820"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 1,
+      "offset": 2131712,
+      "span": null,
+      "bus": "0x08208700"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 4,
+      "offset": 2150908,
+      "span": null,
+      "bus": "0x0820D1FC"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 6,
+      "offset": 2209234,
+      "span": null,
+      "bus": "0x0821B5D2"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 5,
+      "offset": 2239258,
+      "span": null,
+      "bus": "0x08222B1A"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 2,
+      "offset": 2277676,
+      "span": null,
+      "bus": "0x0822C12C"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 7,
+      "offset": 2280678,
+      "span": null,
+      "bus": "0x0822CCE6"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 2,
+      "offset": 2281056,
+      "span": null,
+      "bus": "0x0822CE60"
+    },
+    {
+      "kind": "pair",
+      "reg": 1,
+      "offset": 2320038,
+      "partner": 2320042,
+      "span": null,
+      "bus": "0x082366A6"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 1,
+      "offset": 2320062,
+      "span": null,
+      "bus": "0x082366BE"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E6",
+      "reg": 1,
+      "offset": 2320080,
+      "span": null,
+      "bus": "0x082366D0"
+    },
+    {
+      "kind": "pair",
+      "reg": 1,
+      "offset": 2322830,
+      "partner": 2322834,
+      "span": null,
+      "bus": "0x0823718E"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 1,
+      "offset": 2322860,
+      "span": null,
+      "bus": "0x082371AC"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E6",
+      "reg": 1,
+      "offset": 2322884,
+      "span": null,
+      "bus": "0x082371C4"
+    },
+    {
+      "kind": "pair",
+      "reg": 1,
+      "offset": 2323862,
+      "partner": 2323866,
+      "span": null,
+      "bus": "0x08237596"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 1,
+      "offset": 2323892,
+      "span": null,
+      "bus": "0x082375B4"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E6",
+      "reg": 1,
+      "offset": 2323916,
+      "span": null,
+      "bus": "0x082375CC"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 0,
+      "offset": 2456426,
+      "span": null,
+      "bus": "0x08257B6A"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 0,
+      "offset": 2580294,
+      "span": null,
+      "bus": "0x08275F46"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 0,
+      "offset": 2650990,
+      "span": null,
+      "bus": "0x0828736E"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 0,
+      "offset": 2743550,
+      "span": null,
+      "bus": "0x0829DCFE"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 4,
+      "offset": 3957164,
+      "span": null,
+      "bus": "0x083C61AC"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 3,
+      "offset": 4447738,
+      "span": null,
+      "bus": "0x0843DDFA"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 0,
+      "offset": 4574078,
+      "span": null,
+      "bus": "0x0845CB7E"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 3,
+      "offset": 4598754,
+      "span": null,
+      "bus": "0x08462BE2"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 3,
+      "offset": 4709098,
+      "span": null,
+      "bus": "0x0847DAEA"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 0,
+      "offset": 4713566,
+      "span": null,
+      "bus": "0x0847EC5E"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 7,
+      "offset": 4714320,
+      "span": null,
+      "bus": "0x0847EF50"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 3,
+      "offset": 4959586,
+      "span": null,
+      "bus": "0x084BAD62"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 0,
+      "offset": 4980738,
+      "span": null,
+      "bus": "0x084C0002"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 3,
+      "offset": 5088062,
+      "span": null,
+      "bus": "0x084DA33E"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 4,
+      "offset": 5089978,
+      "span": null,
+      "bus": "0x084DAABA"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 3,
+      "offset": 5210178,
+      "span": null,
+      "bus": "0x084F8042"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 0,
+      "offset": 5311392,
+      "span": null,
+      "bus": "0x08510BA0"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 3,
+      "offset": 5450718,
+      "span": null,
+      "bus": "0x08532BDE"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 3,
+      "offset": 5610978,
+      "span": null,
+      "bus": "0x08559DE2"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 4,
+      "offset": 5616590,
+      "span": null,
+      "bus": "0x0855B3CE"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 0,
+      "offset": 5644850,
+      "span": null,
+      "bus": "0x08562232"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 4,
+      "offset": 5655840,
+      "span": null,
+      "bus": "0x08564D20"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 3,
+      "offset": 5682810,
+      "span": null,
+      "bus": "0x0856B67A"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 6,
+      "offset": 5786092,
+      "span": null,
+      "bus": "0x085849EC"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 3,
+      "offset": 5791508,
+      "span": null,
+      "bus": "0x08585F14"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 2,
+      "offset": 5807222,
+      "span": null,
+      "bus": "0x08589C76"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 6,
+      "offset": 5807306,
+      "span": null,
+      "bus": "0x08589CCA"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 6,
+      "offset": 5811108,
+      "span": null,
+      "bus": "0x0858ABA4"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 6,
+      "offset": 5841270,
+      "span": null,
+      "bus": "0x08592176"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 6,
+      "offset": 5873496,
+      "span": null,
+      "bus": "0x08599F58"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 6,
+      "offset": 5873586,
+      "span": null,
+      "bus": "0x08599FB2"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 0,
+      "offset": 5874754,
+      "span": null,
+      "bus": "0x0859A442"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 2,
+      "offset": 5877534,
+      "span": null,
+      "bus": "0x0859AF1E"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 6,
+      "offset": 5890274,
+      "span": null,
+      "bus": "0x0859E0E2"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 6,
+      "offset": 5890350,
+      "span": null,
+      "bus": "0x0859E12E"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 3,
+      "offset": 5916202,
+      "span": null,
+      "bus": "0x085A462A"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 1,
+      "offset": 6006646,
+      "span": null,
+      "bus": "0x085BA776"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 2,
+      "offset": 6035330,
+      "span": null,
+      "bus": "0x085C1782"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 4,
+      "offset": 6256994,
+      "span": null,
+      "bus": "0x085F7962"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 3,
+      "offset": 6911354,
+      "span": null,
+      "bus": "0x0869757A"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 3,
+      "offset": 6912026,
+      "span": null,
+      "bus": "0x0869781A"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 3,
+      "offset": 6912154,
+      "span": null,
+      "bus": "0x0869789A"
+    },
+    {
+      "kind": "index",
+      "variant": "add_E5",
+      "reg": 5,
+      "offset": 7996816,
+      "span": null,
+      "bus": "0x087A0590"
+    }
+  ]
+}

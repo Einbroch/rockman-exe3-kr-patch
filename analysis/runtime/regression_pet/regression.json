@@ -1,0 +1,42 @@
+{
+  "rom_a": "D:\\Games\\KPatch\\CLude\\exe3\\runtime\\baseline.gba",
+  "rom_a_sha256": "e6f12607cdd97caf127c7c5849b1103187023e206bca7c40343c51d780dfc3ce",
+  "rom_b": "D:\\Games\\KPatch\\CLude\\exe3\\runtime\\lead3_codeonly.gba",
+  "rom_b_sha256": "b671512a63e8c6b9bf9ae394edbfc6d6deee722df7daa8698aec247250ef4534",
+  "emulator_sha256": "af60a18859e3253f09c8fd32f6b1c04637efbd98780f1427dd94d4629474f640",
+  "actions": "none:1:300,none:1:300,start:6:120,start:6:180,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,start:8:120,b:6:60,start:8:150,a:6:150,b:6:130,down:6:70,down:6:70,a:6:150,b:6:130,down:6:70,a:6:150,b:6:130,b:6:130,none:1:120",
+  "capture_steps": "4,12,20,26,29,30,32,33,34,36,37,39,40",
+  "regions": [
+    "gbaIntWorkRam",
+    "gbaExtWorkRam",
+    "gbaVideoRam",
+    "gbaPaletteRam",
+    "gbaSpriteRam"
+  ],
+  "ignored_state_keys": [
+    "ppu.transform[0].latchOriginX",
+    "ppu.transform[0].latchOriginY",
+    "ppu.transform[1].latchOriginX",
+    "ppu.transform[1].latchOriginY"
+  ],
+  "self_check": {
+    "capture_points_a": 14,
+    "capture_points_b": 14,
+    "capture_points_compared": 14,
+    "points_identical": 14,
+    "points_differing": 0,
+    "missing_captures": [],
+    "differences": []
+  },
+  "self_check_passed": true,
+  "comparison": {
+    "capture_points_a": 14,
+    "capture_points_b": 14,
+    "capture_points_compared": 14,
+    "points_identical": 14,
+    "points_differing": 0,
+    "missing_captures": [],
+    "differences": []
+  },
+  "verdict": "IDENTICAL"
+}

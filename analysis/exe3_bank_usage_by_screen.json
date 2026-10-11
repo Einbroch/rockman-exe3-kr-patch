@@ -1,0 +1,125 @@
+{
+  "question": "Which screens draw from glyph bank A, which from bank B, and which from neither?",
+  "method": "Take the repacked baseline build and overwrite six katakana records with a solid block, once in bank A and once in bank B, then walk the same input route through the PET menu and its submenus and see which text turns into blocks. Marked records: 0x1B, 0x26, 0x33, 0x45, 0x51, 0x59 (chi, fu, ru, da, pu, small-tsu).",
+  "tool": "tools/build_glyph_marker_rom.py, compared with tools/run_regression.py",
+  "evidence_images": [
+    "analysis/runtime/pet_marker_compare.png",
+    "analysis/runtime/pet_markerB_compare.png"
+  ],
+  "findings": {
+    "bank_A": {
+      "base_white": "0x67A978",
+      "screens": [
+        "dialogue text (opening narration, NPC and mugshot dialogue)",
+        "PET menu PLACE field - the location name turned into a block",
+        "ROCKMAN status screen stat labels - attack / rapid / charge and the charge-S value all broke"
+      ]
+    },
+    "bank_B": {
+      "base_white": "0x6829F8",
+      "screens": [
+        "CHIP FOLDER - the folder name and chip names broke",
+        "LIBRARY - the standard-chip heading broke",
+        "ROCKMAN status screen style name - normal-style broke"
+      ]
+    },
+    "neither_bank": {
+      "screens": [
+        "PET menu item labels: chip folder, sub chip, data library, Rockman, e-mail, key item, comms, save"
+      ],
+      "note": "unchanged in BOTH marker builds - traced afterwards to pre-rendered graphics; see 'resolved' below",
+      "resolved": {
+        "answer": "pre-rendered graphics, not text",
+        "rom_offset_white": "0x7C3CA8",
+        "rom_offset_black": "0x7C38DC",
+        "format": "uncompressed 4bpp 8x8 tile sheet, about 128 tiles (4 KB), followed by a palette",
+        "vram_destination": "0xC800 onward at the PET menu",
+        "how_found": "dumped VRAM at the PET menu, rendered it as a tile sheet, found the label strips at VRAM 0xC800, and searched the ROM for those bytes - one raw hit",
+        "confirmed_by": "overwriting tiles 18..27 of that sheet blanked exactly the chip-folder label on screen and left the others intact (analysis/runtime/pet_label_marker_compare.png)",
+        "version_difference": "the two versions' sheets are at different offsets and differ in 12 bytes across tiles 3, 4, 8 and 9; the rest is identical",
+        "implication": "translating these labels is a graphics job - redraw the tiles - not a text job"
+      }
+    },
+    "small_ascii_font": {
+      "rom_offset_white": "0x67A178",
+      "rom_offset_black": "0x67A324",
+      "format": "4bpp 8x8 tiles, 64 tiles (2 KB), sitting immediately before bank A",
+      "repertoire": "punctuation, digits 0-9 and A-Z",
+      "vram_destination": "0xC000..0xC800 at the PET menu",
+      "screens": "the Latin and numeric parts of the PET menu - PET, HP, ZENNY, BUG PIECE, PLACE, EXIT and the numbers",
+      "identical_between_versions": true,
+      "note": "this is a third glyph source, distinct from banks A and B"
+    }
+  },
+  "implications": [
+    "A Korean translation has to supply Hangul to bank B as well as bank A. Patching one bank leaves chip names and folder screens in Japanese.",
+    "Bank B holds only 158 records against bank A's 512, so its capacity has to be sized separately.",
+    "The PET menu item labels are graphics. They have to be redrawn as tiles at 0x7C3CA8 (White) / 0x7C38DC (Black); no encoding or glyph work reaches them.",
+    "There is also a small 8x8 ASCII font at 0x67A178 that draws the Latin and numeric parts of menus. Korean text routed through those fields would need glyphs there too, or those fields left in Latin.",
+    "Four distinct glyph/graphic sources are now known. Any of them left untouched shows up as untranslated text on some screen."
+  ],
+  "regression_coverage": {
+    "route": "analysis/runtime/pet_route_actions.txt",
+    "reaches": [
+      "Capcom logo",
+      "boot animation",
+      "title screen",
+      "title menu",
+      "opening narration (nine boxes, including E5 and E6 kanji)",
+      "laboratory field",
+      "mugshot dialogue",
+      "PET menu",
+      "CHIP FOLDER",
+      "LIBRARY",
+      "ROCKMAN status"
+    ],
+    "capture_steps": [
+      4,
+      12,
+      20,
+      26,
+      29,
+      30,
+      32,
+      33,
+      34,
+      36,
+      37,
+      39,
+      40
+    ],
+    "note": "A plus B are the only presses that reliably advance the intro; mashing A in the field starts NPC conversations and desynchronises the route, so the menu is opened with start/b pairs after a fixed number of A presses."
+  },
+  "results": {
+    "self_check": "14/14 capture points identical",
+    "third_lead_code_patch": {
+      "rom_a": "exe3_white_repack_baseline.gba",
+      "rom_b": "exe3_white_third_lead_codeonly.gba",
+      "verdict": "IDENTICAL",
+      "points": "14/14",
+      "meaning": "the merged E5/E6 handler and the new lead dispatch change nothing on the PET menu route either, including the three screens the other decoders draw"
+    },
+    "negative_control_bank_a": {
+      "verdict": "DIFFERS",
+      "points": "10 of 14",
+      "meaning": "the gate sees these screens"
+    },
+    "negative_control_bank_b": {
+      "verdict": "DIFFERS",
+      "points": "5 of 7",
+      "meaning": "the gate sees the submenu screens too"
+    }
+  },
+  "limits": [
+    "Six katakana records were marked. A screen that happens to use none of them would look unchanged; the PET menu label conclusion rests on those labels containing four of the six, so it is solid, but other screens were not swept exhaustively.",
+    "This route reaches the first menu screens only. Battle, shops, e-mail and later menus are untested.",
+    "Which of the four decoders drives which screen is still inferred from the bank, not observed directly."
+  ],
+  "glyph_sources_summary": [
+    "0x67A178  small 8x8 ASCII font, 64 tiles",
+    "0x67A978  bank A, 8x16 dialogue font, 512 records",
+    "0x6829F8  bank B, 8x16 bold font, 158 records",
+    "0x7C3CA8  pre-rendered PET menu label sheet, ~128 tiles (graphics, not glyphs)"
+  ],
+  "version_offset_warning": "The +0x1AC shift between White and Black holds for the message archives, both glyph banks and the small ASCII font, but NOT for the PET label sheet, which sits at -0x3CC. The delta is a per-structure observation, not a ROM-wide rule."
+}

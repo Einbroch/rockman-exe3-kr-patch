@@ -1,0 +1,35 @@
+{
+  "rom": "Battle Network Rockman EXE 3 - Black (Japan) (Rev 1).gba",
+  "rom_sha256": "f35f6b8a03049e4f23f8cc8c814a846bb5846b21fb8ee24ef40596a9d7554a49",
+  "max_nibbles": 4,
+  "min_records": 64,
+  "bank_count": 2,
+  "banks": [
+    {
+      "base": 6794020,
+      "base_hex": "0x67AB24",
+      "records": 512,
+      "inked_records": 511,
+      "end_hex": "0x682B24",
+      "palette_nibbles": [
+        0,
+        1,
+        2
+      ],
+      "sha256": "b383fc04b5b92b99c3059daa91e65475f4128d59d83857b23e4c76d065debab4"
+    },
+    {
+      "base": 6826916,
+      "base_hex": "0x682BA4",
+      "records": 160,
+      "inked_records": 158,
+      "end_hex": "0x6853A4",
+      "palette_nibbles": [
+        0,
+        1,
+        2
+      ],
+      "sha256": "1affc380060b6001c6919f897d5992a76eb9c6fec5531cf299480215c9c83e10"
+    }
+  ]
+}

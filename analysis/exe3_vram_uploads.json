@@ -1,0 +1,264 @@
+{
+  "uploads": [
+    {
+      "call": "0x08026902",
+      "source": "0x08685EA4",
+      "dest": "0x0600D700",
+      "size": "0x120",
+      "first_tile": 1720,
+      "tiles": 9,
+      "hits": []
+    },
+    {
+      "call": "0x08033504",
+      "source": "0x087C7538",
+      "dest": "0x06000020",
+      "size": "0x2780",
+      "first_tile": 1,
+      "tiles": 316,
+      "hits": []
+    },
+    {
+      "call": "0x0803350E",
+      "source": "0x086829F8",
+      "dest": "0x06005800",
+      "size": "0x2800",
+      "first_tile": 704,
+      "tiles": 320,
+      "hits": []
+    },
+    {
+      "call": "0x08033518",
+      "source": "0x087E24F8",
+      "dest": "0x0600A000",
+      "size": "0x7A0",
+      "first_tile": 1280,
+      "tiles": 61,
+      "hits": []
+    },
+    {
+      "call": "0x0803352C",
+      "source": "0x087C9D18",
+      "dest": "0x06005220",
+      "size": "0x5E0",
+      "first_tile": 657,
+      "tiles": 47,
+      "hits": [
+        "0x06004800-0x06005800"
+      ]
+    },
+    {
+      "call": "0x08033542",
+      "source": "0x086852D8",
+      "dest": "0x06010020",
+      "size": "0x180",
+      "first_tile": 2049,
+      "tiles": 12,
+      "hits": []
+    },
+    {
+      "call": "0x0803354E",
+      "source": "0x086857D8",
+      "dest": "0x060101A0",
+      "size": "0x180",
+      "first_tile": 2061,
+      "tiles": 12,
+      "hits": []
+    },
+    {
+      "call": "0x08033558",
+      "source": "0x08685958",
+      "dest": "0x06010320",
+      "size": "0x20",
+      "first_tile": 2073,
+      "tiles": 1,
+      "hits": []
+    },
+    {
+      "call": "0x08033562",
+      "source": "0x08685558",
+      "dest": "0x06010340",
+      "size": "0x80",
+      "first_tile": 2074,
+      "tiles": 4,
+      "hits": []
+    },
+    {
+      "call": "0x0803356C",
+      "source": "0x086855D8",
+      "dest": "0x060103C0",
+      "size": "0x80",
+      "first_tile": 2078,
+      "tiles": 4,
+      "hits": []
+    },
+    {
+      "call": "0x08033578",
+      "source": "0x086AFD40",
+      "dest": "0x06010440",
+      "size": "0x100",
+      "first_tile": 2082,
+      "tiles": 8,
+      "hits": []
+    },
+    {
+      "call": "0x0803733E",
+      "source": "0x086856D8",
+      "dest": "0x06010600",
+      "size": "0x100",
+      "first_tile": 2096,
+      "tiles": 8,
+      "hits": []
+    },
+    {
+      "call": "0x0803DDFC",
+      "source": "0x087E1154",
+      "dest": "0x06004C00",
+      "size": "0x500",
+      "first_tile": 608,
+      "tiles": 40,
+      "hits": [
+        "0x06004800-0x06005800"
+      ]
+    },
+    {
+      "call": "0x08043C9C",
+      "source": "0x086852D8",
+      "dest": "0x06010020",
+      "size": "0x180",
+      "first_tile": 2049,
+      "tiles": 12,
+      "hits": []
+    },
+    {
+      "call": "0x08043CA8",
+      "source": "0x086857D8",
+      "dest": "0x060101A0",
+      "size": "0x180",
+      "first_tile": 2061,
+      "tiles": 12,
+      "hits": []
+    },
+    {
+      "call": "0x08043CB2",
+      "source": "0x08685958",
+      "dest": "0x06010320",
+      "size": "0x20",
+      "first_tile": 2073,
+      "tiles": 1,
+      "hits": []
+    },
+    {
+      "call": "0x08043CBC",
+      "source": "0x08685558",
+      "dest": "0x06010340",
+      "size": "0x80",
+      "first_tile": 2074,
+      "tiles": 4,
+      "hits": []
+    },
+    {
+      "call": "0x08043CC6",
+      "source": "0x086855D8",
+      "dest": "0x060103C0",
+      "size": "0x80",
+      "first_tile": 2078,
+      "tiles": 4,
+      "hits": []
+    },
+    {
+      "call": "0x08043CD2",
+      "source": "0x08685978",
+      "dest": "0x06010440",
+      "size": "0x100",
+      "first_tile": 2082,
+      "tiles": 8,
+      "hits": []
+    },
+    {
+      "call": "0x08043CDC",
+      "source": "0x08685658",
+      "dest": "0x06010540",
+      "size": "0x80",
+      "first_tile": 2090,
+      "tiles": 4,
+      "hits": []
+    },
+    {
+      "call": "0x080448CC",
+      "source": "0x086852D8",
+      "dest": "0x06010020",
+      "size": "0x180",
+      "first_tile": 2049,
+      "tiles": 12,
+      "hits": []
+    },
+    {
+      "call": "0x080448D6",
+      "source": "0x086855D8",
+      "dest": "0x060103C0",
+      "size": "0x80",
+      "first_tile": 2078,
+      "tiles": 4,
+      "hits": []
+    },
+    {
+      "call": "0x08047AB0",
+      "source": "0x08704D58",
+      "dest": "0x06016500",
+      "size": "0x2C0",
+      "first_tile": 2856,
+      "tiles": 22,
+      "hits": []
+    },
+    {
+      "call": "0x08047BF4",
+      "source": "0x08705038",
+      "dest": "0x06015F00",
+      "size": "0x500",
+      "first_tile": 2808,
+      "tiles": 40,
+      "hits": []
+    },
+    {
+      "call": "0x08047C58",
+      "source": null,
+      "dest": "0x06016400",
+      "size": "0x40",
+      "first_tile": 2848,
+      "tiles": 2,
+      "hits": []
+    },
+    {
+      "call": "0x08047C64",
+      "source": null,
+      "dest": "0x06016440",
+      "size": "0x40",
+      "first_tile": 2850,
+      "tiles": 2,
+      "hits": []
+    }
+  ],
+  "question": "does the lowered font base collide with battle, shops or the chip-select screen? The input route cannot reach them, so this was answered statically instead of by walking there.",
+  "method": [
+    "enumerate every call to the CpuSet wrapper at 0x08000B44 and recover its source/destination/size by simulating the instructions that set r0-r2",
+    "separately, find every word literal in the ROM that is a BG VRAM address AND is actually loaded pc-relative, which catches uploads that do not go through that helper"
+  ],
+  "findings": {
+    "cpuset_uploads_into_bg_vram": 4,
+    "which": [
+      "0x08033504 -> tiles 1..316 (chip screen art)",
+      "0x0803DDFC -> tiles 608..647 (ROCKMAN status art)",
+      "0x0803352C -> tiles 657..703 (code-box decorations, now moved)",
+      "0x0803350E -> tiles 704..1023 (the resident font, now moved)"
+    ],
+    "bg_vram_address_literals": 68,
+    "inside_the_widened_font": "14, every one loaded from menu code in 0x08033000..0x08041000. None from battle or shop code, which lives much higher.",
+    "inside_the_new_decoration_home": "1 - 0x08037B02 loads 0x06002800 and writes four 0x200 blocks, so tiles 320..383, for another menu screen's text"
+  },
+  "reading": "Screens share this VRAM and each re-uploads what it needs on entry; that is how the engine already works. The chip screen used to clobber tiles 704..1023 and the other screens coped. It now clobbers 576..1023 instead, and the same coping applies - the ROCKMAN status screen, which writes tiles 592 and 608, is on the regression route and renders pixel-identical. The decorations at tiles 320..366 share space with 0x08037B02's screen the same way.",
+  "limits": [
+    "No battle or shop code appears in either sweep. That is a real signal, not a proof: a screen that programs the DMA registers directly, or decompresses to a destination computed rather than loaded, would be invisible to both.",
+    "Mutual clobbering is safe only for screens that re-upload on entry. A screen that uploads once and relies on the data persisting would break, and nothing here rules that out."
+  ]
+}

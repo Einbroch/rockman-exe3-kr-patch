@@ -1,0 +1,1122 @@
+{
+  "rom": "Battle Network Rockman EXE 3 (Japan) (Rev 1).gba",
+  "rom_sha256": "416aa3d4be363fa3032343c754c924c4d367735dafb5b9158bb2ec234458d2f4",
+  "values": [
+    "0xe5",
+    "0xe6",
+    "0xe7"
+  ],
+  "span_sources": 500,
+  "summary": {
+    "0xe5": {
+      "total": 133,
+      "outside_known_spans": 111,
+      "by_register": {
+        "0": 38,
+        "1": 13,
+        "2": 7,
+        "3": 7,
+        "4": 10,
+        "5": 11,
+        "6": 12,
+        "7": 13
+      }
+    },
+    "0xe6": {
+      "total": 77,
+      "outside_known_spans": 77,
+      "by_register": {
+        "0": 11,
+        "1": 17,
+        "2": 7,
+        "3": 9,
+        "4": 13,
+        "5": 8,
+        "6": 5,
+        "7": 7
+      }
+    },
+    "0xe7": {
+      "total": 116,
+      "outside_known_spans": 77,
+      "by_register": {
+        "0": 11,
+        "1": 11,
+        "2": 10,
+        "3": 3,
+        "4": 12,
+        "5": 10,
+        "6": 15,
+        "7": 5
+      }
+    }
+  },
+  "hits": {
+    "0xe5": [
+      {
+        "offset": "0xA28E0",
+        "reg": 0
+      },
+      {
+        "offset": "0x1AF9EE",
+        "reg": 0
+      },
+      {
+        "offset": "0x1B97CE",
+        "reg": 0
+      },
+      {
+        "offset": "0x1C324C",
+        "reg": 0
+      },
+      {
+        "offset": "0x1F3008",
+        "reg": 0
+      },
+      {
+        "offset": "0x27FC72",
+        "reg": 0
+      },
+      {
+        "offset": "0x29E04E",
+        "reg": 0
+      },
+      {
+        "offset": "0x3FD32E",
+        "reg": 0
+      },
+      {
+        "offset": "0x3FF760",
+        "reg": 0
+      },
+      {
+        "offset": "0x41E332",
+        "reg": 0
+      },
+      {
+        "offset": "0x4B7276",
+        "reg": 0
+      },
+      {
+        "offset": "0x4B72B6",
+        "reg": 0
+      },
+      {
+        "offset": "0x4B72C4",
+        "reg": 0
+      },
+      {
+        "offset": "0x521A3C",
+        "reg": 0
+      },
+      {
+        "offset": "0x68D844",
+        "reg": 0
+      },
+      {
+        "offset": "0x69FD56",
+        "reg": 0
+      },
+      {
+        "offset": "0x6A08F0",
+        "reg": 0
+      },
+      {
+        "offset": "0x6EB78C",
+        "reg": 0
+      },
+      {
+        "offset": "0x6EB7AC",
+        "reg": 0
+      },
+      {
+        "offset": "0x6EB7CC",
+        "reg": 0
+      },
+      {
+        "offset": "0x6EB7EC",
+        "reg": 0
+      },
+      {
+        "offset": "0x6EB80C",
+        "reg": 0
+      },
+      {
+        "offset": "0x7AE056",
+        "reg": 0
+      },
+      {
+        "offset": "0x7AE076",
+        "reg": 0
+      },
+      {
+        "offset": "0x7AE096",
+        "reg": 0
+      },
+      {
+        "offset": "0x7AE0B6",
+        "reg": 0
+      },
+      {
+        "offset": "0x7AE0D6",
+        "reg": 0
+      },
+      {
+        "offset": "0x7AE0F6",
+        "reg": 0
+      },
+      {
+        "offset": "0x7AE116",
+        "reg": 0
+      },
+      {
+        "offset": "0x7AE136",
+        "reg": 0
+      },
+      {
+        "offset": "0x7AE156",
+        "reg": 0
+      },
+      {
+        "offset": "0x7AE176",
+        "reg": 0
+      },
+      {
+        "offset": "0x7AE196",
+        "reg": 0
+      },
+      {
+        "offset": "0x7AE1B6",
+        "reg": 0
+      },
+      {
+        "offset": "0x7AE1D6",
+        "reg": 0
+      },
+      {
+        "offset": "0x7AE1F6",
+        "reg": 0
+      },
+      {
+        "offset": "0x7AE216",
+        "reg": 0
+      },
+      {
+        "offset": "0x7AE236",
+        "reg": 0
+      },
+      {
+        "offset": "0x26A1E",
+        "reg": 1
+      },
+      {
+        "offset": "0x26AAC",
+        "reg": 1
+      },
+      {
+        "offset": "0x62990",
+        "reg": 1
+      },
+      {
+        "offset": "0x16B644",
+        "reg": 1
+      },
+      {
+        "offset": "0x173B5C",
+        "reg": 1
+      },
+      {
+        "offset": "0x18DFB6",
+        "reg": 1
+      },
+      {
+        "offset": "0x1B331A",
+        "reg": 1
+      },
+      {
+        "offset": "0x1BB4CC",
+        "reg": 1
+      },
+      {
+        "offset": "0x1D8D2A",
+        "reg": 1
+      },
+      {
+        "offset": "0x2366A6",
+        "reg": 1
+      },
+      {
+        "offset": "0x23718E",
+        "reg": 1
+      },
+      {
+        "offset": "0x237596",
+        "reg": 1
+      },
+      {
+        "offset": "0x58A522",
+        "reg": 1
+      },
+      {
+        "offset": "0x1C1B7C",
+        "reg": 2
+      },
+      {
+        "offset": "0x1E8BFA",
+        "reg": 2
+      },
+      {
+        "offset": "0x200E04",
+        "reg": 2
+      },
+      {
+        "offset": "0x22CD8A",
+        "reg": 2
+      },
+      {
+        "offset": "0x22E3B0",
+        "reg": 2
+      },
+      {
+        "offset": "0x31A73E",
+        "reg": 2
+      },
+      {
+        "offset": "0x31AC26",
+        "reg": 2
+      },
+      {
+        "offset": "0x52AD0",
+        "reg": 3
+      },
+      {
+        "offset": "0x1BBC62",
+        "reg": 3
+      },
+      {
+        "offset": "0x1F7B7E",
+        "reg": 3
+      },
+      {
+        "offset": "0x2012B4",
+        "reg": 3
+      },
+      {
+        "offset": "0x20EF60",
+        "reg": 3
+      },
+      {
+        "offset": "0x225354",
+        "reg": 3
+      },
+      {
+        "offset": "0x22D196",
+        "reg": 3
+      },
+      {
+        "offset": "0x72CE0",
+        "reg": 4
+      },
+      {
+        "offset": "0xD2CA0",
+        "reg": 4
+      },
+      {
+        "offset": "0x13CD9C",
+        "reg": 4
+      },
+      {
+        "offset": "0x16E4E2",
+        "reg": 4
+      },
+      {
+        "offset": "0x1BBA42",
+        "reg": 4
+      },
+      {
+        "offset": "0x1C2EFE",
+        "reg": 4
+      },
+      {
+        "offset": "0x1CD292",
+        "reg": 4
+      },
+      {
+        "offset": "0x1CE1AE",
+        "reg": 4
+      },
+      {
+        "offset": "0x20D2B6",
+        "reg": 4
+      },
+      {
+        "offset": "0x21B9C4",
+        "reg": 4
+      },
+      {
+        "offset": "0x92DE0",
+        "reg": 5
+      },
+      {
+        "offset": "0xB2DD8",
+        "reg": 5
+      },
+      {
+        "offset": "0x17B57C",
+        "reg": 5
+      },
+      {
+        "offset": "0x1C14CC",
+        "reg": 5
+      },
+      {
+        "offset": "0x1D813A",
+        "reg": 5
+      },
+      {
+        "offset": "0x203B86",
+        "reg": 5
+      },
+      {
+        "offset": "0x22E662",
+        "reg": 5
+      },
+      {
+        "offset": "0x27D686",
+        "reg": 5
+      },
+      {
+        "offset": "0x338E08",
+        "reg": 5
+      },
+      {
+        "offset": "0x453D38",
+        "reg": 5
+      },
+      {
+        "offset": "0x46B5D6",
+        "reg": 5
+      },
+      {
+        "offset": "0x92C18",
+        "reg": 6
+      },
+      {
+        "offset": "0xD2ED8",
+        "reg": 6
+      },
+      {
+        "offset": "0xF2EA0",
+        "reg": 6
+      },
+      {
+        "offset": "0x170A08",
+        "reg": 6
+      },
+      {
+        "offset": "0x18DB3A",
+        "reg": 6
+      },
+      {
+        "offset": "0x1B9AFE",
+        "reg": 6
+      },
+      {
+        "offset": "0x1E5C3C",
+        "reg": 6
+      },
+      {
+        "offset": "0x4D08AC",
+        "reg": 6
+      },
+      {
+        "offset": "0x4E995A",
+        "reg": 6
+      },
+      {
+        "offset": "0x7C48E4",
+        "reg": 6
+      },
+      {
+        "offset": "0x7C4970",
+        "reg": 6
+      },
+      {
+        "offset": "0x7C4988",
+        "reg": 6
+      },
+      {
+        "offset": "0x2C0E8",
+        "reg": 7
+      },
+      {
+        "offset": "0x52F68",
+        "reg": 7
+      },
+      {
+        "offset": "0x170E5E",
+        "reg": 7
+      },
+      {
+        "offset": "0x1CC554",
+        "reg": 7
+      },
+      {
+        "offset": "0x1CD62E",
+        "reg": 7
+      },
+      {
+        "offset": "0x1F477E",
+        "reg": 7
+      },
+      {
+        "offset": "0x20FBA2",
+        "reg": 7
+      },
+      {
+        "offset": "0x223518",
+        "reg": 7
+      },
+      {
+        "offset": "0x29DD54",
+        "reg": 7
+      },
+      {
+        "offset": "0x4E0CDC",
+        "reg": 7
+      },
+      {
+        "offset": "0x5E5F30",
+        "reg": 7
+      },
+      {
+        "offset": "0x5E66E6",
+        "reg": 7
+      },
+      {
+        "offset": "0x6273A6",
+        "reg": 7
+      }
+    ],
+    "0xe6": [
+      {
+        "offset": "0x192916",
+        "reg": 0
+      },
+      {
+        "offset": "0x19CC20",
+        "reg": 0
+      },
+      {
+        "offset": "0x1B9AA8",
+        "reg": 0
+      },
+      {
+        "offset": "0x1D483A",
+        "reg": 0
+      },
+      {
+        "offset": "0x2132F0",
+        "reg": 0
+      },
+      {
+        "offset": "0x214E52",
+        "reg": 0
+      },
+      {
+        "offset": "0x2243D6",
+        "reg": 0
+      },
+      {
+        "offset": "0x22CF80",
+        "reg": 0
+      },
+      {
+        "offset": "0x344CEA",
+        "reg": 0
+      },
+      {
+        "offset": "0x7AF656",
+        "reg": 0
+      },
+      {
+        "offset": "0x7BE594",
+        "reg": 0
+      },
+      {
+        "offset": "0x26A22",
+        "reg": 1
+      },
+      {
+        "offset": "0x26AB0",
+        "reg": 1
+      },
+      {
+        "offset": "0x168BAC",
+        "reg": 1
+      },
+      {
+        "offset": "0x19C5E2",
+        "reg": 1
+      },
+      {
+        "offset": "0x1AAD5E",
+        "reg": 1
+      },
+      {
+        "offset": "0x1BB5A8",
+        "reg": 1
+      },
+      {
+        "offset": "0x1F47C0",
+        "reg": 1
+      },
+      {
+        "offset": "0x219920",
+        "reg": 1
+      },
+      {
+        "offset": "0x2214E2",
+        "reg": 1
+      },
+      {
+        "offset": "0x2366AA",
+        "reg": 1
+      },
+      {
+        "offset": "0x237192",
+        "reg": 1
+      },
+      {
+        "offset": "0x23759A",
+        "reg": 1
+      },
+      {
+        "offset": "0x2FC5F8",
+        "reg": 1
+      },
+      {
+        "offset": "0x2FD590",
+        "reg": 1
+      },
+      {
+        "offset": "0x531DA6",
+        "reg": 1
+      },
+      {
+        "offset": "0x567F40",
+        "reg": 1
+      },
+      {
+        "offset": "0x587CA2",
+        "reg": 1
+      },
+      {
+        "offset": "0x16EC0E",
+        "reg": 2
+      },
+      {
+        "offset": "0x17B59A",
+        "reg": 2
+      },
+      {
+        "offset": "0x19CB86",
+        "reg": 2
+      },
+      {
+        "offset": "0x1D468E",
+        "reg": 2
+      },
+      {
+        "offset": "0x21AF76",
+        "reg": 2
+      },
+      {
+        "offset": "0x7A18FA",
+        "reg": 2
+      },
+      {
+        "offset": "0x7C0190",
+        "reg": 2
+      },
+      {
+        "offset": "0x16BC24",
+        "reg": 3
+      },
+      {
+        "offset": "0x1E5A10",
+        "reg": 3
+      },
+      {
+        "offset": "0x1F79A8",
+        "reg": 3
+      },
+      {
+        "offset": "0x21FA34",
+        "reg": 3
+      },
+      {
+        "offset": "0x22E3EE",
+        "reg": 3
+      },
+      {
+        "offset": "0x4705DA",
+        "reg": 3
+      },
+      {
+        "offset": "0x4A49F8",
+        "reg": 3
+      },
+      {
+        "offset": "0x5B2C30",
+        "reg": 3
+      },
+      {
+        "offset": "0x7BBED4",
+        "reg": 3
+      },
+      {
+        "offset": "0x18B622",
+        "reg": 4
+      },
+      {
+        "offset": "0x1CDFB4",
+        "reg": 4
+      },
+      {
+        "offset": "0x1CE45C",
+        "reg": 4
+      },
+      {
+        "offset": "0x1E2F60",
+        "reg": 4
+      },
+      {
+        "offset": "0x1F945E",
+        "reg": 4
+      },
+      {
+        "offset": "0x1F9496",
+        "reg": 4
+      },
+      {
+        "offset": "0x21BA52",
+        "reg": 4
+      },
+      {
+        "offset": "0x221A3A",
+        "reg": 4
+      },
+      {
+        "offset": "0x224548",
+        "reg": 4
+      },
+      {
+        "offset": "0x224AD2",
+        "reg": 4
+      },
+      {
+        "offset": "0x2580DC",
+        "reg": 4
+      },
+      {
+        "offset": "0x7AC4F6",
+        "reg": 4
+      },
+      {
+        "offset": "0x7AC514",
+        "reg": 4
+      },
+      {
+        "offset": "0x16F2D4",
+        "reg": 5
+      },
+      {
+        "offset": "0x1DEF00",
+        "reg": 5
+      },
+      {
+        "offset": "0x1E3702",
+        "reg": 5
+      },
+      {
+        "offset": "0x22C898",
+        "reg": 5
+      },
+      {
+        "offset": "0x22D0D0",
+        "reg": 5
+      },
+      {
+        "offset": "0x58AC30",
+        "reg": 5
+      },
+      {
+        "offset": "0x66D5A0",
+        "reg": 5
+      },
+      {
+        "offset": "0x6D4F46",
+        "reg": 5
+      },
+      {
+        "offset": "0x173880",
+        "reg": 6
+      },
+      {
+        "offset": "0x2143D0",
+        "reg": 6
+      },
+      {
+        "offset": "0x219B78",
+        "reg": 6
+      },
+      {
+        "offset": "0x2213FA",
+        "reg": 6
+      },
+      {
+        "offset": "0x4698EA",
+        "reg": 6
+      },
+      {
+        "offset": "0xB2FA4",
+        "reg": 7
+      },
+      {
+        "offset": "0x1AC234",
+        "reg": 7
+      },
+      {
+        "offset": "0x1BAD32",
+        "reg": 7
+      },
+      {
+        "offset": "0x1DF02A",
+        "reg": 7
+      },
+      {
+        "offset": "0x1F6762",
+        "reg": 7
+      },
+      {
+        "offset": "0x220688",
+        "reg": 7
+      },
+      {
+        "offset": "0x29AAF6",
+        "reg": 7
+      }
+    ],
+    "0xe7": [
+      {
+        "offset": "0x1B134E",
+        "reg": 0
+      },
+      {
+        "offset": "0x1C0FCE",
+        "reg": 0
+      },
+      {
+        "offset": "0x1C5696",
+        "reg": 0
+      },
+      {
+        "offset": "0x1C764E",
+        "reg": 0
+      },
+      {
+        "offset": "0x21FAA4",
+        "reg": 0
+      },
+      {
+        "offset": "0x22ED56",
+        "reg": 0
+      },
+      {
+        "offset": "0x2CC26E",
+        "reg": 0
+      },
+      {
+        "offset": "0x438DA6",
+        "reg": 0
+      },
+      {
+        "offset": "0x51FDA4",
+        "reg": 0
+      },
+      {
+        "offset": "0x6E2740",
+        "reg": 0
+      },
+      {
+        "offset": "0x7C39DE",
+        "reg": 0
+      },
+      {
+        "offset": "0x269E6",
+        "reg": 1
+      },
+      {
+        "offset": "0x26AA8",
+        "reg": 1
+      },
+      {
+        "offset": "0x14FDB0",
+        "reg": 1
+      },
+      {
+        "offset": "0x1BACEC",
+        "reg": 1
+      },
+      {
+        "offset": "0x236692",
+        "reg": 1
+      },
+      {
+        "offset": "0x237180",
+        "reg": 1
+      },
+      {
+        "offset": "0x237588",
+        "reg": 1
+      },
+      {
+        "offset": "0x2793A2",
+        "reg": 1
+      },
+      {
+        "offset": "0x488052",
+        "reg": 1
+      },
+      {
+        "offset": "0x4880CE",
+        "reg": 1
+      },
+      {
+        "offset": "0x584C16",
+        "reg": 1
+      },
+      {
+        "offset": "0x14FD62",
+        "reg": 2
+      },
+      {
+        "offset": "0x170724",
+        "reg": 2
+      },
+      {
+        "offset": "0x1B986E",
+        "reg": 2
+      },
+      {
+        "offset": "0x1E1622",
+        "reg": 2
+      },
+      {
+        "offset": "0x1F4C12",
+        "reg": 2
+      },
+      {
+        "offset": "0x21DCEE",
+        "reg": 2
+      },
+      {
+        "offset": "0x22ECDA",
+        "reg": 2
+      },
+      {
+        "offset": "0x28A770",
+        "reg": 2
+      },
+      {
+        "offset": "0x633F30",
+        "reg": 2
+      },
+      {
+        "offset": "0x6EEAB8",
+        "reg": 2
+      },
+      {
+        "offset": "0x1C794E",
+        "reg": 3
+      },
+      {
+        "offset": "0x480C56",
+        "reg": 3
+      },
+      {
+        "offset": "0x63AD98",
+        "reg": 3
+      },
+      {
+        "offset": "0x140614",
+        "reg": 4
+      },
+      {
+        "offset": "0x14FD50",
+        "reg": 4
+      },
+      {
+        "offset": "0x179698",
+        "reg": 4
+      },
+      {
+        "offset": "0x1BC04A",
+        "reg": 4
+      },
+      {
+        "offset": "0x1DF66C",
+        "reg": 4
+      },
+      {
+        "offset": "0x206080",
+        "reg": 4
+      },
+      {
+        "offset": "0x214E3C",
+        "reg": 4
+      },
+      {
+        "offset": "0x2224FC",
+        "reg": 4
+      },
+      {
+        "offset": "0x264A9E",
+        "reg": 4
+      },
+      {
+        "offset": "0x508D00",
+        "reg": 4
+      },
+      {
+        "offset": "0x50DADA",
+        "reg": 4
+      },
+      {
+        "offset": "0x7FAD1E",
+        "reg": 4
+      },
+      {
+        "offset": "0x15411C",
+        "reg": 5
+      },
+      {
+        "offset": "0x1574F6",
+        "reg": 5
+      },
+      {
+        "offset": "0x157514",
+        "reg": 5
+      },
+      {
+        "offset": "0x1713FC",
+        "reg": 5
+      },
+      {
+        "offset": "0x175E56",
+        "reg": 5
+      },
+      {
+        "offset": "0x215D12",
+        "reg": 5
+      },
+      {
+        "offset": "0x455E72",
+        "reg": 5
+      },
+      {
+        "offset": "0x543A12",
+        "reg": 5
+      },
+      {
+        "offset": "0x5C9EB8",
+        "reg": 5
+      },
+      {
+        "offset": "0x647AF6",
+        "reg": 5
+      },
+      {
+        "offset": "0x14D9E6",
+        "reg": 6
+      },
+      {
+        "offset": "0x14FD3E",
+        "reg": 6
+      },
+      {
+        "offset": "0x154270",
+        "reg": 6
+      },
+      {
+        "offset": "0x15428A",
+        "reg": 6
+      },
+      {
+        "offset": "0x1721A6",
+        "reg": 6
+      },
+      {
+        "offset": "0x1D975A",
+        "reg": 6
+      },
+      {
+        "offset": "0x1F8BB6",
+        "reg": 6
+      },
+      {
+        "offset": "0x202B32",
+        "reg": 6
+      },
+      {
+        "offset": "0x225C16",
+        "reg": 6
+      },
+      {
+        "offset": "0x2268D0",
+        "reg": 6
+      },
+      {
+        "offset": "0x3CC620",
+        "reg": 6
+      },
+      {
+        "offset": "0x3D040E",
+        "reg": 6
+      },
+      {
+        "offset": "0x458706",
+        "reg": 6
+      },
+      {
+        "offset": "0x4B22EC",
+        "reg": 6
+      },
+      {
+        "offset": "0x567FC6",
+        "reg": 6
+      },
+      {
+        "offset": "0x122E60",
+        "reg": 7
+      },
+      {
+        "offset": "0x163F6C",
+        "reg": 7
+      },
+      {
+        "offset": "0x1D8AE0",
+        "reg": 7
+      },
+      {
+        "offset": "0x20D6E8",
+        "reg": 7
+      },
+      {
+        "offset": "0x5D4FFE",
+        "reg": 7
+      }
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "tpl_in": "analysis\\tpl_baseline_white",
+  "tpl_out": "analysis\\tpl_ko_white",
+  "batches_read": 2,
+  "ids_translated": 3233,
+  "distinct_strings": 18010,
+  "occurrences_translated": 4425,
+  "occurrences_untranslated": 21429,
+  "occurrence_coverage_pct": 17.12,
+  "readback": "every translated string was found in the written tree",
+  "encoder": {
+    "tool": "tools/build_encoding.py",
+    "reads_reserved_set_from": "translations/low_inventory.json",
+    "leads": [
+      "0xC5",
+      "0xC6"
+    ],
+    "syllables": 227,
+    "capacity": 512,
+    "free": 285,
+    "symbols_moved_to_leads": "・!「、」ー()",
+    "verified_on_screen": [
+      "opening narration 200X년・・・ / 모든 전자기기가 네트워크로 관리되는 시대・・・ / 하지만 그 편리함과는 반대로、 큰 문제를 안고 있었다・・・",
+      "save prompt 예 / 아니오 (batch 0 s00002, s00003)",
+      "BUG PIECE 0개 (batch 0 s00072)"
+    ],
+    "build_chain": [
+      "tools/build_codepage_expansion.py --inventory translations/low_inventory.json --encoding translations/encoding.json",
+      "tools/build_font_base_probe.py --base-tile 576 --expand-bank-b 224"
+    ],
+    "rom": "poc/output/exe3_white_ko_b0_final.gba",
+    "sha256": "074d3596b4ea8654a7a03750e54ae857028b75ef63a4033e839223af5a225a21"
+  },
+  "low_inventory": {
+    "reserved": 47,
+    "leads": 6,
+    "syllables": 171,
+    "free": 0
+  },
+  "open": [
+    "extract and translate the 935+ UI strings outside the 498 .tpi archives (place, folder and style names) -- they need their own extraction path",
+    "expand bank A to 1,253 records (delta_low 113 -> 2)",
+    "translate batches 1..180",
+    "translate batches 11..180",
+    "extract and translate the UI strings outside the 498 .tpi archives"
+  ],
+  "batches_done": [
+    "000",
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029",
+    "030",
+    "031",
+    "032",
+    "033",
+    "034",
+    "035",
+    "106 (partial, 3)"
+  ],
+  "occurrence_coverage": "41.48%",
+  "encoding": {
+    "leads": 8,
+    "capacity": 1536,
+    "used": 929,
+    "free": 607
+  },
+  "build": {
+    "script": "tools/build_chain.sh",
+    "rom": "poc/output/exe3_white_ko_final.gba",
+    "sha256": "7ea11fc9ae7fc5ff8c3de2993fca926dce39ec68581ea7cabc3cff3e47ec087a"
+  },
+  "gate": {
+    "tool": "tools/check_translation_batch.py",
+    "width": "bound per archive, from the widest line the game itself ships there -- 20-21 for dialogue, 10 for chip descriptions, 23 for BBS rows.  A constant 20 let chip descriptions overrun a 10-cell box and flagged the BBS originals.",
+    "chip_names": "a string owned by chip_names_ko.json is rejected: the chip pipeline writes it as raw low codes, and translating it here as well would have TextPet encode it with leads the tilemap writer cannot draw.  18 of batch 7's entries were this.",
+    "batch_membership": "an id must sit in the batch file its number names; writing it elsewhere double-counts it and makes its own batch look finished"
+  },
+  "chip_names": {
+    "archives": [
+      "7057F8",
+      "706174"
+    ],
+    "names": 370,
+    "syllables": 171,
+    "free": 0,
+    "see": "analysis/exe3_chip_name_archives.json"
+  },
+  "notes": {
+    "status_screen_buster_label": "the ROCKMAN screen's buster header reads ロック バスター with a space and is in none of the 498 archives -- it belongs to the out-of-index UI string population"
+  }
+}

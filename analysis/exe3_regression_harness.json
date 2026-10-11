@@ -1,0 +1,52 @@
+{
+  "title": "Deterministic runtime regression for EXE3 builds",
+  "problem": "Screenshots are unusable as a regression gate on this harness. Two runs of the same unmodified ROM produced different images at 6 of 20 capture points - the advance arrow, the title logo and a mugshot animation landing on different phases - so a pixel diff could not tell a real regression from capture jitter.",
+  "diagnosis": {
+    "method": "added a probe that records, at each capture point, the CPU register set and an FNV hash of IWRAM, EWRAM, VRAM, palette RAM and OAM, then ran the same ROM twice",
+    "result": "every memory region hash and the program counter matched at all 8 capture points. The only differing field was ppu.transform[0].latchOriginX, an internal renderer latch.",
+    "conclusion": "the emulation is deterministic; only emu.takeScreenshot is not. So the gate should compare machine state, not pixels."
+  },
+  "tool": {
+    "runner": "tools/run_regression.py",
+    "probe": "tools/run_mesen_segment.py --probe snapshot",
+    "compares": ["gbaIntWorkRam", "gbaExtWorkRam", "gbaVideoRam",
+                 "gbaPaletteRam", "gbaSpriteRam", "CPU registers"],
+    "ignored_state_keys": ["ppu.transform[*].latchOrigin*"],
+    "self_check": "runs the first ROM twice before the real comparison and fails if those disagree, so a clean verdict cannot come from a gate that was blind",
+    "reports": "per capture point, the differing byte count and the byte ranges within each region"
+  },
+  "comparison_discipline": "A build that went through TextPet has its message archives relocated, so comparing it against the pristine ROM reports every moved pointer. To judge a code patch, compare against a build repacked the same way but unpatched: build_third_lead_probe.py --baseline. The baseline and the code-only build differ in exactly 40 bytes, all inside the three patch sites, so the code patch is the single variable.",
+  "results": {
+    "self_check_short_run": "9/9 capture points identical",
+    "self_check_deep_run": "22/22 capture points identical",
+    "code_patch_short_run": {
+      "rom_a": "exe3_white_repack_baseline.gba",
+      "rom_b": "exe3_white_third_lead_codeonly.gba",
+      "verdict": "IDENTICAL",
+      "points": "9/9"
+    },
+    "code_patch_deep_run": {
+      "verdict": "IDENTICAL",
+      "points": "22/22",
+      "record": "analysis/runtime/regression_codepatch_deep/regression.json"
+    },
+    "negative_control": {
+      "rom_a": "exe3_white_repack_baseline.gba",
+      "rom_b": "exe3_white_third_lead_probe.gba (opening line changed)",
+      "verdict": "DIFFERS",
+      "points": "4 of 9 differ",
+      "where": "at the changed line: 669 bytes of EWRAM from 0x6D63 - the glyph render buffer the draw routine writes to at 0x02006D60 - and 657 bytes of VRAM BG tiles from 0xC803. Later points differ by ~10 bytes around EWRAM 0x9499, consistent with the script cursor sitting at a different offset in a longer archive.",
+      "purpose": "proves the gate detects a real change rather than passing trivially"
+    }
+  },
+  "coverage": {
+    "deep_run_screens": "Capcom logo, boot animation, title screen, title menu, all nine boxes of the opening narration (which include E5 and E6 kanji), the laboratory field scene, and a mugshot dialogue",
+    "not_covered": "the PET menu, chip screens and anything else needing game progress. Those are the screens that use the other three E5/E6 decoders (0x082366A6, 0x0823718E, 0x08237596), so this run does not exercise them.",
+    "next_step_for_coverage": "drive from a saved state, or script a longer input route, so the tilemap-writer screens are included before those decoders are patched"
+  },
+  "limits": [
+    "A capture point is a snapshot, not continuous observation: a difference that appears and is overwritten between two capture points is invisible.",
+    "Identical machine state at the sampled points is strong evidence but not a whole-game proof.",
+    "The snapshot probe reads each region byte by byte through the Lua API, so capture points are expensive; deep runs take minutes."
+  ]
+}

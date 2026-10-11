@@ -1,0 +1,133 @@
+{
+  "title": "The other three decoders: two run from IWRAM, one is dead",
+  "status": "both live decoders patched and verified on screen; the tilemap path's capacity wall measured",
+  "question": "The four-lead codepage only taught the dialogue engine. What do the other three decode sites need?",
+  "the_thing_that_was_wrong": {
+    "belief": "0x082366A6, 0x0823718E and 0x08237596 are three ROM routines that had not been taught the new leads",
+    "finding": "none of the three is reachable at its ROM address at all. A full reference sweep - Thumb BL, ARM BL/BLX, every word-aligned literal in the ROM, and every word-aligned literal inside all 752 decompressed LZ77 blobs - found zero references to any of them, and execution breakpoints on all three fired zero times across a route covering the intro, dialogue, the PET menu, the chip folder, the library and the Rockman status screen. The dialogue engine, used as a positive control on the same run, fired 389 times.",
+    "why": "the boot code copies a 6 KB block of them into IWRAM and the game calls the copies",
+    "how_it_was_found": "a read-watch on glyph bank B during the chip folder reported only two reading program counters, 0x00000B76 and 0x03006A0E. Neither is in ROM: the first is the BIOS, the second is IWRAM. Disassembling the IWRAM dump at that address produced the same instructions as ROM 0x0823670E minus a constant.",
+    "lesson": "a routine that is never called and never executes is not necessarily dead. Look for a copy before concluding anything."
+  },
+  "overlay": {
+    "copied_by": "0x08000138, a plain ARM word-copy loop at 0x080001E4",
+    "source": "0x08235B00",
+    "destination": "0x03005E00",
+    "length": "0x17AC (6060 bytes)",
+    "literals": {
+      "source": "0x08000214",
+      "destination": "0x08000218",
+      "length": "0x0800021C"
+    },
+    "when": "once, at boot, before the Thumb entry point at 0x08000284",
+    "verbatim": "yes - the whole 6060 bytes of the dump match the ROM byte for byte, so patching the ROM master is what reaches the running code",
+    "resident": "the same two decoder copies, at the same addresses, appear in all ten IWRAM dumps taken across every screen reached so far; the overlay is never swapped",
+    "address_delta": "ROM = IWRAM + 0x0522FD00"
+  },
+  "decoders": [
+    {
+      "name": "dialogue text engine",
+      "rom": "0x08026A1E and 0x08026AAC",
+      "runs_from": "ROM",
+      "live": true,
+      "index_to_address": "hardcoded bank A literal at 0x08026B74, plus index * 64",
+      "capacity": "unlimited",
+      "status": "patched in the four-lead pass"
+    },
+    {
+      "name": "glyph blitter",
+      "rom": "0x082366A6",
+      "iwram": "0x030069A6",
+      "runs_from": "IWRAM overlay",
+      "live": true,
+      "evidence": "38 calls and 221 character dispatches on the PET route, first at frame 3660",
+      "index_to_address": "r6 + index * 64, where r6 is a caller argument - bank B on the chip screens, bank A on the PET menu PLACE field",
+      "capacity": "unlimited, once the base problem is solved",
+      "status": "patched"
+    },
+    {
+      "name": "tilemap text writer",
+      "rom": "0x0823718E",
+      "iwram": "0x0300748E",
+      "runs_from": "IWRAM overlay",
+      "live": true,
+      "evidence": "14 calls and 70 character dispatches, first at frame 3839, handed the chip-name table at 0x08705A00",
+      "index_to_address": "emits tile numbers r6 + index*2 and +1 into a tilemap; the glyph must already be resident in VRAM",
+      "capacity": "160 glyphs - see tilemap_capacity_wall",
+      "status": "taught to recognise the leads so the stream cannot desynchronise; cannot render them"
+    },
+    {
+      "name": "second tilemap text writer",
+      "rom": "0x08237596",
+      "runs_from": "nowhere",
+      "live": false,
+      "evidence": "byte-identical to the first writer, but it sits at 0x0823757C, past the end of the copied block at 0x082372AC, and no BL, no ARM BL/BLX, no ROM literal and no literal in any decompressed blob points at it or anywhere in 0x08237200..0x08237800",
+      "status": "left untouched - patching dead code would add diff and risk for nothing"
+    }
+  ],
+  "blit_patch": {
+    "address": "0x082366A6..0x082366E1, 60 bytes",
+    "where_the_space_came_from": "the same redundancy as the other sites: the single-byte and two-byte paths were identical apart from the stream advance, and the helper preserves r0, so the advance moved ahead of the call and the tails merged. That freed ten bytes - enough for the wider dispatch and a literal word. No free ROM space is used anywhere in this patch set.",
+    "base_substitution": "a new-lead index resolves against an absolute base loaded into r6 (0x0883E978 = bank A + delta_low * 256 * 64, i.e. the new bank minus 0xE5 records) instead of the caller's bank. That keeps one physical Hangul bank correct for every caller, whatever bank it asked for, and needs no second copy of the glyph data.",
+    "bug_found_on_screen": {
+      "symptom": "the PET menu PLACE field drew 바이러스 correctly, then the three kanji after it vanished and the field's right-hand padding turned into colour noise",
+      "cause": "the helper does push and pop r6, but it restores the value the caller held at call time - which was the substituted base. So the loop kept the substituted base for the rest of the string, and the pad-to-width pass at 0x08236A1C used it too.",
+      "confirmation": "the arithmetic matches the screen exactly - 研 (509), 究 (510), 室 (355) and ■ (266) all land inside the blank part of the new bank and drew nothing, while the padding's index 0 lands at 0x83E978, inside the 0xFF fill between the end of the staged ROM and the new bank, which is what the noise was",
+      "fix": "push r6 before the dispatch and pop it after the call, on every path, so the stack stays balanced and the loop's bank survives"
+    }
+  },
+  "tilemap_capacity_wall": {
+    "mechanism": "the writer emits BG tilemap entries. The tile-number field is 10 bits, so the largest tile it can name is 1023. The resident font is based at tile 704 (r6 = 0x42C0: palette 4, tile 704), measured by finding bank B record 0x11 in the VRAM dump at tile 738 = 704 + 2*0x11.",
+    "ceiling": "704 + 2 * index <= 1023, so index <= 159",
+    "not_a_coincidence": "bank B holds 158 records, which is exactly what fits. The cap is the resident font, not an arbitrary limit.",
+    "vram_headroom": "none usable. Of tiles 0..703 on the chip folder, 209 are referenced by live tilemaps and almost all the rest hold graphics for other screens sharing the charblock; the longest run that is both unreferenced and all-zero is 35 tiles - 17 glyph slots. Measured on the chip folder and the library.",
+    "demand": "EXE2's finished Korean chip names - 169 entries - used 184 distinct Hangul syllables, before any digits or Latin. Its PET UI strings - 172 entries - used another 213.",
+    "consequence": "chip names cannot be Korean through this path as it stands. Options are to redraw bank B's 158 records as a Hangul subset and keep chip names inside it, to move the resident font to a charblock with room and lower the tile base, or to route those screens through the blitter, which has no such limit. That is a separate design problem from the encoding.",
+    "what_the_patch_does_instead": "a new lead consumes its two bytes and draws index 0x7C, '?', so a stream carrying one can never desynchronise the rest of the line. Desynchronisation is how the EXE2 renderer failed."
+  },
+  "runtime_evidence": {
+    "place_field": "analysis/runtime/zoom_cp4all_place2.png - the PET menu PLACE field reading __바이러스研究室■, drawn by the IWRAM blitter: E5 for the two pad cells and 室, E6 for 研 and 究, C6 for 바이러스, all in one field",
+    "before_the_fix": "analysis/runtime/zoom_cp4all_place.png",
+    "code_only_control": "analysis/runtime/zoom_cp4all_codeonly_place.png - the same field with the code patch but no text change, still reading ウイルス研究室",
+    "iwram_propagation": "all 6060 bytes of the overlay in the IWRAM dump match the patched ROM, including both patched windows",
+    "tilemap_marker": "analysis/runtime/zoom_tilemap_marker.png - a chip name with a new lead in it renders as ?ャノン on the chip folder. The lead consumed both its bytes and drew the marker, and the three characters after it decoded in step, which is the property that matters: no desynchronisation. Built with build_codepage_expansion.py --tilemap-probe."
+  },
+  "builds": {
+    "probe": "poc/output/exe3_white_cp4all.gba",
+    "code_only": "poc/output/exe3_white_cp4all_code_only.gba",
+    "baseline": "poc/output/exe3_white_cp4all_baseline.gba",
+    "code_diff_vs_baseline": "173 bytes across six sites: the four dialogue-engine sites from the previous pass, unchanged, plus 0x082366A6 (60 bytes) and 0x0823718E (78 bytes)"
+  },
+  "tools_added": [
+    "tools/find_callers.py - Thumb BL, ARM BL/BLX, ROM literals and literals inside every LZ77 blob",
+    "tools/find_decoder_copies.py - the decoder signature in any binary, so RAM dumps can be searched the same way as the ROM",
+    "tools/run_mesen_segment.py --probe exectrace - execution breakpoints with hit counts and first-hit registers",
+    "tools/run_regression.py --code-image / --expect-code-image - score copied-code differences separately and require them to be present"
+  ],
+  "limits": [
+    "The route still does not reach battle, shops, e-mail or later menus. A decoder copy that only appears on one of those screens would not have been seen - though the overlay has been identical in every dump so far.",
+    "The dead-code conclusion for 0x08237596 rests on a static reference sweep plus non-execution on this route. It is strong but it is not a proof of absence.",
+    "The tilemap writer's 160-glyph ceiling is unsolved, so chip names, the folder name and the library heading cannot be Korean yet. Only the safety net is in place."
+  ],
+  "regression": {
+    "record": "analysis/runtime/regression_cp4all/regression.json",
+    "compared": "exe3_white_cp4all_baseline.gba vs exe3_white_cp4all_code_only.gba",
+    "route": "the PET menu route, 14 capture points",
+    "self_check": "14/14 capture points identical",
+    "persistent_state_differing_bytes": 0,
+    "iwram_bytes_outside_volatility_mask": 0,
+    "non_timing_state_differences": 0,
+    "declared_code_image_differing_bytes": 1806,
+    "code_image_reading": "1806 = 129 bytes x 14 capture points. 129 is exactly the ROM diff across the two patched windows, so the overlay carried the patch at every capture point.",
+    "verdict": "NO_BEHAVIOURAL_DIFFERENCE",
+    "gate_change": "IWRAM now holds a patched copy of code, which the gate correctly reports as a difference. Rather than ignore it, --code-image scores declared copied-code ranges separately and --expect-code-image fails the run if they do NOT differ, turning an expected difference into a positive check that the ROM patch reached the running copy.",
+    "negative_control": {
+      "record": "analysis/runtime/regression_cp4all_negctl/regression.json",
+      "compared": "exe3_white_cp4all_baseline.gba vs exe3_white_cp4all.gba (text changed)",
+      "verdict": "BEHAVIOUR_DIFFERS",
+      "persistent_differing_bytes": 9931,
+      "located": "EWRAM 0x6FA2..0x725B and VRAM 0x178A2..0x17B5B on the PET menu screens - the PLACE field's glyph buffer and the tiles it feeds",
+      "why_it_matters": "the code-image allowance narrows what IWRAM differences count; this shows the gate still sees a real change everywhere else"
+    }
+  }
+}

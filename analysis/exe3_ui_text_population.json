@@ -1,0 +1,64 @@
+{
+  "question": "Does the chip-name low inventory break text the translation cannot reach?",
+  "answer": "No text is out of reach.  Two separate things looked like it and neither was: one is text outside the extraction index, the other is a bank disagreement.",
+  "evidence_images": [
+    "analysis/runtime/zoom_ko_final.png",
+    "analysis/runtime/zoom_ko_save.png",
+    "analysis/runtime/objtiles.png"
+  ],
+  "how_found": "Captured the PET menu and the save screen from the Korean build and from the repacked baseline at the same route step, diffed VRAM, and resolved every changed tile back to a glyph record by searching the pristine ROM's banks for the baseline tile bytes.",
+  "findings": {
+    "ui_text_outside_the_archives": {
+      "count_found": 935,
+      "where": [
+        "0x7C6B46 place names",
+        "0x7E67AC folder names",
+        "0x7E6868 NONE",
+        "0x711DE1 style names",
+        "0x706814",
+        "0x685DE4"
+      ],
+      "examples": [
+        "_____ウイルス研究室■",
+        "______パパの研究室■",
+        "フォルダ1",
+        "ノーマルスタイル",
+        "NONE"
+      ],
+      "distinct_low_codes_used": 223,
+      "drawn_by": "the blitter, which resolves against an absolute base",
+      "implication": "ordinary strings that simply are not in the 498 .tpi archives.  Because the blitter reaches every index they can use lead codes exactly like archive text, so they cost no low codes -- they need their own extraction and translation pass.  This answers 'what is the text population outside the 498 archives'.",
+      "status": "not yet extracted or translated; the save-screen labels are these"
+    },
+    "bank_disagreement": {
+      "codes": {
+        "0x8D": "/  HP 100/100 and the save summary S12/M0/G0",
+        "0x7B": ":  play time 00:00",
+        "0x89": ";  the ZENNY unit"
+      },
+      "mechanism": "these are archive strings, so translating them ought to be enough.  It is not: relocating a character to a lead copies its glyph from bank A, and the banks disagree.  The table calls 0x89 ';' and bank A draws ';', but bank B draws 'z', which is what the ZENNY unit is.  Relocated, the panel read '0;'.  158 of 160 low records differ between the banks.",
+      "fix": "reserve the three low codes in tools/assign_low_inventory.py (BANK_SPLIT_TOKENS) so both banks keep their originals",
+      "cost": "3 of 5 spare codes; no chip name changed"
+    },
+    "false_lead": {
+      "what": "the BUG PIECE counter, 0コ -> 0개",
+      "why_it_was_not_a_bug": "'コ' is archive string s00072, translated to '개' in batch 0.  It draws from a lead and is correct: a Hangul syllable comes from the Korean font, so neither bank is consulted.",
+      "lesson": "a changed tile is not a broken tile.  Resolve it back to a record and check whether the string was translated before calling it a regression."
+    }
+  },
+  "budget_effect": {
+    "ceiling": 224,
+    "reserved": 47,
+    "chip_syllables": 175,
+    "free": 2,
+    "verdict": "fits, no name changed"
+  },
+  "verified_on_screen": [
+    "HP 100/ 100",
+    "ZENNY 0z",
+    "BUG PIECE 0개",
+    "play time 00:00",
+    "save summary S12/M0/G0",
+    "save prompt 예 / 아니오"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "tpl_in": "analysis\\tpl_baseline_black",
+  "tpl_out": "analysis\\tpl_ko_black",
+  "batches_read": 179,
+  "ids_translated": 17640,
+  "distinct_strings": 18010,
+  "occurrences_translated": 25166,
+  "occurrences_untranslated": 688,
+  "occurrence_coverage_pct": 97.34,
+  "chip_name_overrides": 34,
+  "chip_name_override_archives": [
+    "710A60",
+    "7E6430"
+  ],
+  "readback": "every translated string was found in the written tree"
+}

@@ -1,0 +1,1594 @@
+{
+  "why": "the tilemap writer can only name tile base + 2*index, and every screen but the chip screen still uploads the stock 160-record bank B, so a name using a code at or above 160 draws garbage there.  Proved on screen: 어택+10 (0xAC) is broken in the battle chip panel and correct in the shop, which uses the blitter.",
+  "names_affected": 106,
+  "names_total": 370,
+  "syllables_above_159": {
+    "샷": 3,
+    "와": 3,
+    "풍": 3,
+    "톰": 3,
+    "택": 3,
+    "템": 3,
+    "림": 3,
+    "모": 3,
+    "린": 3,
+    "홀": 3,
+    "분": 3,
+    "셰": 3,
+    "빔": 3,
+    "턴": 3,
+    "슈": 3,
+    "엔": 3,
+    "워": 3,
+    "르": 3,
+    "뱀": 2,
+    "텀": 2,
+    "잔": 2,
+    "닉": 2,
+    "무": 2,
+    "폼": 2,
+    "펀": 2,
+    "팩": 2,
+    "도": 2,
+    "운": 2,
+    "불": 2,
+    "웃": 2,
+    "큐": 2,
+    "올": 2,
+    "풀": 2,
+    "딘": 2,
+    "조": 2,
+    "폴": 2,
+    "세": 2,
+    "체": 2,
+    "록": 1,
+    "싱": 1,
+    "글": 1,
+    "롱": 1,
+    "압": 1,
+    "권": 1,
+    "덤": 1,
+    "페": 1,
+    "콘": 1,
+    "먼": 1,
+    "벤": 1,
+    "즘": 1,
+    "폰": 1,
+    "퀵": 1,
+    "팀": 1,
+    "성": 1,
+    "역": 1,
+    "피": 1,
+    "펑": 1,
+    "선": 1,
+    "원": 1,
+    "고": 1,
+    "겐": 1
+  },
+  "names": [
+    {
+      "japanese": "ロックバスター",
+      "korean": "록버스터",
+      "archive": "7057F8",
+      "codes": [
+        "0xCD",
+        "0x17",
+        "0x0B",
+        "0x1E"
+      ],
+      "over_159": [
+        "0xCD=록"
+      ]
+    },
+    {
+      "japanese": "ショットガン",
+      "korean": "샷건",
+      "archive": "7057F8",
+      "codes": [
+        "0xA6",
+        "0x53"
+      ],
+      "over_159": [
+        "0xA6=샷"
+      ]
+    },
+    {
+      "japanese": "バブルショット",
+      "korean": "버블샷",
+      "archive": "7057F8",
+      "codes": [
+        "0x17",
+        "0x14",
+        "0xA6"
+      ],
+      "over_159": [
+        "0xA6=샷"
+      ]
+    },
+    {
+      "japanese": "ヒートショット",
+      "korean": "히트샷",
+      "archive": "7057F8",
+      "codes": [
+        "0x52",
+        "0x0E",
+        "0xA6"
+      ],
+      "over_159": [
+        "0xA6=샷"
+      ]
+    },
+    {
+      "japanese": "シングルボム",
+      "korean": "싱글봄",
+      "archive": "7057F8",
+      "codes": [
+        "0xD3",
+        "0xCB",
+        "0x39"
+      ],
+      "over_159": [
+        "0xD3=싱",
+        "0xCB=글"
+      ]
+    },
+    {
+      "japanese": "ワイドソード",
+      "korean": "와이드소드",
+      "archive": "7057F8",
+      "codes": [
+        "0xAA",
+        "0x0D",
+        "0x0F",
+        "0x1F",
+        "0x0F"
+      ],
+      "over_159": [
+        "0xAA=와"
+      ]
+    },
+    {
+      "japanese": "ロングソード",
+      "korean": "롱소드",
+      "archive": "7057F8",
+      "codes": [
+        "0xCE",
+        "0x1F",
+        "0x0F"
+      ],
+      "over_159": [
+        "0xCE=롱"
+      ]
+    },
+    {
+      "japanese": "バンブーソード",
+      "korean": "뱀부소드",
+      "archive": "7057F8",
+      "codes": [
+        "0xB6",
+        "0x59",
+        "0x1F",
+        "0x0F"
+      ],
+      "over_159": [
+        "0xB6=뱀"
+      ]
+    },
+    {
+      "japanese": "カスタムソード",
+      "korean": "커스텀소드",
+      "archive": "7057F8",
+      "codes": [
+        "0x23",
+        "0x0B",
+        "0xC0",
+        "0x1F",
+        "0x0F"
+      ],
+      "over_159": [
+        "0xC0=텀"
+      ]
+    },
+    {
+      "japanese": "フミコミザン",
+      "korean": "후미코미잔",
+      "archive": "7057F8",
+      "codes": [
+        "0x51",
+        "0x1C",
+        "0x43",
+        "0x1C",
+        "0xBC"
+      ],
+      "over_159": [
+        "0xBC=잔"
+      ]
+    },
+    {
+      "japanese": "パニックムード",
+      "korean": "패닉무드",
+      "archive": "7057F8",
+      "codes": [
+        "0x4F",
+        "0xB2",
+        "0xB5",
+        "0x0F"
+      ],
+      "over_159": [
+        "0xB2=닉",
+        "0xB5=무"
+      ]
+    },
+    {
+      "japanese": "フウアツケン",
+      "korean": "풍압권",
+      "archive": "7057F8",
+      "codes": [
+        "0xB0",
+        "0xD5",
+        "0xCA"
+      ],
+      "over_159": [
+        "0xB0=풍",
+        "0xD5=압",
+        "0xCA=권"
+      ]
+    },
+    {
+      "japanese": "イアイフォーム",
+      "korean": "이아이폼",
+      "archive": "7057F8",
+      "codes": [
+        "0x0D",
+        "0x16",
+        "0x0D",
+        "0xC4"
+      ],
+      "over_159": [
+        "0xC4=폼"
+      ]
+    },
+    {
+      "japanese": "ソニックウェーブ",
+      "korean": "소닉웨이브",
+      "archive": "7057F8",
+      "codes": [
+        "0x1F",
+        "0xB2",
+        "0x41",
+        "0x0D",
+        "0x20"
+      ],
+      "over_159": [
+        "0xB2=닉"
+      ]
+    },
+    {
+      "japanese": "ガッツパンチ",
+      "korean": "거츠펀치",
+      "archive": "7057F8",
+      "codes": [
+        "0x38",
+        "0x35",
+        "0xC2",
+        "0x4C"
+      ],
+      "over_159": [
+        "0xC2=펀"
+      ]
+    },
+    {
+      "japanese": "ガッツインパクト",
+      "korean": "거츠임팩트",
+      "archive": "7057F8",
+      "codes": [
+        "0x38",
+        "0x35",
+        "0x3D",
+        "0xC1",
+        "0x0E"
+      ],
+      "over_159": [
+        "0xC1=팩"
+      ]
+    },
+    {
+      "japanese": "エアストーム1",
+      "korean": "에어스톰1",
+      "archive": "7057F8",
+      "codes": [
+        "0x2C",
+        "0x18",
+        "0x0B",
+        "0xAF",
+        "0x02"
+      ],
+      "over_159": [
+        "0xAF=톰"
+      ]
+    },
+    {
+      "japanese": "エアストーム2",
+      "korean": "에어스톰2",
+      "archive": "7057F8",
+      "codes": [
+        "0x2C",
+        "0x18",
+        "0x0B",
+        "0xAF",
+        "0x03"
+      ],
+      "over_159": [
+        "0xAF=톰"
+      ]
+    },
+    {
+      "japanese": "エアストーム3",
+      "korean": "에어스톰3",
+      "archive": "7057F8",
+      "codes": [
+        "0x2C",
+        "0x18",
+        "0x0B",
+        "0xAF",
+        "0x04"
+      ],
+      "over_159": [
+        "0xAF=톰"
+      ]
+    },
+    {
+      "japanese": "ダッシュアタック",
+      "korean": "대시어택",
+      "archive": "7057F8",
+      "codes": [
+        "0x86",
+        "0x28",
+        "0x18",
+        "0xAC"
+      ],
+      "over_159": [
+        "0xAC=택"
+      ]
+    },
+    {
+      "japanese": "トーテム1",
+      "korean": "토템1",
+      "archive": "7057F8",
+      "codes": [
+        "0x2E",
+        "0xAE",
+        "0x02"
+      ],
+      "over_159": [
+        "0xAE=템"
+      ]
+    },
+    {
+      "japanese": "トーテム2",
+      "korean": "토템2",
+      "archive": "7057F8",
+      "codes": [
+        "0x2E",
+        "0xAE",
+        "0x03"
+      ],
+      "over_159": [
+        "0xAE=템"
+      ]
+    },
+    {
+      "japanese": "トーテム3",
+      "korean": "토템3",
+      "archive": "7057F8",
+      "codes": [
+        "0x2E",
+        "0xAE",
+        "0x04"
+      ],
+      "over_159": [
+        "0xAE=템"
+      ]
+    },
+    {
+      "japanese": "トルネード",
+      "korean": "토네이도",
+      "archive": "7057F8",
+      "codes": [
+        "0x2E",
+        "0x99",
+        "0x0D",
+        "0xB3"
+      ],
+      "over_159": [
+        "0xB3=도"
+      ]
+    },
+    {
+      "japanese": "バンブーランス",
+      "korean": "뱀부랜스",
+      "archive": "7057F8",
+      "codes": [
+        "0xB6",
+        "0x59",
+        "0x40",
+        "0x0B"
+      ],
+      "over_159": [
+        "0xB6=뱀"
+      ]
+    },
+    {
+      "japanese": "ドリームビット",
+      "korean": "드림비트",
+      "archive": "7057F8",
+      "codes": [
+        "0x0F",
+        "0xA2",
+        "0x12",
+        "0x0E"
+      ],
+      "over_159": [
+        "0xA2=림"
+      ]
+    },
+    {
+      "japanese": "モモグラン",
+      "korean": "모모그랑",
+      "archive": "7057F8",
+      "codes": [
+        "0xA3",
+        "0xA3",
+        "0x24",
+        "0x57"
+      ],
+      "over_159": [
+        "0xA3=모",
+        "0xA3=모"
+      ]
+    },
+    {
+      "japanese": "グリーンロープ1",
+      "korean": "그린로프1",
+      "archive": "7057F8",
+      "codes": [
+        "0x24",
+        "0xA1",
+        "0x27",
+        "0x2F",
+        "0x02"
+      ],
+      "over_159": [
+        "0xA1=린"
+      ]
+    },
+    {
+      "japanese": "グリーンロープ2",
+      "korean": "그린로프2",
+      "archive": "7057F8",
+      "codes": [
+        "0x24",
+        "0xA1",
+        "0x27",
+        "0x2F",
+        "0x03"
+      ],
+      "over_159": [
+        "0xA1=린"
+      ]
+    },
+    {
+      "japanese": "グリーンロープ3",
+      "korean": "그린로프3",
+      "archive": "7057F8",
+      "codes": [
+        "0x24",
+        "0xA1",
+        "0x27",
+        "0x2F",
+        "0x04"
+      ],
+      "over_159": [
+        "0xA1=린"
+      ]
+    },
+    {
+      "japanese": "ランダムメテオ",
+      "korean": "랜덤메테오",
+      "archive": "7057F8",
+      "codes": [
+        "0x40",
+        "0xCC",
+        "0x1D",
+        "0x2A",
+        "0x2D"
+      ],
+      "over_159": [
+        "0xCC=덤"
+      ]
+    },
+    {
+      "japanese": "ホールメテオ",
+      "korean": "홀메테오",
+      "archive": "7057F8",
+      "codes": [
+        "0xB1",
+        "0x1D",
+        "0x2A",
+        "0x2D"
+      ],
+      "over_159": [
+        "0xB1=홀"
+      ]
+    },
+    {
+      "japanese": "カウントボム",
+      "korean": "카운트봄",
+      "archive": "7057F8",
+      "codes": [
+        "0x3A",
+        "0xBA",
+        "0x0E",
+        "0x39"
+      ],
+      "over_159": [
+        "0xBA=운"
+      ]
+    },
+    {
+      "japanese": "カンケツセン",
+      "korean": "분수",
+      "archive": "7057F8",
+      "codes": [
+        "0xA4",
+        "0x8B"
+      ],
+      "over_159": [
+        "0xA4=분"
+      ]
+    },
+    {
+      "japanese": "ポイズンフェイス",
+      "korean": "포이즌페이스",
+      "archive": "7057F8",
+      "codes": [
+        "0x25",
+        "0x0D",
+        "0x7F",
+        "0xDD",
+        "0x0D",
+        "0x0B"
+      ],
+      "over_159": [
+        "0xDD=페"
+      ]
+    },
+    {
+      "japanese": "ヘビーシェイク1",
+      "korean": "헤비셰이크1",
+      "archive": "7057F8",
+      "codes": [
+        "0x91",
+        "0x12",
+        "0xA7",
+        "0x0D",
+        "0x19",
+        "0x02"
+      ],
+      "over_159": [
+        "0xA7=셰"
+      ]
+    },
+    {
+      "japanese": "ヘビーシェイク2",
+      "korean": "헤비셰이크2",
+      "archive": "7057F8",
+      "codes": [
+        "0x91",
+        "0x12",
+        "0xA7",
+        "0x0D",
+        "0x19",
+        "0x03"
+      ],
+      "over_159": [
+        "0xA7=셰"
+      ]
+    },
+    {
+      "japanese": "ヘビーシェイク3",
+      "korean": "헤비셰이크3",
+      "archive": "7057F8",
+      "codes": [
+        "0x91",
+        "0x12",
+        "0xA7",
+        "0x0D",
+        "0x19",
+        "0x04"
+      ],
+      "over_159": [
+        "0xA7=셰"
+      ]
+    },
+    {
+      "japanese": "ダッシュコンドル",
+      "korean": "대시콘돌",
+      "archive": "7057F8",
+      "codes": [
+        "0x86",
+        "0x28",
+        "0xD9",
+        "0x9A"
+      ],
+      "over_159": [
+        "0xD9=콘"
+      ]
+    },
+    {
+      "japanese": "ラットンハナビ",
+      "korean": "라톤불꽃",
+      "archive": "7057F8",
+      "codes": [
+        "0x13",
+        "0x37",
+        "0xB7",
+        "0x97"
+      ],
+      "over_159": [
+        "0xB7=불"
+      ]
+    },
+    {
+      "japanese": "パネルアウト1",
+      "korean": "패널아웃1",
+      "archive": "7057F8",
+      "codes": [
+        "0x4F",
+        "0x54",
+        "0x16",
+        "0xBB",
+        "0x02"
+      ],
+      "over_159": [
+        "0xBB=웃"
+      ]
+    },
+    {
+      "japanese": "パネルアウト3",
+      "korean": "패널아웃3",
+      "archive": "7057F8",
+      "codes": [
+        "0x4F",
+        "0x54",
+        "0x16",
+        "0xBB",
+        "0x04"
+      ],
+      "over_159": [
+        "0xBB=웃"
+      ]
+    },
+    {
+      "japanese": "カモンスネーク",
+      "korean": "커먼스네이크",
+      "archive": "7057F8",
+      "codes": [
+        "0x23",
+        "0xCF",
+        "0x0B",
+        "0x99",
+        "0x0D",
+        "0x19"
+      ],
+      "over_159": [
+        "0xCF=먼"
+      ]
+    },
+    {
+      "japanese": "スチールリベンジ",
+      "korean": "스틸리벤지",
+      "archive": "7057F8",
+      "codes": [
+        "0x0B",
+        "0x44",
+        "0x10",
+        "0xD0",
+        "0x15"
+      ],
+      "over_159": [
+        "0xD0=벤"
+      ]
+    },
+    {
+      "japanese": "ストーンキューブ",
+      "korean": "스톤큐브",
+      "archive": "7057F8",
+      "codes": [
+        "0x0B",
+        "0x37",
+        "0xBF",
+        "0x20"
+      ],
+      "over_159": [
+        "0xBF=큐"
+      ]
+    },
+    {
+      "japanese": "プリズム",
+      "korean": "프리즘",
+      "archive": "7057F8",
+      "codes": [
+        "0x2F",
+        "0x10",
+        "0xD8"
+      ],
+      "over_159": [
+        "0xD8=즘"
+      ]
+    },
+    {
+      "japanese": "トップウ",
+      "korean": "돌풍",
+      "archive": "7057F8",
+      "codes": [
+        "0x9A",
+        "0xB0"
+      ],
+      "over_159": [
+        "0xB0=풍"
+      ]
+    },
+    {
+      "japanese": "NOビーム1",
+      "korean": "노빔1",
+      "archive": "7057F8",
+      "codes": [
+        "0x55",
+        "0xA5",
+        "0x02"
+      ],
+      "over_159": [
+        "0xA5=빔"
+      ]
+    },
+    {
+      "japanese": "NOビーム2",
+      "korean": "노빔2",
+      "archive": "7057F8",
+      "codes": [
+        "0x55",
+        "0xA5",
+        "0x03"
+      ],
+      "over_159": [
+        "0xA5=빔"
+      ]
+    },
+    {
+      "japanese": "NOビーム3",
+      "korean": "노빔3",
+      "archive": "7057F8",
+      "codes": [
+        "0x55",
+        "0xA5",
+        "0x04"
+      ],
+      "over_159": [
+        "0xA5=빔"
+      ]
+    },
+    {
+      "japanese": "ポーン",
+      "korean": "폰",
+      "archive": "7057F8",
+      "codes": [
+        "0xDE"
+      ],
+      "over_159": [
+        "0xDE=폰"
+      ]
+    },
+    {
+      "japanese": "クイックゲージ",
+      "korean": "퀵게이지",
+      "archive": "7057F8",
+      "codes": [
+        "0xDA",
+        "0x96",
+        "0x0D",
+        "0x15"
+      ],
+      "over_159": [
+        "0xDA=퀵"
+      ]
+    },
+    {
+      "japanese": "パネルリターン",
+      "korean": "패널리턴",
+      "archive": "7057F8",
+      "codes": [
+        "0x4F",
+        "0x54",
+        "0x10",
+        "0xAD"
+      ],
+      "over_159": [
+        "0xAD=턴"
+      ]
+    },
+    {
+      "japanese": "ダークホール",
+      "korean": "다크홀",
+      "archive": "7057F8",
+      "codes": [
+        "0x3B",
+        "0x19",
+        "0xB1"
+      ],
+      "over_159": [
+        "0xB1=홀"
+      ]
+    },
+    {
+      "japanese": "カゲブンシン",
+      "korean": "카게분신",
+      "archive": "7057F8",
+      "codes": [
+        "0x3A",
+        "0x96",
+        "0xA4",
+        "0x5B"
+      ],
+      "over_159": [
+        "0xA4=분"
+      ]
+    },
+    {
+      "japanese": "メットール",
+      "korean": "메트올",
+      "archive": "7057F8",
+      "codes": [
+        "0x1D",
+        "0x0E",
+        "0xB9"
+      ],
+      "over_159": [
+        "0xB9=올"
+      ]
+    },
+    {
+      "japanese": "エアシューズ",
+      "korean": "에어슈즈",
+      "archive": "7057F8",
+      "codes": [
+        "0x2C",
+        "0x18",
+        "0xA8",
+        "0x4B"
+      ],
+      "over_159": [
+        "0xA8=슈"
+      ]
+    },
+    {
+      "japanese": "オウエンカ",
+      "korean": "오우엔카",
+      "archive": "7057F8",
+      "codes": [
+        "0x2D",
+        "0x4A",
+        "0xA9",
+        "0x3A"
+      ],
+      "over_159": [
+        "0xA9=엔"
+      ]
+    },
+    {
+      "japanese": "ティンパニー",
+      "korean": "팀파니",
+      "archive": "7057F8",
+      "codes": [
+        "0xDB",
+        "0x3E",
+        "0x3F"
+      ],
+      "over_159": [
+        "0xDB=팀"
+      ]
+    },
+    {
+      "japanese": "スーパーキタカゼ",
+      "korean": "슈퍼돌풍",
+      "archive": "7057F8",
+      "codes": [
+        "0xA8",
+        "0x90",
+        "0x9A",
+        "0xB0"
+      ],
+      "over_159": [
+        "0xA8=슈",
+        "0xB0=풍"
+      ]
+    },
+    {
+      "japanese": "ホーリーパネル",
+      "korean": "홀리패널",
+      "archive": "7057F8",
+      "codes": [
+        "0xB1",
+        "0x10",
+        "0x4F",
+        "0x54"
+      ],
+      "over_159": [
+        "0xB1=홀"
+      ]
+    },
+    {
+      "japanese": "クサムラステージ",
+      "korean": "풀스테이지",
+      "archive": "7057F8",
+      "codes": [
+        "0xC7",
+        "0x0B",
+        "0x2A",
+        "0x0D",
+        "0x15"
+      ],
+      "over_159": [
+        "0xC7=풀"
+      ]
+    },
+    {
+      "japanese": "サンドステージ",
+      "korean": "모래스테이지",
+      "archive": "7057F8",
+      "codes": [
+        "0xA3",
+        "0x45",
+        "0x0B",
+        "0x2A",
+        "0x0D",
+        "0x15"
+      ],
+      "over_159": [
+        "0xA3=모"
+      ]
+    },
+    {
+      "japanese": "サンクチュアリ",
+      "korean": "성역",
+      "archive": "7057F8",
+      "codes": [
+        "0xD2",
+        "0xD6"
+      ],
+      "over_159": [
+        "0xD2=성",
+        "0xD6=역"
+      ]
+    },
+    {
+      "japanese": "スウォーディン",
+      "korean": "스워딘",
+      "archive": "7057F8",
+      "codes": [
+        "0x0B",
+        "0xAB",
+        "0xB4"
+      ],
+      "over_159": [
+        "0xAB=워",
+        "0xB4=딘"
+      ]
+    },
+    {
+      "japanese": "チャマッシュ",
+      "korean": "차마슈",
+      "archive": "7057F8",
+      "codes": [
+        "0x34",
+        "0x11",
+        "0xA8"
+      ],
+      "over_159": [
+        "0xA8=슈"
+      ]
+    },
+    {
+      "japanese": "カワリミ",
+      "korean": "카와리미",
+      "archive": "7057F8",
+      "codes": [
+        "0x3A",
+        "0xAA",
+        "0x10",
+        "0x1C"
+      ],
+      "over_159": [
+        "0xAA=와"
+      ]
+    },
+    {
+      "japanese": "シラハドリ",
+      "korean": "시라하도리",
+      "archive": "7057F8",
+      "codes": [
+        "0x28",
+        "0x13",
+        "0x50",
+        "0xB3",
+        "0x10"
+      ],
+      "over_159": [
+        "0xB3=도"
+      ]
+    },
+    {
+      "japanese": "コピーダメージ",
+      "korean": "카피데미지",
+      "archive": "7057F8",
+      "codes": [
+        "0x3A",
+        "0xDF",
+        "0x31",
+        "0x1C",
+        "0x15"
+      ],
+      "over_159": [
+        "0xDF=피"
+      ]
+    },
+    {
+      "japanese": "アタック+10",
+      "korean": "어택+10",
+      "archive": "7057F8",
+      "codes": [
+        "0x18",
+        "0xAC",
+        "0x7D",
+        "0x02",
+        "0x01"
+      ],
+      "over_159": [
+        "0xAC=택"
+      ]
+    },
+    {
+      "japanese": "ドリームオーラ",
+      "korean": "드림오라",
+      "archive": "7057F8",
+      "codes": [
+        "0x0F",
+        "0xA2",
+        "0x2D",
+        "0x13"
+      ],
+      "over_159": [
+        "0xA2=림"
+      ]
+    },
+    {
+      "japanese": "ムラマサブレード",
+      "korean": "무라마사블레이드",
+      "archive": "7057F8",
+      "codes": [
+        "0xB5",
+        "0x13",
+        "0x11",
+        "0x3C",
+        "0x14",
+        "0x1B",
+        "0x0D",
+        "0x0F"
+      ],
+      "over_159": [
+        "0xB5=무"
+      ]
+    },
+    {
+      "japanese": "オジゾウサン",
+      "korean": "오지조사",
+      "archive": "7057F8",
+      "codes": [
+        "0x2D",
+        "0x15",
+        "0xBD",
+        "0x3C"
+      ],
+      "over_159": [
+        "0xBD=조"
+      ]
+    },
+    {
+      "japanese": "アタック+30",
+      "korean": "어택+30",
+      "archive": "7057F8",
+      "codes": [
+        "0x18",
+        "0xAC",
+        "0x7D",
+        "0x04",
+        "0x01"
+      ],
+      "over_159": [
+        "0xAC=택"
+      ]
+    },
+    {
+      "japanese": "パラディンソード",
+      "korean": "파라딘소드",
+      "archive": "7057F8",
+      "codes": [
+        "0x3E",
+        "0x13",
+        "0xB4",
+        "0x1F",
+        "0x0F"
+      ],
+      "over_159": [
+        "0xB4=딘"
+      ]
+    },
+    {
+      "japanese": "オールドウッド",
+      "korean": "올드우드",
+      "archive": "7057F8",
+      "codes": [
+        "0xB9",
+        "0x0F",
+        "0x4A",
+        "0x0F"
+      ],
+      "over_159": [
+        "0xB9=올"
+      ]
+    },
+    {
+      "japanese": "フルカスタム",
+      "korean": "풀커스텀",
+      "archive": "7057F8",
+      "codes": [
+        "0xC7",
+        "0x23",
+        "0x0B",
+        "0xC0"
+      ],
+      "over_159": [
+        "0xC7=풀",
+        "0xC0=텀"
+      ]
+    },
+    {
+      "japanese": "ポルターガイスト",
+      "korean": "폴터가이스트",
+      "archive": "7057F8",
+      "codes": [
+        "0xC3",
+        "0x1E",
+        "0x21",
+        "0x0D",
+        "0x0B",
+        "0x0E"
+      ],
+      "over_159": [
+        "0xC3=폴"
+      ]
+    },
+    {
+      "japanese": "パンク",
+      "korean": "펑크",
+      "archive": "706174",
+      "codes": [
+        "0xDC",
+        "0x19"
+      ],
+      "over_159": [
+        "0xDC=펑"
+      ]
+    },
+    {
+      "japanese": "ダイフンスイ",
+      "korean": "대분수",
+      "archive": "706174",
+      "codes": [
+        "0x86",
+        "0xA4",
+        "0x8B"
+      ],
+      "over_159": [
+        "0xA4=분"
+      ]
+    },
+    {
+      "japanese": "サンダーボルト",
+      "korean": "선더볼트",
+      "archive": "706174",
+      "codes": [
+        "0xD1",
+        "0x26",
+        "0x33",
+        "0x0E"
+      ],
+      "over_159": [
+        "0xD1=선"
+      ]
+    },
+    {
+      "japanese": "フォルダリターン",
+      "korean": "폴더리턴",
+      "archive": "706174",
+      "codes": [
+        "0xC3",
+        "0x26",
+        "0x10",
+        "0xAD"
+      ],
+      "over_159": [
+        "0xC3=폴",
+        "0xAD=턴"
+      ]
+    },
+    {
+      "japanese": "フォルテ",
+      "korean": "포르테",
+      "archive": "706174",
+      "codes": [
+        "0x25",
+        "0xA0",
+        "0x2A"
+      ],
+      "over_159": [
+        "0xA0=르"
+      ]
+    },
+    {
+      "japanese": "セレナード",
+      "korean": "세레나데",
+      "archive": "706174",
+      "codes": [
+        "0xB8",
+        "0x1B",
+        "0x83",
+        "0x31"
+      ],
+      "over_159": [
+        "0xB8=세"
+      ]
+    },
+    {
+      "japanese": "リョウセイバイ",
+      "korean": "리요세이바이",
+      "archive": "706174",
+      "codes": [
+        "0x10",
+        "0x29",
+        "0xB8",
+        "0x0D",
+        "0x88",
+        "0x0D"
+      ],
+      "over_159": [
+        "0xB8=세"
+      ]
+    },
+    {
+      "japanese": "フォルテアナザー",
+      "korean": "포르테어나더",
+      "archive": "706174",
+      "codes": [
+        "0x25",
+        "0xA0",
+        "0x2A",
+        "0x18",
+        "0x83",
+        "0x26"
+      ],
+      "over_159": [
+        "0xA0=르"
+      ]
+    },
+    {
+      "japanese": "フォルテGS",
+      "korean": "포르테GS",
+      "archive": "706174",
+      "codes": [
+        "0x25",
+        "0xA0",
+        "0x2A",
+        "0x64",
+        "0x70"
+      ],
+      "over_159": [
+        "0xA0=르"
+      ]
+    },
+    {
+      "japanese": "ゼータパンチ",
+      "korean": "제터펀치",
+      "archive": "706174",
+      "codes": [
+        "0x22",
+        "0x1E",
+        "0xC2",
+        "0x4C"
+      ],
+      "over_159": [
+        "0xC2=펀"
+      ]
+    },
+    {
+      "japanese": "ゼータインパクト",
+      "korean": "제터임팩트",
+      "archive": "706174",
+      "codes": [
+        "0x22",
+        "0x1E",
+        "0x3D",
+        "0xC1",
+        "0x0E"
+      ],
+      "over_159": [
+        "0xC1=팩"
+      ]
+    },
+    {
+      "japanese": "ギガカウントボム",
+      "korean": "G카운트봄",
+      "archive": "706174",
+      "codes": [
+        "0x64",
+        "0x3A",
+        "0xBA",
+        "0x0E",
+        "0x39"
+      ],
+      "over_159": [
+        "0xBA=운"
+      ]
+    },
+    {
+      "japanese": "ドリームソード",
+      "korean": "드림소드",
+      "archive": "706174",
+      "codes": [
+        "0x0F",
+        "0xA2",
+        "0x1F",
+        "0x0F"
+      ],
+      "over_159": [
+        "0xA2=림"
+      ]
+    },
+    {
+      "japanese": "エレメントソード",
+      "korean": "원소소드",
+      "archive": "706174",
+      "codes": [
+        "0xD7",
+        "0x1F",
+        "0x1F",
+        "0x0F"
+      ],
+      "over_159": [
+        "0xD7=원"
+      ]
+    },
+    {
+      "japanese": "アクレツザン",
+      "korean": "아크레츠잔",
+      "archive": "706174",
+      "codes": [
+        "0x16",
+        "0x19",
+        "0x1B",
+        "0x35",
+        "0xBC"
+      ],
+      "over_159": [
+        "0xBC=잔"
+      ]
+    },
+    {
+      "japanese": "エンドレスカース",
+      "korean": "엔드리스커스",
+      "archive": "706174",
+      "codes": [
+        "0xA9",
+        "0x0F",
+        "0x10",
+        "0x0B",
+        "0x23",
+        "0x0B"
+      ],
+      "over_159": [
+        "0xA9=엔"
+      ]
+    },
+    {
+      "japanese": "グランプリパワー",
+      "korean": "그랑프리파워",
+      "archive": "706174",
+      "codes": [
+        "0x24",
+        "0x57",
+        "0x2F",
+        "0x10",
+        "0x3E",
+        "0xAB"
+      ],
+      "over_159": [
+        "0xAB=워"
+      ]
+    },
+    {
+      "japanese": "マスタースタイル",
+      "korean": "마스터폼",
+      "archive": "706174",
+      "codes": [
+        "0x11",
+        "0x0B",
+        "0x1E",
+        "0xC4"
+      ],
+      "over_159": [
+        "0xC4=폼"
+      ]
+    },
+    {
+      "japanese": "Cカワリミ",
+      "korean": "C카와리미",
+      "archive": "706174",
+      "codes": [
+        "0x60",
+        "0x3A",
+        "0xAA",
+        "0x10",
+        "0x1C"
+      ],
+      "over_159": [
+        "0xAA=와"
+      ]
+    },
+    {
+      "japanese": "タメキューブ",
+      "korean": "차지큐브",
+      "archive": "706174",
+      "codes": [
+        "0x34",
+        "0x15",
+        "0xBF",
+        "0x20"
+      ],
+      "over_159": [
+        "0xBF=큐"
+      ]
+    },
+    {
+      "japanese": "タメミズテッポウ",
+      "korean": "차지워터건",
+      "archive": "706174",
+      "codes": [
+        "0x34",
+        "0x15",
+        "0xAB",
+        "0x1E",
+        "0x53"
+      ],
+      "over_159": [
+        "0xAB=워"
+      ]
+    },
+    {
+      "japanese": "タメカエン",
+      "korean": "차지불꽃",
+      "archive": "706174",
+      "codes": [
+        "0x34",
+        "0x15",
+        "0xB7",
+        "0x97"
+      ],
+      "over_159": [
+        "0xB7=불"
+      ]
+    },
+    {
+      "japanese": "シカケホジュウ",
+      "korean": "오브제리턴",
+      "archive": "706174",
+      "codes": [
+        "0x2D",
+        "0x20",
+        "0x22",
+        "0x10",
+        "0xAD"
+      ],
+      "over_159": [
+        "0xAD=턴"
+      ]
+    },
+    {
+      "japanese": "タンゴサポート",
+      "korean": "탄고서포트",
+      "archive": "706174",
+      "codes": [
+        "0x8F",
+        "0xC9",
+        "0x49",
+        "0x25",
+        "0x0E"
+      ],
+      "over_159": [
+        "0xC9=고"
+      ]
+    },
+    {
+      "japanese": "サクセンヘンコウ",
+      "korean": "사쿠센체인지",
+      "archive": "706174",
+      "codes": [
+        "0x3C",
+        "0x4D",
+        "0x8A",
+        "0xBE",
+        "0x8C",
+        "0x15"
+      ],
+      "over_159": [
+        "0xBE=체"
+      ]
+    },
+    {
+      "japanese": "チェックメイト",
+      "korean": "체크메이트",
+      "archive": "706174",
+      "codes": [
+        "0xBE",
+        "0x19",
+        "0x1D",
+        "0x0D",
+        "0x0E"
+      ],
+      "over_159": [
+        "0xBE=체"
+      ]
+    },
+    {
+      "japanese": "ソウルゲンガー",
+      "korean": "소우루겐가",
+      "archive": "706174",
+      "codes": [
+        "0x1F",
+        "0x4A",
+        "0x2B",
+        "0xC8",
+        "0x21"
+      ],
+      "over_159": [
+        "0xC8=겐"
+      ]
+    },
+    {
+      "japanese": "アシガルゾウエン",
+      "korean": "아시가루조엔",
+      "archive": "706174",
+      "codes": [
+        "0x16",
+        "0x28",
+        "0x21",
+        "0x2B",
+        "0xBD",
+        "0xA9"
+      ],
+      "over_159": [
+        "0xBD=조",
+        "0xA9=엔"
+      ]
+    }
+  ]
+}

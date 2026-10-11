@@ -1,0 +1,670 @@
+{
+  "rom_a": "poc\\output\\exe3_white_table_codeonly.gba",
+  "rom_a_sha256": "9ee79c48d57a81094957854cf348d31b74aa8d90132da61458e8c8369386dc6b",
+  "rom_b": "poc\\output\\exe3_white_table_baseline.gba",
+  "rom_b_sha256": "dbbecc61d75552a8b89442c82138cd0701a4cbb1623b3ce3a729418fd435f4e4",
+  "emulator_sha256": "af60a18859e3253f09c8fd32f6b1c04637efbd98780f1427dd94d4629474f640",
+  "actions": "none:1:300,none:1:300,start:6:120,start:6:180,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,start:8:120,b:6:60,start:8:150,a:6:150,b:6:130,down:6:70,down:6:70,a:6:150,b:6:130,down:6:70,a:6:150,b:6:130,b:6:130,none:1:120",
+  "capture_steps": "4,12,20,26,29,30,32,33,34,36,37,39,40",
+  "capture_pc": "0x0",
+  "regions": [
+    "gbaExtWorkRam",
+    "gbaVideoRam",
+    "gbaPaletteRam",
+    "gbaSpriteRam",
+    "gbaIntWorkRam"
+  ],
+  "persistent_regions": [
+    "gbaExtWorkRam",
+    "gbaVideoRam",
+    "gbaPaletteRam",
+    "gbaSpriteRam"
+  ],
+  "mixed_regions": [
+    "gbaIntWorkRam"
+  ],
+  "timing_state_prefixes": [
+    "apu.",
+    "ppu.cycle",
+    "ppu.transform",
+    "cpu.cycleCount",
+    "cpu.pipeline.",
+    "cpu.irqRegs",
+    "cpu.r15",
+    "masterClock",
+    "memoryManager.masterClock",
+    "timer."
+  ],
+  "code_image_ranges": "0x030069A6-0x030069E2,0x0300748E-0x030074DC",
+  "strict_regions": [
+    "gbaExtWorkRam",
+    "gbaPaletteRam",
+    "gbaSpriteRam"
+  ],
+  "self_check": {
+    "capture_points_a": 14,
+    "capture_points_b": 14,
+    "capture_points_compared": 14,
+    "points_identical": 14,
+    "points_differing": 0,
+    "missing_captures": [],
+    "differences": [],
+    "strict_regions": [
+      "gbaExtWorkRam",
+      "gbaVideoRam",
+      "gbaPaletteRam",
+      "gbaSpriteRam"
+    ],
+    "declared_region_differing_bytes": 0,
+    "persistent_differing_bytes": 0,
+    "mixed_bytes_outside_volatility_mask": 0,
+    "declared_code_image_ranges": [],
+    "code_image_differing_bytes": 0,
+    "non_timing_state_differences": 0,
+    "behavioural_verdict": "NO_BEHAVIOURAL_DIFFERENCE"
+  },
+  "self_check_passed": true,
+  "comparison": {
+    "capture_points_a": 14,
+    "capture_points_b": 14,
+    "capture_points_compared": 14,
+    "points_identical": 0,
+    "points_differing": 14,
+    "missing_captures": [],
+    "differences": [
+      {
+        "capture": "final",
+        "regions": [
+          {
+            "region": "gbaIntWorkRam",
+            "persistent": false,
+            "strict": false,
+            "differing_bytes": 117,
+            "inside_declared_code_image": 117,
+            "outside_volatility_mask": 0,
+            "outside_ranges": [],
+            "ranges": [
+              "0x69A6..0x69E1",
+              "0x748E..0x74AD",
+              "0x74BE..0x74DB"
+            ],
+            "range_count": 3,
+            "sha_a": "682a111a2c611ec5",
+            "sha_b": "c581219e7b756b0f"
+          }
+        ],
+        "state_keys": [
+          {
+            "key": "apu.square1.dutyPos",
+            "a": 4,
+            "b": 5,
+            "timing": true
+          },
+          {
+            "key": "apu.square2.dutyPos",
+            "a": 0,
+            "b": 7,
+            "timing": true
+          }
+        ]
+      },
+      {
+        "capture": "step_004",
+        "regions": [
+          {
+            "region": "gbaIntWorkRam",
+            "persistent": false,
+            "strict": false,
+            "differing_bytes": 117,
+            "inside_declared_code_image": 117,
+            "outside_volatility_mask": 0,
+            "outside_ranges": [],
+            "ranges": [
+              "0x69A6..0x69E1",
+              "0x748E..0x74AD",
+              "0x74BE..0x74DB"
+            ],
+            "range_count": 3,
+            "sha_a": "06c8307c80963585",
+            "sha_b": "abf6a7d80203229c"
+          }
+        ],
+        "state_keys": []
+      },
+      {
+        "capture": "step_012",
+        "regions": [
+          {
+            "region": "gbaIntWorkRam",
+            "persistent": false,
+            "strict": false,
+            "differing_bytes": 117,
+            "inside_declared_code_image": 117,
+            "outside_volatility_mask": 0,
+            "outside_ranges": [],
+            "ranges": [
+              "0x69A6..0x69E1",
+              "0x748E..0x74AD",
+              "0x74BE..0x74DB"
+            ],
+            "range_count": 3,
+            "sha_a": "525fbeb7a6b12edd",
+            "sha_b": "5738e3496e31d081"
+          }
+        ],
+        "state_keys": [
+          {
+            "key": "cpu.cycleCount",
+            "a": 517330343,
+            "b": 517330344,
+            "timing": true
+          }
+        ]
+      },
+      {
+        "capture": "step_020",
+        "regions": [
+          {
+            "region": "gbaIntWorkRam",
+            "persistent": false,
+            "strict": false,
+            "differing_bytes": 117,
+            "inside_declared_code_image": 117,
+            "outside_volatility_mask": 0,
+            "outside_ranges": [],
+            "ranges": [
+              "0x69A6..0x69E1",
+              "0x748E..0x74AD",
+              "0x74BE..0x74DB"
+            ],
+            "range_count": 3,
+            "sha_a": "24d1065448726a2d",
+            "sha_b": "767db2a26b2a72c3"
+          }
+        ],
+        "state_keys": []
+      },
+      {
+        "capture": "step_026",
+        "regions": [
+          {
+            "region": "gbaIntWorkRam",
+            "persistent": false,
+            "strict": false,
+            "differing_bytes": 117,
+            "inside_declared_code_image": 117,
+            "outside_volatility_mask": 0,
+            "outside_ranges": [],
+            "ranges": [
+              "0x69A6..0x69E1",
+              "0x748E..0x74AD",
+              "0x74BE..0x74DB"
+            ],
+            "range_count": 3,
+            "sha_a": "4c317666b258a031",
+            "sha_b": "6673f8f7ee0c8de5"
+          }
+        ],
+        "state_keys": [
+          {
+            "key": "apu.square1.dutyPos",
+            "a": 3,
+            "b": 4,
+            "timing": true
+          },
+          {
+            "key": "apu.square1.timer",
+            "a": 572,
+            "b": 574,
+            "timing": true
+          },
+          {
+            "key": "apu.square2.dutyPos",
+            "a": 2,
+            "b": 1,
+            "timing": true
+          },
+          {
+            "key": "apu.square2.timer",
+            "a": 406,
+            "b": 404,
+            "timing": true
+          }
+        ]
+      },
+      {
+        "capture": "step_029",
+        "regions": [
+          {
+            "region": "gbaIntWorkRam",
+            "persistent": false,
+            "strict": false,
+            "differing_bytes": 117,
+            "inside_declared_code_image": 117,
+            "outside_volatility_mask": 0,
+            "outside_ranges": [],
+            "ranges": [
+              "0x69A6..0x69E1",
+              "0x748E..0x74AD",
+              "0x74BE..0x74DB"
+            ],
+            "range_count": 3,
+            "sha_a": "b9189e856ce259b2",
+            "sha_b": "34cab7e8ae6a1b9e"
+          }
+        ],
+        "state_keys": [
+          {
+            "key": "apu.square1.dutyPos",
+            "a": 5,
+            "b": 6,
+            "timing": true
+          },
+          {
+            "key": "apu.square2.dutyPos",
+            "a": 4,
+            "b": 3,
+            "timing": true
+          }
+        ]
+      },
+      {
+        "capture": "step_030",
+        "regions": [
+          {
+            "region": "gbaIntWorkRam",
+            "persistent": false,
+            "strict": false,
+            "differing_bytes": 117,
+            "inside_declared_code_image": 117,
+            "outside_volatility_mask": 0,
+            "outside_ranges": [],
+            "ranges": [
+              "0x69A6..0x69E1",
+              "0x748E..0x74AD",
+              "0x74BE..0x74DB"
+            ],
+            "range_count": 3,
+            "sha_a": "48cd910b3ae3c0fb",
+            "sha_b": "3a1f1bb2bd1eacb8"
+          }
+        ],
+        "state_keys": [
+          {
+            "key": "apu.square1.dutyPos",
+            "a": 0,
+            "b": 1,
+            "timing": true
+          },
+          {
+            "key": "apu.square1.output",
+            "a": 0,
+            "b": 7,
+            "timing": true
+          },
+          {
+            "key": "apu.square2.dutyPos",
+            "a": 6,
+            "b": 5,
+            "timing": true
+          }
+        ]
+      },
+      {
+        "capture": "step_032",
+        "regions": [
+          {
+            "region": "gbaIntWorkRam",
+            "persistent": false,
+            "strict": false,
+            "differing_bytes": 117,
+            "inside_declared_code_image": 117,
+            "outside_volatility_mask": 0,
+            "outside_ranges": [],
+            "ranges": [
+              "0x69A6..0x69E1",
+              "0x748E..0x74AD",
+              "0x74BE..0x74DB"
+            ],
+            "range_count": 3,
+            "sha_a": "256a1c96e1ec3e83",
+            "sha_b": "e1cf61a3db4363ad"
+          }
+        ],
+        "state_keys": [
+          {
+            "key": "apu.square1.dutyPos",
+            "a": 2,
+            "b": 3,
+            "timing": true
+          },
+          {
+            "key": "apu.square2.dutyPos",
+            "a": 4,
+            "b": 3,
+            "timing": true
+          }
+        ]
+      },
+      {
+        "capture": "step_033",
+        "regions": [
+          {
+            "region": "gbaIntWorkRam",
+            "persistent": false,
+            "strict": false,
+            "differing_bytes": 117,
+            "inside_declared_code_image": 117,
+            "outside_volatility_mask": 0,
+            "outside_ranges": [],
+            "ranges": [
+              "0x69A6..0x69E1",
+              "0x748E..0x74AD",
+              "0x74BE..0x74DB"
+            ],
+            "range_count": 3,
+            "sha_a": "b8301bfb059482cd",
+            "sha_b": "85647b626cd23fa8"
+          }
+        ],
+        "state_keys": [
+          {
+            "key": "apu.square1.dutyPos",
+            "a": 4,
+            "b": 5,
+            "timing": true
+          },
+          {
+            "key": "apu.square1.output",
+            "a": 0,
+            "b": 4,
+            "timing": true
+          },
+          {
+            "key": "apu.square2.dutyPos",
+            "a": 7,
+            "b": 6,
+            "timing": true
+          },
+          {
+            "key": "apu.square2.output",
+            "a": 8,
+            "b": 0,
+            "timing": true
+          }
+        ]
+      },
+      {
+        "capture": "step_034",
+        "regions": [
+          {
+            "region": "gbaIntWorkRam",
+            "persistent": false,
+            "strict": false,
+            "differing_bytes": 124,
+            "inside_declared_code_image": 117,
+            "outside_volatility_mask": 0,
+            "outside_ranges": [],
+            "ranges": [
+              "0x69A6..0x69E1",
+              "0x748E..0x74AD",
+              "0x74BE..0x74DB",
+              "0x7A24..0x7A2B"
+            ],
+            "range_count": 4,
+            "sha_a": "03bf23fe625a92a6",
+            "sha_b": "ac7bb958a3ecebfb"
+          }
+        ],
+        "state_keys": [
+          {
+            "key": "apu.square1.dutyPos",
+            "a": 5,
+            "b": 6,
+            "timing": true
+          },
+          {
+            "key": "apu.square2.dutyPos",
+            "a": 0,
+            "b": 7,
+            "timing": true
+          }
+        ]
+      },
+      {
+        "capture": "step_036",
+        "regions": [
+          {
+            "region": "gbaIntWorkRam",
+            "persistent": false,
+            "strict": false,
+            "differing_bytes": 117,
+            "inside_declared_code_image": 117,
+            "outside_volatility_mask": 0,
+            "outside_ranges": [],
+            "ranges": [
+              "0x69A6..0x69E1",
+              "0x748E..0x74AD",
+              "0x74BE..0x74DB"
+            ],
+            "range_count": 3,
+            "sha_a": "49dbad550b361366",
+            "sha_b": "7468797c743211f5"
+          }
+        ],
+        "state_keys": [
+          {
+            "key": "apu.square1.dutyPos",
+            "a": 7,
+            "b": 0,
+            "timing": true
+          },
+          {
+            "key": "apu.square2.dutyPos",
+            "a": 1,
+            "b": 0,
+            "timing": true
+          },
+          {
+            "key": "apu.square2.output",
+            "a": 0,
+            "b": 8,
+            "timing": true
+          }
+        ]
+      },
+      {
+        "capture": "step_037",
+        "regions": [
+          {
+            "region": "gbaIntWorkRam",
+            "persistent": false,
+            "strict": false,
+            "differing_bytes": 118,
+            "inside_declared_code_image": 117,
+            "outside_volatility_mask": 0,
+            "outside_ranges": [],
+            "ranges": [
+              "0x69A6..0x69E1",
+              "0x748E..0x74AD",
+              "0x74BE..0x74DB",
+              "0x7E9C..0x7E9C"
+            ],
+            "range_count": 4,
+            "sha_a": "aa5b65affe88b1c8",
+            "sha_b": "d53c20bad951ac58"
+          }
+        ],
+        "state_keys": [
+          {
+            "key": "apu.square1.dutyPos",
+            "a": 2,
+            "b": 3,
+            "timing": true
+          },
+          {
+            "key": "apu.square2.dutyPos",
+            "a": 5,
+            "b": 4,
+            "timing": true
+          },
+          {
+            "key": "apu.square2.timer",
+            "a": 1070,
+            "b": 1068,
+            "timing": true
+          },
+          {
+            "key": "cpu.cycleCount",
+            "a": 1344288168,
+            "b": 1344288169,
+            "timing": true
+          },
+          {
+            "key": "cpu.irqRegs1",
+            "a": 134218606,
+            "b": 134218602,
+            "timing": true
+          },
+          {
+            "key": "cpu.pipeline.decode.address",
+            "a": 134218594,
+            "b": 134218600,
+            "timing": true
+          },
+          {
+            "key": "cpu.pipeline.decode.opCode",
+            "a": 18437,
+            "b": 26633,
+            "timing": true
+          },
+          {
+            "key": "cpu.pipeline.execute.address",
+            "a": 134218606,
+            "b": 134218598,
+            "timing": true
+          },
+          {
+            "key": "cpu.pipeline.execute.opCode",
+            "a": 8448,
+            "b": 18806,
+            "timing": true
+          },
+          {
+            "key": "cpu.pipeline.fetch.address",
+            "a": 134218596,
+            "b": 134218602,
+            "timing": true
+          },
+          {
+            "key": "cpu.pipeline.fetch.opCode",
+            "a": 18437,
+            "b": 17034,
+            "timing": true
+          },
+          {
+            "key": "cpu.pipeline.mode",
+            "a": 101,
+            "b": 100,
+            "timing": true
+          },
+          {
+            "key": "cpu.r15",
+            "a": 134218596,
+            "b": 134218602,
+            "timing": true
+          }
+        ]
+      },
+      {
+        "capture": "step_039",
+        "regions": [
+          {
+            "region": "gbaIntWorkRam",
+            "persistent": false,
+            "strict": false,
+            "differing_bytes": 117,
+            "inside_declared_code_image": 117,
+            "outside_volatility_mask": 0,
+            "outside_ranges": [],
+            "ranges": [
+              "0x69A6..0x69E1",
+              "0x748E..0x74AD",
+              "0x74BE..0x74DB"
+            ],
+            "range_count": 3,
+            "sha_a": "bb3d6a42dbf3a309",
+            "sha_b": "3befb3eefc822f40"
+          }
+        ],
+        "state_keys": [
+          {
+            "key": "apu.square1.dutyPos",
+            "a": 5,
+            "b": 6,
+            "timing": true
+          },
+          {
+            "key": "apu.square2.dutyPos",
+            "a": 3,
+            "b": 2,
+            "timing": true
+          }
+        ]
+      },
+      {
+        "capture": "step_040",
+        "regions": [
+          {
+            "region": "gbaIntWorkRam",
+            "persistent": false,
+            "strict": false,
+            "differing_bytes": 117,
+            "inside_declared_code_image": 117,
+            "outside_volatility_mask": 0,
+            "outside_ranges": [],
+            "ranges": [
+              "0x69A6..0x69E1",
+              "0x748E..0x74AD",
+              "0x74BE..0x74DB"
+            ],
+            "range_count": 3,
+            "sha_a": "682a111a2c611ec5",
+            "sha_b": "c581219e7b756b0f"
+          }
+        ],
+        "state_keys": [
+          {
+            "key": "apu.square1.dutyPos",
+            "a": 4,
+            "b": 5,
+            "timing": true
+          },
+          {
+            "key": "apu.square2.dutyPos",
+            "a": 0,
+            "b": 7,
+            "timing": true
+          }
+        ]
+      }
+    ],
+    "strict_regions": [
+      "gbaExtWorkRam",
+      "gbaPaletteRam",
+      "gbaSpriteRam"
+    ],
+    "declared_region_differing_bytes": 0,
+    "persistent_differing_bytes": 0,
+    "mixed_bytes_outside_volatility_mask": 0,
+    "declared_code_image_ranges": [
+      "0x030069A6-0x030069E2",
+      "0x0300748E-0x030074DC"
+    ],
+    "code_image_differing_bytes": 1638,
+    "non_timing_state_differences": 0,
+    "behavioural_verdict": "NO_BEHAVIOURAL_DIFFERENCE"
+  },
+  "verdict": "NO_BEHAVIOURAL_DIFFERENCE",
+  "code_image_propagated": true
+}

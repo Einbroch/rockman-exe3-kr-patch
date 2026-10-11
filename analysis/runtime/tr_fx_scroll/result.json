@@ -1,0 +1,63 @@
+{
+  "scope": "normal controller input only; no RAM or progress injection",
+  "load_state": null,
+  "load_state_sha256": null,
+  "rom_path": "D:\\Games\\KPatch\\CLude\\exe3\\runtime\\tr_fx588.gba",
+  "rom_sha256": "dffe65c3f9e40a7d8e3dcdb7a0a2211fafeafad90dc0a4aefa61baa3c3b0a837",
+  "emulator_path": "C:\\Users\\blari\\AppData\\Local\\emucap\\mesen2\\47801\\portable\\Mesen.exe",
+  "emulator_sha256": "af60a18859e3253f09c8fd32f6b1c04637efbd98780f1427dd94d4629474f640",
+  "audio_enabled": false,
+  "probe": "exectrace",
+  "font_base": "0x867A978",
+  "font_end": "0x8682978",
+  "capture_pc": "0x0",
+  "trace_pc": [
+    "0x8036ED8",
+    "0x8036F2E",
+    "0x8037A42",
+    "0x803D944",
+    "0x803D95C",
+    "0x803D980",
+    "0x803D9A2",
+    "0x803DDFC",
+    "0x803DE1A",
+    "0x8040EC2",
+    "0x8040F08",
+    "0x80379B6",
+    "0x80379D6",
+    "0x80379F6"
+  ],
+  "trace_arg": "",
+  "watch_start": "0x0",
+  "watch_end": "0x0",
+  "command": [
+    "C:\\Users\\blari\\AppData\\Local\\emucap\\mesen2\\47801\\portable\\Mesen.exe",
+    "--testRunner",
+    "--noAudio",
+    "--enableStdout",
+    "--timeout=500",
+    "C:\\Users\\Public\\Documents\\ESTsoft\\CreatorTemp\\exe3-mesen-q911wzel\\segment.lua",
+    "D:\\Games\\KPatch\\CLude\\exe3\\runtime\\tr_fx588.gba"
+  ],
+  "actions": "none:1:300,none:1:300,start:6:120,start:6:180,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,start:8:120,b:6:60,start:8:150,a:6:160,none:1:70,a:6:160,none:1:70,a:6:200,none:1:120,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,down:4:30,none:1:60,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,up:4:30,none:1:60",
+  "total_frames": 6849,
+  "return_code": 0,
+  "actions_total": 99,
+  "capture_steps": [
+    99
+  ],
+  "steps_expected": 1,
+  "steps_captured": 1,
+  "complete": true,
+  "artifacts": {
+    "checkpoint.mss": "95fa4a04c72238613e27635062b6bac41fe1954298a3c0cbf48863657acc1b08",
+    "complete.txt": "128e64f2e29c1567bd802f9e7c9cb55c5d4abaf8db9f1c2cc44950b2b7073205",
+    "exectrace_final.json": "687d2f4ff2d6846dca622860468d8a1d03d405fb36d1cc1349a12c6c58deabf5",
+    "segment.lua": "1898583eff3e36abb523b31970b1d2b5f50ef2e673f8a43d7bc93a4f0805d796",
+    "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout.txt": "a17dd4f69159cd337e7e9d890ac58ab5d765fb213330f817a5f0274db6e55e9c",
+    "step_099.json": "389b1eea24b3e62536e177fa09b93b4b539391e6437d29b4da14c6a18105ecd9",
+    "step_099.png": "0c796ba7c9a93fb8cc31003f417babc1d4782c9946e190c369b1a3f451cda9ae",
+    "step_099_exectrace.json": "687d2f4ff2d6846dca622860468d8a1d03d405fb36d1cc1349a12c6c58deabf5"
+  }
+}

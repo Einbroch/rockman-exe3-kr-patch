@@ -1,0 +1,65 @@
+{
+  "question": "How many code sites special-case the E5/E6 two-byte lead bytes? This is the cost of widening the glyph code space with a third lead.",
+  "rom": "Battle Network Rockman EXE 3 (Japan) (Rev 1).gba",
+  "rom_sha256": "416aa3d4be363fa3032343c754c924c4d367735dafb5b9158bb2ec234458d2f4",
+  "answer": {
+    "routines": 4,
+    "lead_recognition_points": 5,
+    "index_arithmetic_points": 8,
+    "note": "5 recognition points because the dialogue engine contains two loops that both test for E5/E6; 8 arithmetic points because each of the 4 routines has both an E5 and an E6 branch"
+  },
+  "routines": [
+    {
+      "name": "dialogue text engine",
+      "recognition": ["0x08026A1E", "0x08026AAC"],
+      "index_arithmetic": ["0x08026A36", "0x08026A48"],
+      "evidence": "runtime confirmed - a read breakpoint on the E5 byte of the opening narration at ROM 0x08771B2E broke at PCs 0x080269E8, 0x08026A38 and 0x08026AAA, all inside this function",
+      "behaviour": "draws the glyph, advances the stream pointer by 2. The second loop at 0x08026AAC only recognises E5/E6 to skip two bytes; it computes no index."
+    },
+    {
+      "name": "counting/drawing routine",
+      "recognition": ["0x082366A6"],
+      "index_arithmetic": ["0x082366BE", "0x082366D0"],
+      "evidence": "disassembled - identical decoder structure; calls 0x082366F4 per character and increments a counter in sb",
+      "behaviour": "advances by 2 for a two-byte character"
+    },
+    {
+      "name": "tilemap text writer A",
+      "recognition": ["0x0823718E"],
+      "index_arithmetic": ["0x082371AC", "0x082371C4"],
+      "evidence": "disassembled - identical decoder structure",
+      "behaviour": "computes r4 = r6 + index*2 and stores two halfwords, to [r2] and [r3], i.e. the top and bottom tile of the 8x16 cell"
+    },
+    {
+      "name": "tilemap text writer B",
+      "recognition": ["0x08237596"],
+      "index_arithmetic": ["0x082375B4", "0x082375CC"],
+      "evidence": "disassembled - identical decoder structure, near-identical code to writer A",
+      "behaviour": "same as writer A"
+    }
+  ],
+  "decoder_shape": {
+    "recognition": "cmp rN,#0xE5 / beq ; cmp rN,#0xE6 / beq",
+    "e5_index": "ldrb rN,[rM,#1] ; adds rN,#0xE5            -> 229 + trail",
+    "e6_index": "ldrb rN,[rM,#1] ; adds rN,#0xE6 ; adds rN,#0xFF -> 485 + trail",
+    "register": "every confirmed site uses r1"
+  },
+  "how_the_count_was_bounded": {
+    "primary_scan": "cmp rN,#0xE5 paired with cmp rN,#0xE6 within 24 bytes on the same register: 5 sites in code, all 4 routines above",
+    "arithmetic_scan": "adds rN,#0xE6 immediately followed by adds rN,#0xFF: 4 sites, the same 4 routines",
+    "trail_load_corroboration": "adds rN,#0xE5 or #0xE6 immediately preceded by ldrb rN,[rM,#1]: exactly 4 and 4, the same routines. A bare adds rN,#0xE5 occurs 83 times elsewhere in the ROM with no trail load before it; those are unrelated arithmetic, mostly in data regions",
+    "alternative_shapes_checked": {
+      "cmp rN,#0xE4 near cmp rN,#0xE5 or #0xE7": 0,
+      "subs rN,#0xE5 followed by a small range check on the same register": 0,
+      "32-bit literal 0x000001E5 in code": 0
+    },
+    "compressed_code_check": "all 752 LZ77 blobs in the ROM were decompressed (11,030,996 bytes) and searched for the same trail-load-corroborated signature: 0 hits. This matters because EXE2's freeze came from a renderer that runs from IWRAM; a routine copied there from plain ROM bytes is still found by the ROM scan, and this check covers the remaining case of one stored compressed.",
+    "scanner_self_check": "the scanner is required to find the four runtime/disassembly-confirmed addresses and does"
+  },
+  "limitations": [
+    "This is a static count over shapes. A decoder written in a shape not anticipated here would be missed. The three cross-checks above and the compressed-blob sweep are what bound that risk; they are not a proof of absence.",
+    "Only the dialogue engine was confirmed by execution. The other three were confirmed by disassembly, which shows they decode E5/E6, but not that translated text necessarily reaches all of them.",
+    "The two tilemap writers store index*2 and index*2+1 as tile numbers into a charblock. A GBA 4bpp charblock holds 512 tiles, so those UI paths may not tolerate the full 741-index range even though the dialogue engine does. This is untested and must be settled before relying on high indices in UI text."
+  ],
+  "implication": "Widening the code space with a third lead byte means patching 4 routines, not the dozens the earlier crude cmp-count suggested. Every one of the 5 recognition points must learn the new lead, including the dialogue engine's second loop at 0x08026AAC, which only advances the pointer: a site that recognises a two-byte sequence but is not taught the new lead will desynchronise the stream, which is the EXE2 failure mode."
+}

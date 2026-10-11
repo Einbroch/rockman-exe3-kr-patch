@@ -1,0 +1,256 @@
+{
+  "title": "Option (a): a low glyph inventory for the tilemap path",
+  "status": "complete on the chip screens: the inventory is assigned, all 256 chip names are written, and the whole stack is regression-clean",
+  "decision": "the user chose (a) - redraw the low glyph records as Hangul and keep chip names inside them",
+  "why_this_is_the_shape_of_the_fix": {
+    "constraint": "the tilemap writer emits tile 704 + index*2 into a 10-bit field, so index 159 is the last one it can ever draw",
+    "consequence": "chip names must be spelled entirely in codes 0x00..0x9F",
+    "the_refinement_that_makes_it_safe": "redraw those records as Hangul in BOTH bank A and bank B, not just bank B. Then a code still means exactly one character no matter which renderer draws the string, so it does not matter whether a given screen routes chip names through the tilemap writer, the blitter or the dialogue engine. Without this the same bytes would read as Hangul on one screen and katakana on another.",
+    "what_stays_unconstrained": "anything drawn by the dialogue engine or the blitter can still use the four-lead space (1,251 records), because both resolve a new-lead index against the absolute bank. Only text that can reach the tilemap writer is budgeted."
+  },
+  "population": {
+    "question": "which strings actually reach the tilemap writer?",
+    "method": "execution breakpoint on the IWRAM copy at 0x03007474, bucketing r0 - the text pointer - by value, so the renderer enumerates its own input instead of it being inferred",
+    "tilemap_writer": {
+      "distinct_pointers": 4,
+      "rom": [
+        "0x08705A00",
+        "0x08705A13",
+        "0x08705A46"
+      ],
+      "ram": [
+        "0x02038EC8"
+      ],
+      "meaning": "all three ROM pointers are inside the chip-name archive; the RAM one is the library's ?? placeholder row"
+    },
+    "glyph_blitter": {
+      "distinct_pointers": 21,
+      "meaning": "chip descriptions, style names, PET menu PLACE names and assorted RAM-built status strings - none of them budgeted"
+    },
+    "cross_check": "a read-watch over the whole chip-name archive found its text read from exactly one program counter, 0x03007482, the tilemap writer's loop. The two ROM readers that showed up, 0x0803394A and 0x08033C74, only read the archive's offset table."
+  },
+  "budget": {
+    "drawable_codes": 160,
+    "reserved_literals": 44,
+    "reserved_set": "space, 0-9, A-Z, +, *, ?, [V2], [V3], [V4], [V5]",
+    "why_reserved": "digits for the numeric suffixes and +10/+30 modifiers; A-Z and * because the chip-code column is drawn from the same resident font; space and ? for the library's unknown-chip row; [Vn] for the navi versions",
+    "hangul_slots": 180,
+    "needed": 175,
+    "over_by": 0,
+    "superseded_estimate": "an earlier pass put the budget at 146 by reserving only 14 literals. That was before the chip-code column was traced to bank B records 0x5E..0x77.",
+    "projection": {
+      "method": "Heaps fit on EXE2's own 169 finished Korean chip names, S = 9.99 * N^0.575",
+      "exe2_check": "projects 191 for N=169 against the true 184",
+      "free_naming_for_256": 243
+    },
+    "gate": "tools/check_low_inventory.py fails while the set does not fit",
+    "headroom": 5,
+    "realized": "yes - the bank now holds 224 records"
+  },
+  "implementation": {
+    "builder": "tools/build_codepage_expansion.py --low-inventory",
+    "glyph_writes": "each assigned code is written into bank A at 0x67A978 + code*64 and bank B at 0x6829F8 + code*64, from the same EXE1[K] source record, so the two banks agree",
+    "name_writes": "each name is overwritten in place inside the archive. The archive's offset table is not touched, so the replacement may not be longer in bytes than the name it replaces; bytes after the new 0xE7 simply stop being read. Every name is located by its own encoded bytes anchored between two terminators and required to occur exactly once.",
+    "probe_assignment": {
+      "0x11": "캐",
+      "0x16": "샷",
+      "0x23": "논",
+      "0x3B": "건"
+    },
+    "probe_renames": [
+      {
+        "japanese": "キャノン",
+        "korean": "캐논",
+        "bytes": "11 5a 23 3a -> 11 23 e7",
+        "dead_bytes": 2
+      },
+      {
+        "japanese": "ショットガン",
+        "korean": "샷건",
+        "bytes": "16 5c 59 1e 3b 3a -> 16 3b e7",
+        "dead_bytes": 4
+      }
+    ]
+  },
+  "runtime_evidence": {
+    "build": "poc/output/exe3_white_lowinv.gba",
+    "chip_folder": "analysis/runtime/zoom_lowinv_names.png - 캐논 on four rows and 샷건 below it, drawn by the tilemap writer",
+    "pixel_check": "analysis/runtime/zoom_lowinv_compare.png - the 16x16 screen region at the tilemap position is identical to the two glyph records as rendered from the ROM",
+    "vram_check": "VRAM tiles 738 and 739 are byte-identical to bank B record 0x11; the tilemap places them at column 10, rows 4 and 5, i.e. the two halves of one 8x16 cell on adjacent rows",
+    "library": "analysis/runtime/zoom_lowinv_library.png - the strongest evidence that the codepage stayed global. Entry 1 reads 캐논 through the tilemap writer; entry 4 reads エア샷ュート1 because code 0x16 is now 샷 everywhere; and the chip description bottom-left reads 캐ャ논ンほう, drawn by the blitter out of bank B. Three renderers, one meaning per code.",
+    "full_inventory_folder": "analysis/runtime/zoom_inventory_folder.png - 캐논 and 샷건 from the real assignment",
+    "full_inventory_library": "analysis/runtime/zoom_inventory_library.png - entry 1 캐논, entry 4 에어슛1 with the digit still a reserved code, and the ?? rows intact"
+  },
+  "cost_to_be_explicit_about": "this repurposes low codes globally, so every untranslated Japanese string that uses one shows a Hangul syllable in its place. That is visible in the probe and is the expected trade-off: the low inventory only makes sense once the text is actually translated.",
+  "limits": [
+    "The tilemap writer's population was enumerated on the PET route only. Battle, shops and the chip-select screen were not visited; if any of them draws chip names through a renderer with a different bank, the global redraw covers it, but a renderer with a different *code* mapping would not be covered.",
+    "Only chip names and the library's ?? row are known to reach the tilemap writer. Other tilemap-path strings would add to the same budget and have not been swept.",
+    "The 73 seeded names come from EXE2's naming and are a starting point, not a decision about EXE3's names.",
+    "Nothing here has been regression-tested yet; the low-inventory build is a probe.",
+    "The 140-syllable lexicon is a working draft, not a naming decision. Names forced by the budget - 모노봄, 제라시, 플레어, 스톤팔, 라톤하나비, 스이코미 - are flagged as compromises and should be revisited once the budget is settled."
+  ],
+  "naming": {
+    "status": "all 256 names fit",
+    "distinct_syllables": 175,
+    "codes_needed": 219,
+    "codes_available": 224,
+    "headroom": 5,
+    "note": "with the budget at 180 the 27 names that had been compromised for space were restored: 흡입, 질투, 풍압권, 응원가, 킬러센서, 싱글봄, 라톤불꽃, 프로미넌스, 스톤암, 카피데미지, 성역, 스틸리벤지, 거츠임팩트, 포이즌페이스, 이아이폼, 퀵게이지, 스톤큐브, 블랙봄, 유성군, 오지조상, 후미코미잔, 패널아웃, 헤비셰이크, 스워딘, 그린로프, 커먼스네이크, 니들머신",
+    "still_transliterated_by_choice": "카와리미 and 시라하도리 follow EXE2's own naming; 레드해일 / 머드해일 / 아이스포탄 / 마그마포탄 / 분수 read better than the literal alternatives"
+  },
+  "the_constraint_that_was_missed": {
+    "finding": "the chip-code column on the folder - the A / B / C beside each chip - is drawn from the same resident font, so records 0x5E..0x77 have to keep their Latin glyphs",
+    "proof": "VRAM tiles 892 and 893 are byte-identical to bank B record 0x5E, which is 'A', and the tilemap references tile 892 exactly twice on a folder showing two A-code chips",
+    "cost": "A-Z is 26 of the 160 codes. With the digits, the space and question mark of the library's '   ??' row, the plus, the asterisk and [V2]..[V5], the literals come to 44 and the Hangul budget is 116, not the 143 estimated before this was measured.",
+    "why_it_was_missed": "the earlier population sweep bucketed the tilemap writer's text pointer and found only four strings. The code letters are not one of them - they are written into the tilemap by different code - so they never showed up as input to that renderer even though they consume its glyph records."
+  },
+  "closing_the_gap": {
+    "measured": "2026-09-15, on the chip folder and the library, using the BG control registers to tell live tilemaps from stale ones",
+    "bg_layout_on_the_chip_folder": {
+      "BG0": "tilemap 0xE000, char base 0x8000, priority 0 - every entry is 0x0200, a blank tile, so it is an empty layer in front",
+      "BG1": "tilemap 0xE800, char base 0x0000",
+      "BG2": "tilemap 0xF000, char base 0x0000 - the chip list and the code column",
+      "BG3": "tilemap 0xF800, char base 0x8000"
+    },
+    "option_2_draw_the_codes_from_the_small_ascii_font": {
+      "verdict": "blocked as stated",
+      "why": "the small 8x8 font is uploaded to VRAM 0xC000. The chip-list BG has char base 0x0000, so its 10-bit tile field addresses VRAM 0x0000..0x7FFF only. It cannot name a tile at 0xC000 at all.",
+      "variant_that_would_work": "BG0 is a blank front layer whose char base is 0x8000, so it CAN name the small font as tiles 512..575. Drawing the code column there frees the 26 records - but the letters would drop from 8x16 to 8x8, or the 8x16 letter glyphs would have to be copied into BG0-reachable VRAM, and the code-column routine retargeted to a different tilemap.",
+      "gain": "+26 codes, budget 142"
+    },
+    "option_3_lower_the_font_base": {
+      "verdict": "recommended - far cheaper than first estimated",
+      "correction": "the earlier estimate said 16 to 57 live tiles stood in the way. That count scanned every 2 KB block in VRAM 0x8000..0xFFFF as if it were a tilemap. The BG registers show only two of them are live with char base 0, and against those the count collapses.",
+      "measured_live_tiles_in_the_way": {
+        "chip_folder": 9,
+        "library": 3,
+        "folder_list": [
+          672,
+          673,
+          674,
+          675,
+          693,
+          694,
+          700,
+          702,
+          703
+        ]
+      },
+      "room_to_move_them": "490 free tiles below 576 on the folder, longest run 369",
+      "arithmetic": "the ceiling is base + 2*index <= 1023, so base 576 gives index <= 223, i.e. 224 records",
+      "gain": "+64 codes, budget 180 against a 140-syllable naming - enough to restore every compromised name",
+      "work": "point the font upload at tile 576 instead of 704, change the caller's tile base from 0x42C0 to 0x4240, and relocate the handful of live tiles that the widened font would overwrite"
+    },
+    "recommendation": "option 3 at base 576"
+  },
+  "base_lowering": {
+    "decision": "the user chose option 3 after option 2 was shown to be blocked",
+    "tool": "tools/build_font_base_probe.py --base-tile 576",
+    "build": "poc/output/exe3_white_base576.gba",
+    "result": "reachable records 160 -> 224, so the Hangul budget goes from 116 to 180",
+    "how": "every constant involved is a literal word, so no instruction changes length. Two VRAM destinations and sixteen tile literals, each checked against its expected value before being written.",
+    "the_part_that_needed_two_tries": {
+      "first": "shifting the decorations by the same 128 tiles as the font put them on tiles 529..575, and four of them came out wrong",
+      "why": "tiles 528..555 are live on this screen, so the block landed on something already in use. Five of the nine decoration tiles matched and four did not, which is what pointed at it.",
+      "fix": "the decorations get their own destination and their own shift - tiles 320..366, in the clear part of the 317..527 hole - rather than following the font down"
+    },
+    "verified": "the chip folder is pixel-for-pixel the stock screen except the names are Korean: chip icons, the black code box, the code letters A A B B J J J, the 12 mB / 8 mB figures, the scrollbar and the EQUIP tab all intact. The library is intact too.",
+    "screens_checked": [
+      "chip folder",
+      "library"
+    ],
+    "still_to_check": "battle, shops and the chip-select screen were not visited; any of them that uses tiles 320..366 or 576..1023 would need the same treatment"
+  },
+  "regression": {
+    "record": "analysis/runtime/regression_base576/regression.json",
+    "compared": "exe3_white_lowinv.gba vs exe3_white_base576.gba - the two differ by eighteen literal words and nothing else",
+    "question": "moving the resident font is meant to repaint VRAM. The real question is whether it touches anything else, so the gate was given --strict-regions to name the regions that must not move and score the rest as measured-only.",
+    "self_check": "14/14 capture points identical",
+    "ewram_differing_bytes": 0,
+    "palette_differing_bytes": 0,
+    "oam_differing_bytes": 0,
+    "iwram_differing_bytes": 0,
+    "non_timing_state_differences": 0,
+    "vram_differing_bytes": "expected - the font moved",
+    "screens_pixel_identical": "11 of 14",
+    "reading": "game state, sprite attributes, palettes and every one of the 83 PPU register fields are byte-identical. The change reaches the renderer and nothing else.",
+    "gate_change": "--strict-regions names which persistent regions decide the verdict. Without it a change that is supposed to repaint VRAM can only ever report BEHAVIOUR_DIFFERS, which says nothing. With it, 'of course the screen memory differs' becomes the assertion 'and nothing else does'.",
+    "verdict": "the base-576 change reaches the renderer and nothing else: EWRAM, IWRAM, palette RAM, OAM and all 83 PPU register fields are byte-identical; only VRAM differs"
+  },
+  "screenshot_noise_discipline": {
+    "what_happened": "three of fourteen screens differed in pixels. Two were dismissed at once because the SAME ROM run twice differs there by the same amount. The third, step 40 on the field, showed 0 pixels across two runs of either ROM inside one gate invocation and 406 between the builds, so it was called a real regression. It was not.",
+    "how_it_was_caught": "running each ROM again in a separate invocation produced BOTH images from BOTH ROMs, 406 pixels apart. The capture at that point is bimodal, and the two runs the gate does inside one invocation land in the same mode, so its own same-ROM guard cannot see it.",
+    "the_lesson": "the machine-state comparison was right the whole way through - same frame, same program counter, same masterClock, identical memory outside unreferenced VRAM, identical PPU registers. Every one of those said there was nothing to explain. The pixels were the unreliable layer, which is why the gate stopped using them in the first place.",
+    "gate_note": "a same-ROM screenshot check must use independent invocations to be worth anything; two runs inside one invocation are correlated enough to agree on a bimodal capture."
+  },
+  "chase_that_was_not_needed": "Before the bimodality was found, the differing VRAM was traced to tiles 849..1023 and shown to be referenced by no BG - the highest byte any live tilemap reads is 0x61BF and the difference starts at 0x6A21. That is still a useful fact: the field re-uploads VRAM 0x20..0x6A20 and leaves everything above it as the previous screen left it, so the chip screen's font residue sits there unread.",
+  "bank_expansion": {
+    "why": "lowering the base only opens the address space. The upload was still 0x2800 bytes - 160 records - so indices 160..223 pointed at tiles nothing had been written to. The budget of 224 was addressable but not real.",
+    "why_not_in_place": "bank B cannot grow where it stands: 47 word literals point into the 8 KB behind it",
+    "what_was_done": "an expanded 224-record bank is appended to the ROM and the upload is pointed at it. Records 0..159 are copied from bank B verbatim; 160..223 come from bank A, which holds 512 and already carries whatever the inventory assigned to those codes - same glyph either way, so a code still means one character everywhere.",
+    "literals": {
+      "0x0803389C": "bank B source, 0x086829F8 -> the appended bank",
+      "0x080335D0": "upload size, 0x2800 -> 0x3800"
+    },
+    "source_literal_readers": "four, all on this screen: the upload itself and three that hand it to the glyph blitter as a bank base. Repointing all four is wanted - the first 160 records are identical so nothing they draw changes, and the blitter gains the new records.",
+    "rom_growth": "14,344 bytes",
+    "proof": "analysis/runtime/zoom_bankb224_names.png - a chip row reading 메가건, spelled with codes 200 and 201. Both are past the stock ceiling of 159, so they can only draw if the capacity is real.",
+    "bug_found_and_fixed": {
+      "symptom": "the two high codes drew blank",
+      "cause": "the inventory writer wrote every assigned code into bank B at 0x6829F8 + code*64. For a code above 159 that lands past bank B's 160 records, in unrelated data - so the glyph never reached the expanded bank AND 128 bytes of something else were overwritten.",
+      "fix": "codes at or above 160 are written to bank A only; the expansion picks them up from there",
+      "verified": "the 0x685178..0x686200 window is byte-identical to the stock ROM again, and each expanded-bank record matches its source"
+    },
+    "regression": {
+      "record": "analysis/runtime/regression_bankb224/regression.json",
+      "compared": "exe3_white_lowinv.gba vs exe3_white_base576.gba (base 576 + 224-record bank)",
+      "strict_regions": [
+        "gbaExtWorkRam",
+        "gbaPaletteRam",
+        "gbaSpriteRam"
+      ],
+      "self_check": "14/14 capture points identical",
+      "strict_differing_bytes": 0,
+      "iwram_outside_volatility_mask": 0,
+      "non_timing_state_differences": 0,
+      "vram_differing_bytes": 48328,
+      "verdict": "NO_BEHAVIOURAL_DIFFERENCE",
+      "screens": "of the fourteen captures, three differ in pixels. Two are the known capture-phase noise - the same ROM run twice differs there by the same amount. step 30 differs by 657 pixels because that is the chip folder, where the probe's renamed row now reads 메가건; that difference is the point of the build. step 40 is the bimodal capture already characterised.",
+      "reading": "game state, palettes and sprite attributes are byte-identical and the IWRAM differences are all inside the measured volatility mask. Appending a 224-record bank and repointing the upload changes what is drawn and nothing else."
+    }
+  },
+  "inventory_assignment": {
+    "tool": "tools/assign_low_inventory.py",
+    "output": "translations/low_inventory.json",
+    "codes_available": 224,
+    "reserved": 44,
+    "assigned": 175,
+    "free_left": 5,
+    "order": "most-used syllable first, ties by code point",
+    "why_that_order": "bank B holds only 160 records where it stands, so a renderer still reading it there sees nothing above 159. Assigning the commonest syllables to the lowest codes keeps as many names as possible intact on such a path.",
+    "syllables_above_bank_b": 59,
+    "reserved_codes_are_looked_up": "in the game's own table rather than hardcoded, so a wrong guess about where 'A' or '[V2]' lives cannot slip through",
+    "regression": {
+      "record": "analysis/runtime/regression_inventory/regression.json",
+      "compared": "exe3_white_lowinv.gba vs exe3_white_base576.gba, both carrying the full 175-syllable inventory and all 256 names; they differ by the base/bank change alone",
+      "strict_regions": [
+        "gbaExtWorkRam",
+        "gbaPaletteRam",
+        "gbaSpriteRam"
+      ],
+      "self_check": "14/14 capture points identical",
+      "strict_differing_bytes": 0,
+      "iwram_outside_volatility_mask": 0,
+      "non_timing_state_differences": 0,
+      "vram_differing_bytes": 59973,
+      "verdict": "NO_BEHAVIOURAL_DIFFERENCE"
+    }
+  },
+  "chip_name_rewrite": {
+    "how_the_text_was_located": "the archive begins with an offset table, so the text does not start where the index says the entry does - parsing from there produced garbage and an off-by-one. Instead the first name's encoded bytes are searched for, and the position is only accepted if all 256 entries parse out of it byte for byte. 256/256 matched at 0x7059F8.",
+    "method": "each entry is overwritten in place at its own start. The archive's offset table is never touched, so nothing shifts; a replacement may not be longer in bytes than the name it replaces, and the bytes after the new 0xE7 simply stop being read.",
+    "names_written": 256,
+    "glyph_writes": 291,
+    "glyph_write_split": "175 into bank A, which holds 512 records, and 116 into bank B, which only reaches code 159"
+  }
+}

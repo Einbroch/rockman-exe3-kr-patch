@@ -1,0 +1,81 @@
+{
+  "title": "Four-lead codepage expansion: 741 -> 1,251 reachable glyph records",
+  "status": "implemented and verified on screen; regression clean",
+  "decision": "The user chose to spend both 0xC5 and 0xC6 as extra lead bytes.",
+  "rom": {
+    "source_sha256": "416aa3d4be363fa3032343c754c924c4d367735dafb5b9158bb2ec234458d2f4",
+    "probe": "poc/output/exe3_white_codepage4.gba",
+    "probe_sha256": "92be4243f8fa212a7e788256d0f5279cb734dcc5ae7d75722e8ef6d89dfe5412",
+    "baseline": "poc/output/exe3_white_codepage4_baseline.gba",
+    "baseline_sha256": "798c45fe3515e8cc1c2b2b428fc8ca37db2a401b6f00125c4a7b6919872b1417",
+    "code_only": "poc/output/exe3_white_codepage4_code_only.gba",
+    "code_only_sha256": "f4a2d0b0141f62f5023cc249ab95dfdb252706c3a4b4376e05430ec9af32c0ca"
+  },
+  "capacity": {
+    "single_byte": 227,
+    "note_single": "0x00..0xE4 is 229 codes; two are spent on the new leads",
+    "per_lead": 256,
+    "leads": ["0xE5", "0xE6", "0xC5", "0xC6"],
+    "total_reachable": 1251,
+    "was": 741,
+    "demand_reference": "EXE2's finished Korean translation used 1,138 distinct syllables over 363,213 Hangul characters",
+    "coverage": "1,251 exceeds that demand, so on the EXE2 corpus no string would need rewriting for want of a glyph slot"
+  },
+  "lead_choice": {
+    "chosen": "0xC5 and 0xC6, obsolete kana",
+    "why": "their characters appear nowhere in the 498 extracted archives, so no existing text can be misread as a two-byte sequence",
+    "rejected_alternative": {
+      "bytes": "0xE3 and 0xE4",
+      "attraction": "adjacent to E5/E6, so all four leads would be one contiguous range and each dispatch would collapse to a single compare",
+      "why_rejected": "they are small kana the script really uses - 39 and 71 occurrences across 24 and 43 archives - so any archive left untranslated would be misparsed"
+    }
+  },
+  "index_formula": "index = 0xE5 + delta * 256 + trail, with delta 0 for E5, 1 for E6, N for C5 and N+1 for C6",
+  "delta_low_used": 113,
+  "new_bank": {
+    "first_index": 29157,
+    "offset": "0x8422B8",
+    "records": 512,
+    "note": "delta chooses where the bank sits, so it lands past the end of the staged ROM and neither the existing glyph banks nor the message archives move"
+  },
+  "where_the_patch_space_came_from": "No free ROM space is used; none could be shown to be unreferenced. Both sites pay for themselves out of the engine's own redundancy. The main loop's E5 and E6 handlers were near-identical blocks differing only in the constant added to the trail, and merge into one parameterised handler plus a range check for the new leads, inside the 38 bytes the two occupied. The advance-only loop's single-byte and two-byte tails were identical except for `adds r4,#1` versus `adds r4,#2`; the routine they both call does not read r4, so the advance can move ahead of the call and the two tails collapse into one, freeing the six bytes the wider dispatch needs.",
+  "patched_sites": [
+    {"address": "0x08026A1E", "role": "main loop dispatch", "bytes": 8},
+    {"address": "0x08026A34", "role": "merged two-byte handler with low-lead range check", "bytes": 38},
+    {"address": "0x08026AAC", "role": "advance-only loop dispatch", "bytes": 10},
+    {"address": "0x08026AC4", "role": "advance-only loop merged tail plus low-lead range check", "bytes": 18}
+  ],
+  "runtime_evidence": {
+    "screen": "analysis/runtime/zoom_codepage4.png",
+    "line": "새로운글 200X年地・・・",
+    "paths_on_one_screen": {
+      "lead_C5": "sae ro un -> indices 29157..29159",
+      "lead_C6": "geul -> index 29413",
+      "lead_E5": "year kanji -> index 408",
+      "lead_E6": "earth kanji -> index 496",
+      "single_byte": "200X and the three middle dots"
+    }
+  },
+  "regression": {
+    "record": "analysis/runtime/regression_cp4_final/regression.json",
+    "route": "the PET menu route, 14 capture points",
+    "self_check": "14/14 capture points identical",
+    "persistent_state_differing_bytes": 0,
+    "iwram_bytes_outside_volatility_mask": 0,
+    "non_timing_state_differences": 0,
+    "verdict": "NO_BEHAVIOURAL_DIFFERENCE",
+    "negative_control": "the same comparison against the text-changed build reports BEHAVIOUR_DIFFERS, locating the change in EWRAM 0x9499..0x94B2, the script cursor state"
+  },
+  "gate_change_this_required": {
+    "problem": "The first comparison reported differences. They were cycle-phase artifacts: a patch that changes code length shifts cycle counts, which shifts interrupt timing, which changes stack and interrupt scratch and every clock and audio-phase field. At one point the only state difference was cpu.cycleCount off by one, yet two IWRAM bytes differed.",
+    "fix": "The gate now classifies what it compares. EWRAM, VRAM, palette RAM and OAM are checked strictly - they hold game state and everything drawn. IWRAM is checked against a volatility mask measured from the reference run's own captures, so the stack and interrupt scratch are recognised as transient without guessing where they live. Clock, audio-phase, pipeline and program-counter fields are reported as timing rather than as failures.",
+    "evidence_the_iwram_bytes_are_transient": "the exact addresses that differed between builds also change between successive captures of one and the same run; 301 bytes in 0x03007A14..0x03007E9D vary that way",
+    "capture_pc_option": "an option to anchor captures to a fixed program counter was added and tried (0x0800054C, the entry of a hardware busy-wait). It did not help - it puts both runs on the same instruction but they have consumed different total cycles to get there - so frame-boundary capture remains the default."
+  },
+  "scope_and_limits": [
+    "Only the main text loop and its advance-only loop know the new leads. The other three decoders (0x082366A6, 0x0823718E, 0x08237596) do not, so text carrying a new lead must not reach them yet.",
+    "The tilemap writers store index*2 and index*2+1 as tile numbers; an index of 29157 is meaningless there, so they need a different arrangement, not the same dispatch edit.",
+    "The regression route does not reach battle, shops, e-mail or later menus.",
+    "The probe ROM is a local diagnostic build, not a translation, and is not for distribution."
+  ]
+}

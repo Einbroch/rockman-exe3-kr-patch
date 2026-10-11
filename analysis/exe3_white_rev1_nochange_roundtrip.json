@@ -1,0 +1,22 @@
+{
+  "label": "EXE3 White no-change round-trip (mmbn3.ini bit4 fix)",
+  "rom_a": "Battle Network Rockman EXE 3 (Japan) (Rev 1).gba",
+  "rom_a_sha256": "416aa3d4be363fa3032343c754c924c4d367735dafb5b9158bb2ec234458d2f4",
+  "rom_a_size": 8388608,
+  "rom_b": "rt_white.gba",
+  "rom_b_sha256": "c20911890b77ca9eac91054bd0e94f629bb3203bd64961ee545268fcf98774c3",
+  "rom_b_size": 8644588,
+  "rows_a": 498,
+  "rows_b": 498,
+  "matched": 498,
+  "payload_identical": 498,
+  "payload_differs": [],
+  "unmatched_a": [],
+  "unmatched_b": [],
+  "relocated": 120,
+  "in_place": 378,
+  "stored_size_delta_total": 238,
+  "payload_bytes_total": 888561,
+  "decode_errors": [],
+  "verdict": "PAYLOAD_EQUIVALENT"
+}

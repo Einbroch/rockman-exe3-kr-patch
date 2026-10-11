@@ -1,0 +1,417 @@
+{
+  "rom_a": "D:\\Games\\KPatch\\CLude\\exe3\\runtime\\cp4_base.gba",
+  "rom_a_sha256": "798c45fe3515e8cc1c2b2b428fc8ca37db2a401b6f00125c4a7b6919872b1417",
+  "rom_b": "D:\\Games\\KPatch\\CLude\\exe3\\runtime\\cp4.gba",
+  "rom_b_sha256": "92be4243f8fa212a7e788256d0f5279cb734dcc5ae7d75722e8ef6d89dfe5412",
+  "emulator_sha256": "af60a18859e3253f09c8fd32f6b1c04637efbd98780f1427dd94d4629474f640",
+  "actions": "none:1:300,none:1:300,start:6:120,start:6:180,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,start:8:120,b:6:60,start:8:150,a:6:150,b:6:130,down:6:70,down:6:70,a:6:150,b:6:130,down:6:70,a:6:150,b:6:130,b:6:130,none:1:120",
+  "capture_steps": "4,12,20,26,29,30,37,40",
+  "capture_pc": "0x0",
+  "regions": [
+    "gbaExtWorkRam",
+    "gbaVideoRam",
+    "gbaPaletteRam",
+    "gbaSpriteRam",
+    "gbaIntWorkRam"
+  ],
+  "persistent_regions": [
+    "gbaExtWorkRam",
+    "gbaVideoRam",
+    "gbaPaletteRam",
+    "gbaSpriteRam"
+  ],
+  "mixed_regions": [
+    "gbaIntWorkRam"
+  ],
+  "timing_state_prefixes": [
+    "apu.",
+    "ppu.cycle",
+    "ppu.transform",
+    "cpu.cycleCount",
+    "cpu.pipeline.",
+    "cpu.irqRegs",
+    "cpu.r15",
+    "masterClock",
+    "memoryManager.masterClock",
+    "timer."
+  ],
+  "comparison": {
+    "capture_points_a": 9,
+    "capture_points_b": 9,
+    "capture_points_compared": 9,
+    "points_identical": 1,
+    "points_differing": 8,
+    "missing_captures": [],
+    "differences": [
+      {
+        "capture": "final",
+        "regions": [],
+        "state_keys": [
+          {
+            "key": "apu.square1.dutyPos",
+            "a": 5,
+            "b": 4,
+            "timing": true
+          },
+          {
+            "key": "apu.square2.dutyPos",
+            "a": 7,
+            "b": 0,
+            "timing": true
+          }
+        ]
+      },
+      {
+        "capture": "step_012",
+        "regions": [
+          {
+            "region": "gbaExtWorkRam",
+            "persistent": true,
+            "differing_bytes": 10,
+            "outside_volatility_mask": 10,
+            "outside_ranges": [
+              "0x9499",
+              "0x94A8",
+              "0x94A9",
+              "0x94AA",
+              "0x94AC",
+              "0x94AD",
+              "0x94AE",
+              "0x94B0",
+              "0x94B1",
+              "0x94B2"
+            ],
+            "ranges": [
+              "0x9499..0x94B2"
+            ],
+            "range_count": 1,
+            "sha_a": "b3e8dd7e91bfdc0a",
+            "sha_b": "003e6379ec2fe5de"
+          },
+          {
+            "region": "gbaIntWorkRam",
+            "persistent": false,
+            "differing_bytes": 2,
+            "outside_volatility_mask": 0,
+            "outside_ranges": [],
+            "ranges": [
+              "0x7BB8..0x7BB9"
+            ],
+            "range_count": 1,
+            "sha_a": "5738e3496e31d081",
+            "sha_b": "ddf00596253f12a9"
+          }
+        ],
+        "state_keys": [
+          {
+            "key": "cpu.cycleCount",
+            "a": 517330344,
+            "b": 517330343,
+            "timing": true
+          }
+        ]
+      },
+      {
+        "capture": "step_020",
+        "regions": [
+          {
+            "region": "gbaExtWorkRam",
+            "persistent": true,
+            "differing_bytes": 10,
+            "outside_volatility_mask": 10,
+            "outside_ranges": [
+              "0x9499",
+              "0x94A8",
+              "0x94A9",
+              "0x94AA",
+              "0x94AC",
+              "0x94AD",
+              "0x94AE",
+              "0x94B0",
+              "0x94B1",
+              "0x94B2"
+            ],
+            "ranges": [
+              "0x9499..0x94B2"
+            ],
+            "range_count": 1,
+            "sha_a": "939f7f26df1d5bbd",
+            "sha_b": "4fb682aa17b7424f"
+          }
+        ],
+        "state_keys": []
+      },
+      {
+        "capture": "step_026",
+        "regions": [
+          {
+            "region": "gbaExtWorkRam",
+            "persistent": true,
+            "differing_bytes": 9,
+            "outside_volatility_mask": 9,
+            "outside_ranges": [
+              "0x94A8",
+              "0x94A9",
+              "0x94AA",
+              "0x94AC",
+              "0x94AD",
+              "0x94AE",
+              "0x94B0",
+              "0x94B1",
+              "0x94B2"
+            ],
+            "ranges": [
+              "0x94A8..0x94B2"
+            ],
+            "range_count": 1,
+            "sha_a": "c47b9e64fd2ea660",
+            "sha_b": "fe6709444b25b77b"
+          }
+        ],
+        "state_keys": [
+          {
+            "key": "apu.square1.dutyPos",
+            "a": 4,
+            "b": 3,
+            "timing": true
+          },
+          {
+            "key": "apu.square1.timer",
+            "a": 574,
+            "b": 572,
+            "timing": true
+          },
+          {
+            "key": "apu.square2.dutyPos",
+            "a": 1,
+            "b": 2,
+            "timing": true
+          },
+          {
+            "key": "apu.square2.timer",
+            "a": 404,
+            "b": 406,
+            "timing": true
+          }
+        ]
+      },
+      {
+        "capture": "step_029",
+        "regions": [
+          {
+            "region": "gbaExtWorkRam",
+            "persistent": true,
+            "differing_bytes": 9,
+            "outside_volatility_mask": 9,
+            "outside_ranges": [
+              "0x94A8",
+              "0x94A9",
+              "0x94AA",
+              "0x94AC",
+              "0x94AD",
+              "0x94AE",
+              "0x94B0",
+              "0x94B1",
+              "0x94B2"
+            ],
+            "ranges": [
+              "0x94A8..0x94B2"
+            ],
+            "range_count": 1,
+            "sha_a": "4120d70903e2a583",
+            "sha_b": "9b99a130fa1793bd"
+          }
+        ],
+        "state_keys": [
+          {
+            "key": "apu.square1.dutyPos",
+            "a": 6,
+            "b": 5,
+            "timing": true
+          },
+          {
+            "key": "apu.square2.dutyPos",
+            "a": 3,
+            "b": 4,
+            "timing": true
+          }
+        ]
+      },
+      {
+        "capture": "step_030",
+        "regions": [
+          {
+            "region": "gbaExtWorkRam",
+            "persistent": true,
+            "differing_bytes": 9,
+            "outside_volatility_mask": 9,
+            "outside_ranges": [
+              "0x94A8",
+              "0x94A9",
+              "0x94AA",
+              "0x94AC",
+              "0x94AD",
+              "0x94AE",
+              "0x94B0",
+              "0x94B1",
+              "0x94B2"
+            ],
+            "ranges": [
+              "0x94A8..0x94B2"
+            ],
+            "range_count": 1,
+            "sha_a": "2508f6db1661c19d",
+            "sha_b": "5a41bbda767bfd78"
+          }
+        ],
+        "state_keys": [
+          {
+            "key": "apu.square1.dutyPos",
+            "a": 1,
+            "b": 0,
+            "timing": true
+          },
+          {
+            "key": "apu.square1.output",
+            "a": 7,
+            "b": 0,
+            "timing": true
+          },
+          {
+            "key": "apu.square2.dutyPos",
+            "a": 5,
+            "b": 6,
+            "timing": true
+          }
+        ]
+      },
+      {
+        "capture": "step_037",
+        "regions": [
+          {
+            "region": "gbaIntWorkRam",
+            "persistent": false,
+            "differing_bytes": 1,
+            "outside_volatility_mask": 0,
+            "outside_ranges": [],
+            "ranges": [
+              "0x7E9C..0x7E9C"
+            ],
+            "range_count": 1,
+            "sha_a": "d53c20bad951ac58",
+            "sha_b": "04bf104f942cba5f"
+          }
+        ],
+        "state_keys": [
+          {
+            "key": "apu.square1.dutyPos",
+            "a": 3,
+            "b": 2,
+            "timing": true
+          },
+          {
+            "key": "apu.square1.timer",
+            "a": 580,
+            "b": 582,
+            "timing": true
+          },
+          {
+            "key": "apu.square2.dutyPos",
+            "a": 4,
+            "b": 5,
+            "timing": true
+          },
+          {
+            "key": "apu.square2.timer",
+            "a": 1068,
+            "b": 1070,
+            "timing": true
+          },
+          {
+            "key": "cpu.cycleCount",
+            "a": 1344288169,
+            "b": 1344288168,
+            "timing": true
+          },
+          {
+            "key": "cpu.irqRegs1",
+            "a": 134218602,
+            "b": 134218606,
+            "timing": true
+          },
+          {
+            "key": "cpu.pipeline.decode.address",
+            "a": 134218600,
+            "b": 134218594,
+            "timing": true
+          },
+          {
+            "key": "cpu.pipeline.decode.opCode",
+            "a": 26633,
+            "b": 18437,
+            "timing": true
+          },
+          {
+            "key": "cpu.pipeline.execute.address",
+            "a": 134218598,
+            "b": 134218606,
+            "timing": true
+          },
+          {
+            "key": "cpu.pipeline.execute.opCode",
+            "a": 18806,
+            "b": 8448,
+            "timing": true
+          },
+          {
+            "key": "cpu.pipeline.fetch.address",
+            "a": 134218602,
+            "b": 134218596,
+            "timing": true
+          },
+          {
+            "key": "cpu.pipeline.fetch.opCode",
+            "a": 17034,
+            "b": 18437,
+            "timing": true
+          },
+          {
+            "key": "cpu.pipeline.mode",
+            "a": 100,
+            "b": 101,
+            "timing": true
+          },
+          {
+            "key": "cpu.r15",
+            "a": 134218602,
+            "b": 134218596,
+            "timing": true
+          }
+        ]
+      },
+      {
+        "capture": "step_040",
+        "regions": [],
+        "state_keys": [
+          {
+            "key": "apu.square1.dutyPos",
+            "a": 5,
+            "b": 4,
+            "timing": true
+          },
+          {
+            "key": "apu.square2.dutyPos",
+            "a": 7,
+            "b": 0,
+            "timing": true
+          }
+        ]
+      }
+    ],
+    "persistent_differing_bytes": 47,
+    "mixed_bytes_outside_volatility_mask": 0,
+    "non_timing_state_differences": 0,
+    "behavioural_verdict": "BEHAVIOUR_DIFFERS"
+  },
+  "verdict": "BEHAVIOUR_DIFFERS"
+}

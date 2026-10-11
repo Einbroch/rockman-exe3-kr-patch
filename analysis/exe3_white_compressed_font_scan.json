@@ -1,0 +1,8 @@
+{
+  "rom": "Battle Network Rockman EXE 3 (Japan) (Rev 1).gba",
+  "rom_sha256": "416aa3d4be363fa3032343c754c924c4d367735dafb5b9158bb2ec234458d2f4",
+  "min_size": 4096,
+  "max_size": 131072,
+  "min_score": 0.85,
+  "candidates": []
+}

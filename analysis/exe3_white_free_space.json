@@ -1,0 +1,670 @@
+{
+  "rom": "Battle Network Rockman EXE 3 (Japan) (Rev 1).gba",
+  "rom_sha256": "416aa3d4be363fa3032343c754c924c4d367735dafb5b9158bb2ec234458d2f4",
+  "min_bytes": 64,
+  "searched_to": "0x08400000",
+  "runs_found": 842,
+  "runs_unreferenced": 796,
+  "candidates": [
+    {
+      "bus": "0x0821D703",
+      "offset": 2217731,
+      "length": 1038,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0100",
+        "FE00"
+      ]
+    },
+    {
+      "bus": "0x0820AB5C",
+      "offset": 2141020,
+      "length": 481,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0000",
+        "0100"
+      ]
+    },
+    {
+      "bus": "0x0820A98D",
+      "offset": 2140557,
+      "length": 441,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0000",
+        "0100"
+      ]
+    },
+    {
+      "bus": "0x082D551A",
+      "offset": 2970906,
+      "length": 311,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0000",
+        "0AAA"
+      ]
+    },
+    {
+      "bus": "0x082E7845",
+      "offset": 3045445,
+      "length": 303,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0002",
+        "0200"
+      ]
+    },
+    {
+      "bus": "0x0818758D",
+      "offset": 1602957,
+      "length": 297,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "FEFF",
+        "0101"
+      ]
+    },
+    {
+      "bus": "0x082D7F4D",
+      "offset": 2981709,
+      "length": 289,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0000",
+        "0100"
+      ]
+    },
+    {
+      "bus": "0x082D8A11",
+      "offset": 2984465,
+      "length": 289,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0000",
+        "0100"
+      ]
+    },
+    {
+      "bus": "0x08142FA4",
+      "offset": 1322916,
+      "length": 208,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "83EC",
+        "0814"
+      ]
+    },
+    {
+      "bus": "0x082B543C",
+      "offset": 2839612,
+      "length": 208,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "1100",
+        "3322"
+      ]
+    },
+    {
+      "bus": "0x08312D78",
+      "offset": 3222904,
+      "length": 207,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "4444",
+        "3444"
+      ]
+    },
+    {
+      "bus": "0x0821560D",
+      "offset": 2184717,
+      "length": 199,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "F6F1",
+        "FEFA"
+      ]
+    },
+    {
+      "bus": "0x082D232B",
+      "offset": 2958123,
+      "length": 197,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0000",
+        "CC00"
+      ]
+    },
+    {
+      "bus": "0x082D76C3",
+      "offset": 2979523,
+      "length": 196,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "AA00",
+        "AAAA"
+      ]
+    },
+    {
+      "bus": "0x083295E2",
+      "offset": 3315170,
+      "length": 193,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0000",
+        "0200"
+      ]
+    },
+    {
+      "bus": "0x082EC01E",
+      "offset": 3063838,
+      "length": 180,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0006",
+        "6660"
+      ]
+    },
+    {
+      "bus": "0x08261026",
+      "offset": 2494502,
+      "length": 177,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0000",
+        "9900"
+      ]
+    },
+    {
+      "bus": "0x0826138A",
+      "offset": 2495370,
+      "length": 177,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0000",
+        "9900"
+      ]
+    },
+    {
+      "bus": "0x08180737",
+      "offset": 1574711,
+      "length": 169,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0101",
+        "0101"
+      ]
+    },
+    {
+      "bus": "0x082EBF23",
+      "offset": 3063587,
+      "length": 166,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0006",
+        "6000"
+      ]
+    },
+    {
+      "bus": "0x083C589C",
+      "offset": 3954844,
+      "length": 163,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0000",
+        "0F00"
+      ]
+    },
+    {
+      "bus": "0x082D75C3",
+      "offset": 2979267,
+      "length": 162,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "9900",
+        "0AAA"
+      ]
+    },
+    {
+      "bus": "0x083318BE",
+      "offset": 3348670,
+      "length": 160,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0000",
+        "0400"
+      ]
+    },
+    {
+      "bus": "0x082EB8EB",
+      "offset": 3061995,
+      "length": 150,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0000",
+        "6000"
+      ]
+    },
+    {
+      "bus": "0x08312870",
+      "offset": 3221616,
+      "length": 147,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "4444",
+        "3444"
+      ]
+    },
+    {
+      "bus": "0x08313A61",
+      "offset": 3226209,
+      "length": 146,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0000",
+        "0F00"
+      ]
+    },
+    {
+      "bus": "0x0831260C",
+      "offset": 3221004,
+      "length": 144,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "4444",
+        "3444"
+      ]
+    },
+    {
+      "bus": "0x08312B34",
+      "offset": 3222324,
+      "length": 144,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "4444",
+        "3444"
+      ]
+    },
+    {
+      "bus": "0x083315BA",
+      "offset": 3347898,
+      "length": 142,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "BBBB",
+        "0300"
+      ]
+    },
+    {
+      "bus": "0x082E6B29",
+      "offset": 3042089,
+      "length": 141,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0000",
+        "0200"
+      ]
+    },
+    {
+      "bus": "0x082EBE46",
+      "offset": 3063366,
+      "length": 139,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0000",
+        "6660"
+      ]
+    },
+    {
+      "bus": "0x0821C4C4",
+      "offset": 2213060,
+      "length": 138,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "01FF",
+        "01FF"
+      ]
+    },
+    {
+      "bus": "0x08332406",
+      "offset": 3351558,
+      "length": 136,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0000",
+        "F000"
+      ]
+    },
+    {
+      "bus": "0x0826C320",
+      "offset": 2540320,
+      "length": 136,
+      "fill": "0xFF",
+      "referenced": false,
+      "preceding": [
+        "FFFF",
+        "0FFF"
+      ]
+    },
+    {
+      "bus": "0x0826C5A4",
+      "offset": 2540964,
+      "length": 136,
+      "fill": "0xFF",
+      "referenced": false,
+      "preceding": [
+        "FFFF",
+        "0FFF"
+      ]
+    },
+    {
+      "bus": "0x0826C8A8",
+      "offset": 2541736,
+      "length": 136,
+      "fill": "0xFF",
+      "referenced": false,
+      "preceding": [
+        "FFFF",
+        "0FFF"
+      ]
+    },
+    {
+      "bus": "0x0826CBCC",
+      "offset": 2542540,
+      "length": 136,
+      "fill": "0xFF",
+      "referenced": false,
+      "preceding": [
+        "FFFF",
+        "0FFF"
+      ]
+    },
+    {
+      "bus": "0x082D5449",
+      "offset": 2970697,
+      "length": 135,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "000A",
+        "AA00"
+      ]
+    },
+    {
+      "bus": "0x08371736",
+      "offset": 3610422,
+      "length": 134,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "000A",
+        "AAAA"
+      ]
+    },
+    {
+      "bus": "0x083B0CDD",
+      "offset": 3869917,
+      "length": 134,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0000",
+        "0100"
+      ]
+    },
+    {
+      "bus": "0x082D532E",
+      "offset": 2970414,
+      "length": 131,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0000",
+        "0AAA"
+      ]
+    },
+    {
+      "bus": "0x082D6365",
+      "offset": 2974565,
+      "length": 130,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "000A",
+        "0A00"
+      ]
+    },
+    {
+      "bus": "0x082D6B89",
+      "offset": 2976649,
+      "length": 130,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "000A",
+        "0A00"
+      ]
+    },
+    {
+      "bus": "0x082EB406",
+      "offset": 3060742,
+      "length": 130,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0999",
+        "9900"
+      ]
+    },
+    {
+      "bus": "0x08386A2D",
+      "offset": 3697197,
+      "length": 130,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0000",
+        "0D00"
+      ]
+    },
+    {
+      "bus": "0x083BC6B5",
+      "offset": 3917493,
+      "length": 130,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0000",
+        "0F00"
+      ]
+    },
+    {
+      "bus": "0x0838684A",
+      "offset": 3696714,
+      "length": 129,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "00DD",
+        "DAAA"
+      ]
+    },
+    {
+      "bus": "0x081E1072",
+      "offset": 1970290,
+      "length": 128,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0000",
+        "0100"
+      ]
+    },
+    {
+      "bus": "0x08215863",
+      "offset": 2185315,
+      "length": 128,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0507",
+        "0204"
+      ]
+    },
+    {
+      "bus": "0x082D1F50",
+      "offset": 2957136,
+      "length": 128,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0000",
+        "0C00"
+      ]
+    },
+    {
+      "bus": "0x082D2798",
+      "offset": 2959256,
+      "length": 128,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0000",
+        "0C00"
+      ]
+    },
+    {
+      "bus": "0x082B5A3C",
+      "offset": 2841148,
+      "length": 127,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "1100",
+        "3322"
+      ]
+    },
+    {
+      "bus": "0x083ECE40",
+      "offset": 4116032,
+      "length": 127,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "E444",
+        "EBBC"
+      ]
+    },
+    {
+      "bus": "0x08215449",
+      "offset": 2184265,
+      "length": 126,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "2837",
+        "0918"
+      ]
+    },
+    {
+      "bus": "0x082B5858",
+      "offset": 2840664,
+      "length": 124,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "2111",
+        "0222"
+      ]
+    },
+    {
+      "bus": "0x082D74C9",
+      "offset": 2979017,
+      "length": 124,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0008",
+        "0800"
+      ]
+    },
+    {
+      "bus": "0x082E6935",
+      "offset": 3041589,
+      "length": 124,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0000",
+        "0200"
+      ]
+    },
+    {
+      "bus": "0x082E90EE",
+      "offset": 3051758,
+      "length": 124,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0000",
+        "0777"
+      ]
+    },
+    {
+      "bus": "0x082EB13D",
+      "offset": 3060029,
+      "length": 122,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "000A",
+        "AA00"
+      ]
+    },
+    {
+      "bus": "0x082745B0",
+      "offset": 2573744,
+      "length": 121,
+      "fill": "0x00",
+      "referenced": false,
+      "preceding": [
+        "0000",
+        "0777"
+      ]
+    }
+  ]
+}

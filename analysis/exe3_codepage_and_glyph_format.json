@@ -1,0 +1,92 @@
+{
+  "title": "EXE3 text codepage, glyph record format and cell metrics",
+  "status": "confirmed",
+  "rom": {
+    "white_sha256": "416aa3d4be363fa3032343c754c924c4d367735dafb5b9158bb2ec234458d2f4",
+    "black_sha256": "f35f6b8a03049e4f23f8cc8c814a846bb5846b21fb8ee24ef40596a9d7554a49"
+  },
+  "font_banks": {
+    "bank_a_dialogue": {
+      "white_offset": "0x67A978",
+      "black_offset": "0x67AB24",
+      "records": 512,
+      "usable_records": 511,
+      "anchored_by": "literal 0x0867A978 loaded by the glyph draw routine at 0x08026B1E (pool word at 0x08026B74); confirmed by rendering - index 0x00 blank, 0x01..0x0A digits, 0x0B katakana A, all correctly placed in the cell"
+    },
+    "bank_b_bold": {
+      "white_offset": "0x6829F8",
+      "black_offset": "0x682BA4",
+      "records": 158,
+      "note": "same character order, heavier outlined face; which screens read it is not yet determined"
+    }
+  },
+  "codepage": {
+    "single_byte": {
+      "range": "0x00..0xE4",
+      "record_index": "the byte itself",
+      "record_count": 229,
+      "evidence": "replacing bank A record 178 (0xB2) removed HIRAGANA HA from the opening dialogue and drew the Hangul glyph written there instead"
+    },
+    "lead_e5": {
+      "record_index": "229 + trail",
+      "trail_range": "0x00..0xFF",
+      "record_count": 256,
+      "index_range": "229..484",
+      "evidence": "the opening line 200X<year kanji> encodes the kanji as E5 B3; filling record 229+0xB3=408 with a solid block turned exactly that character into a solid block on screen, and record 408 read straight out of the ROM renders as that kanji"
+    },
+    "lead_e6": {
+      "record_index": "485 + trail",
+      "trail_defined": "0x00..0x19",
+      "record_count": 26,
+      "index_range": "485..510",
+      "evidence": "records 485..510 rendered from the ROM read in the exact order the character table lists for lead E6; the two trail values the table leaves undefined (0x16, 0x17) are the two fully-inked placeholder records at 507 and 508"
+    },
+    "control_codes": "0xE7 and above",
+    "total_reachable_records": 511,
+    "note": "229 + 256 + 26 = 511, exactly the usable record count of bank A"
+  },
+  "glyph_record_format": {
+    "bytes": 64,
+    "cell": "8 wide by 16 tall",
+    "depth": "4bpp, two pixels per byte, low nibble is the left pixel",
+    "tile_layout": "two stacked 8x8 tiles, top tile first",
+    "palette": {
+      "0": "transparent background",
+      "1": "visible ink",
+      "2": "drop shadow, one pixel down and right of the ink"
+    },
+    "ink_nibble_evidence": "replacing record 408 changed exactly 33 screen pixels, which is exactly that record's index-1 pixel count; its 26 index-2 pixels drew nothing in the message-box palette",
+    "shadow_rule": "shadow = ink shifted (+1,+1), clipped to the cell, minus ink",
+    "shadow_rule_fit": "exact for 307 of 510 records; the 203 others differ only by extra shadow in row 0, which belongs to ink clipped off the top of the cell"
+  },
+  "cell_metrics": {
+    "dialogue_line_advance_rows": 16,
+    "evidence": "a full-cell solid block on the last line measured 8x16 on screen, and the year kanji's 33 ink pixels map exactly to screen rows 105..117 for cell rows 1..13",
+    "original_glyph_ink_extent": "rows 1..13 and columns 0..6 (bottom row 13 for 439 of 511 records, right column 6 for 460); column 7 is the gap to the next character",
+    "usable_ink_rows": "0..15, the whole cell"
+  },
+  "exe1k_hangul_import": {
+    "source_rom_sha256": "c0753c1d3170f69e1eb8b03a02875ec63c5622185ac4afbb2b8688c53209d865",
+    "source_font_base": "0x80016C",
+    "source_hangul_base_index": 512,
+    "source_repertoire": 2350,
+    "source_ink_palette_index": 3,
+    "source_extents": "rows 1..14, columns 1..7 for every one of the 2350 glyphs",
+    "placement_shift": [
+      -1,
+      -1
+    ],
+    "placement_reason": "EXE 1 [K] Hangul occupies rows 1..14 and columns 1..7. Dropped in unchanged it sits one column right of EXE3's own glyphs, puts ink in column 7 with no gap before the next character, pushes its shadow out of the cell, and sits one row below the surrounding baseline. Shifting by (-1,-1) gives rows 0..13 and columns 0..6, matching the original font's baseline and right-hand gap.",
+    "conversion_gate": "all 2350 syllables convert with no clipped ink and no ink past the visible cell"
+  },
+  "open_questions": [
+    "Which screens read bank B, and does translated text reach it?",
+    "How many distinct Hangul syllables does a full translation of the 18,005 unique strings need, versus the reachable record count?",
+    "Can a second new lead byte (0xC6) fit in the remaining patch space?"
+  ],
+  "correction_2026_09_15": "The glyph bank bases in an earlier revision of this file were 8 bytes too high (0x67A980 / 0x682A00). The draw routine's literal at 0x08026B74 holds 0x0867A978, which is the authority; the enumerating scanner had reported it correctly and it was wrongly 'corrected' as a padding artefact. A whole sheet rendered from the wrong base is uniformly two rows off and looks fine, which is why it went unnoticed. The '14-row line advance' conclusion derived from that error is also withdrawn.",
+  "resolved": {
+    "reachability": "the renderer does not range-check the trail byte; 741 records are reachable without any code change (see exe3_third_lead_poc.json)",
+    "third_lead": "a third lead byte works - see analysis/exe3_third_lead_poc.json"
+  }
+}

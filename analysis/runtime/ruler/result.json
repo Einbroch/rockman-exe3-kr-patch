@@ -1,0 +1,53 @@
+{
+  "scope": "normal controller input only; no RAM or progress injection",
+  "rom_path": "D:\\Games\\Kor Patch\\CLude\\록맨 에그제 3\\poc\\output\\exe3_white_ruler.gba",
+  "rom_sha256": "3e2d4768bff39ddaed9e626d7e2531efec040b6ff9d8947e1eea9f7cbcfefcc7",
+  "emulator_path": "C:\\Users\\blari\\AppData\\Local\\emucap\\mesen2\\47801\\portable\\Mesen.exe",
+  "emulator_sha256": "af60a18859e3253f09c8fd32f6b1c04637efbd98780f1427dd94d4629474f640",
+  "audio_enabled": false,
+  "probe": "none",
+  "font_base": "0x867A978",
+  "font_end": "0x8682978",
+  "capture_pc": "0x0",
+  "trace_pc": [],
+  "trace_arg": "",
+  "watch_start": "0x0",
+  "watch_end": "0x0",
+  "command": [
+    "C:\\Users\\blari\\AppData\\Local\\emucap\\mesen2\\47801\\portable\\Mesen.exe",
+    "--testRunner",
+    "--noAudio",
+    "--enableStdout",
+    "--timeout=600",
+    "C:\\Users\\Public\\Documents\\ESTsoft\\CreatorTemp\\exe3-mesen-rds6ojmy\\segment.lua",
+    "D:\\Games\\Kor Patch\\CLude\\록맨 에그제 3\\poc\\output\\exe3_white_ruler.gba"
+  ],
+  "actions": "none:1:300,none:1:300,start:6:120,start:6:180,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,start:8:120,b:6:60,start:8:150,a:6:150,b:6:130,down:6:70,down:6:70,a:6:150,b:6:130,down:6:70,a:6:150,b:6:130,b:6:130,none:1:120",
+  "total_frames": 5179,
+  "return_code": 0,
+  "actions_total": 40,
+  "capture_steps": [
+    5,
+    6,
+    7,
+    8
+  ],
+  "steps_expected": 4,
+  "steps_captured": 4,
+  "complete": true,
+  "artifacts": {
+    "checkpoint.mss": "d5cd03c45c7249698896cfc774ab3b920a2823f76613da588a19b8994096d4f6",
+    "complete.txt": "d554f1a19f5ac3d3144ca19b16bf4051bd6451545fdcb290be87c20e62903a76",
+    "segment.lua": "6b6646a805f5a9a2c18dff62d82a5e9ba0899f1d7c8d52f454520e2188289c4c",
+    "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout.txt": "c5d9fd2d20ca09f753d0a90c154f784a51161764420a174c0877f188fa029c4b",
+    "step_005.json": "895b05046ff2be64492a422bec8995ad7084b6c9c1ba0e5e03964e39da585fca",
+    "step_005.png": "7367786b03256168280f0f99346fbb2408292b71fa51ca796f302e016596a103",
+    "step_006.json": "c227bbafd7ea5922e80e6279b78eebabcc8d10ba009de283f8936bfe57f442d3",
+    "step_006.png": "9e7e31c0a922f9b979674b7fa9743a990600c00d156d051d52a1f3a281150d48",
+    "step_007.json": "b5b6eaecef82895bf7aa351ea94fc7cad3a6b7ac449f702c0d7e3612bd80a6e1",
+    "step_007.png": "4bb7cd264b2cbfcc789ccad1f104d674de25f010cd660d80e2248b66395db952",
+    "step_008.json": "27e691041356b769b10d934b9be2a02c23c7ac302a594c1037346a835c2bca33",
+    "step_008.png": "597a991229f31a19ae27d17f2ac1ff7bb0c941114f6b018f99382ef43551bc1c"
+  }
+}

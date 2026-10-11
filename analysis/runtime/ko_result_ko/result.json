@@ -1,0 +1,47 @@
+{
+  "scope": "resumed from a supplied savestate, then normal controller input only; no RAM written",
+  "load_state": "D:\\Games\\Kor Patch\\CLude\\록맨 에그제 3\\analysis\\runtime\\white_ko_result_user.mss",
+  "load_state_sha256": "6f527b4fac64df45746ae6a262cf8b4317c9d17c2b5ac06e341b691fa6cd1d21",
+  "rom_path": "D:\\Games\\KPatch\\CLude\\exe3\\runtime\\result_test.gba",
+  "rom_sha256": "56e3277588103f8ef314a81b5734fca42495a831ab2dac2f2431f8ba217e3749",
+  "emulator_path": "C:\\Users\\blari\\AppData\\Local\\emucap\\mesen2\\47801\\portable\\Mesen.exe",
+  "emulator_sha256": "af60a18859e3253f09c8fd32f6b1c04637efbd98780f1427dd94d4629474f640",
+  "audio_enabled": false,
+  "probe": "none",
+  "font_base": "0x867A978",
+  "font_end": "0x8682978",
+  "capture_pc": "0x0",
+  "trace_pc": [],
+  "trace_arg": "",
+  "watch_start": "0x0",
+  "watch_end": "0x0",
+  "command": [
+    "C:\\Users\\blari\\AppData\\Local\\emucap\\mesen2\\47801\\portable\\Mesen.exe",
+    "--testRunner",
+    "--noAudio",
+    "--enableStdout",
+    "--timeout=300",
+    "C:\\Users\\Public\\Documents\\ESTsoft\\CreatorTemp\\exe3-mesen-290f6vu8\\segment.lua",
+    "D:\\Games\\KPatch\\CLude\\exe3\\runtime\\result_test.gba"
+  ],
+  "actions": "none:1:30,none:1:40",
+  "total_frames": 72,
+  "return_code": 0,
+  "actions_total": 2,
+  "capture_steps": [
+    2
+  ],
+  "steps_expected": 1,
+  "steps_captured": 1,
+  "complete": true,
+  "artifacts": {
+    "checkpoint.mss": "992be9896a99b3e95b9ead91d2809495dffba577e9f2813f10c53a90fea4262f",
+    "complete.txt": "8722616204217eddb39e7df969e0698aed8e599ba62ed2de1ce49b03ade0fede",
+    "load.mss": "6f527b4fac64df45746ae6a262cf8b4317c9d17c2b5ac06e341b691fa6cd1d21",
+    "segment.lua": "253193005c9332cad67a5545374eb967199b3ba5646c537d6dc3b6ba3b7956eb",
+    "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout.txt": "22d81c2e1c2188a5026955bb5bb1add17ba76cf35a775cd2175ba789b3f6d8a1",
+    "step_002.json": "11916caf8a1f6c0292001fac6e7f45d0bf7ba3eae424fa0166700f1395d988e2",
+    "step_002.png": "406aecd118dea96c5eaf7f2c85ca0c2a7502964822935505b8108a9b6efe21a9"
+  }
+}

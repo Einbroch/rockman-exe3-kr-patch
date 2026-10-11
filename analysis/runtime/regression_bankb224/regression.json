@@ -1,0 +1,590 @@
+{
+  "rom_a": "poc\\output\\exe3_white_lowinv.gba",
+  "rom_a_sha256": "e1962997ff828b3cb44e380cdcf04dfe59b306d79b7f4c10b6b0812de07ce3c9",
+  "rom_b": "poc\\output\\exe3_white_base576.gba",
+  "rom_b_sha256": "07776e984b0b686a1a834bdfc0cf0313130a40595c52f5763328a52a41398217",
+  "emulator_sha256": "af60a18859e3253f09c8fd32f6b1c04637efbd98780f1427dd94d4629474f640",
+  "actions": "none:1:300,none:1:300,start:6:120,start:6:180,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,a:6:110,start:8:120,b:6:60,start:8:150,a:6:150,b:6:130,down:6:70,down:6:70,a:6:150,b:6:130,down:6:70,a:6:150,b:6:130,b:6:130,none:1:120",
+  "capture_steps": "4,12,20,26,29,30,32,33,34,36,37,39,40",
+  "capture_pc": "0x0",
+  "regions": [
+    "gbaExtWorkRam",
+    "gbaVideoRam",
+    "gbaPaletteRam",
+    "gbaSpriteRam",
+    "gbaIntWorkRam"
+  ],
+  "persistent_regions": [
+    "gbaExtWorkRam",
+    "gbaVideoRam",
+    "gbaPaletteRam",
+    "gbaSpriteRam"
+  ],
+  "mixed_regions": [
+    "gbaIntWorkRam"
+  ],
+  "timing_state_prefixes": [
+    "apu.",
+    "ppu.cycle",
+    "ppu.transform",
+    "cpu.cycleCount",
+    "cpu.pipeline.",
+    "cpu.irqRegs",
+    "cpu.r15",
+    "masterClock",
+    "memoryManager.masterClock",
+    "timer."
+  ],
+  "code_image_ranges": "",
+  "strict_regions": [
+    "gbaExtWorkRam",
+    "gbaPaletteRam",
+    "gbaSpriteRam"
+  ],
+  "self_check": {
+    "capture_points_a": 14,
+    "capture_points_b": 14,
+    "capture_points_compared": 14,
+    "points_identical": 14,
+    "points_differing": 0,
+    "missing_captures": [],
+    "differences": [],
+    "strict_regions": [
+      "gbaExtWorkRam",
+      "gbaVideoRam",
+      "gbaPaletteRam",
+      "gbaSpriteRam"
+    ],
+    "declared_region_differing_bytes": 0,
+    "persistent_differing_bytes": 0,
+    "mixed_bytes_outside_volatility_mask": 0,
+    "declared_code_image_ranges": [],
+    "code_image_differing_bytes": 0,
+    "non_timing_state_differences": 0,
+    "behavioural_verdict": "NO_BEHAVIOURAL_DIFFERENCE"
+  },
+  "self_check_passed": true,
+  "comparison": {
+    "capture_points_a": 14,
+    "capture_points_b": 14,
+    "capture_points_compared": 14,
+    "points_identical": 5,
+    "points_differing": 9,
+    "missing_captures": [],
+    "differences": [
+      {
+        "capture": "final",
+        "regions": [
+          {
+            "region": "gbaVideoRam",
+            "persistent": true,
+            "strict": false,
+            "differing_bytes": 3116,
+            "inside_declared_code_image": 0,
+            "outside_volatility_mask": 3116,
+            "outside_ranges": [
+              "0x6A21",
+              "0x6A23",
+              "0x6A24",
+              "0x6A27",
+              "0x6A29",
+              "0x6A2B",
+              "0x6A2D",
+              "0x6A2F",
+              "0x6A31",
+              "0x6A33",
+              "0x6A35",
+              "0x6A36"
+            ],
+            "ranges": [
+              "0x6A21..0x6A3B",
+              "0x6A4E..0x6A99",
+              "0x6AAD..0x6D7B",
+              "0x6D91..0x6DB9",
+              "0x6DD0..0x6DFB",
+              "0x6E11..0x6E79",
+              "0x6E91..0x6EBB",
+              "0x6ED1..0x6EFB",
+              "0x6F15..0x6F7B",
+              "0x6F91..0x6FBB",
+              "0x6FD0..0x6FF9",
+              "0x700E..0x703B"
+            ],
+            "range_count": 52,
+            "sha_a": "37b992f33560af8f",
+            "sha_b": "e5321257f06e6ec7"
+          }
+        ],
+        "state_keys": [
+          {
+            "key": "apu.square1.dutyPos",
+            "a": 3,
+            "b": 4,
+            "timing": true
+          }
+        ]
+      },
+      {
+        "capture": "step_030",
+        "regions": [
+          {
+            "region": "gbaVideoRam",
+            "persistent": true,
+            "strict": false,
+            "differing_bytes": 10907,
+            "inside_declared_code_image": 0,
+            "outside_volatility_mask": 10907,
+            "outside_ranges": [
+              "0x2800",
+              "0x2801",
+              "0x2802",
+              "0x2803",
+              "0x2804",
+              "0x2805",
+              "0x2806",
+              "0x2807",
+              "0x2808",
+              "0x2809",
+              "0x280A",
+              "0x280B"
+            ],
+            "ranges": [
+              "0x2800..0x2DDF",
+              "0x4800..0x51BF",
+              "0x51D1..0x59F0",
+              "0x5A06..0x5A39",
+              "0x5A4E..0x5B39",
+              "0x5B4A..0x5CFB",
+              "0x5D14..0x5D3B",
+              "0x5D50..0x5DBB",
+              "0x5DD0..0x5DFA",
+              "0x5E11..0x5E3B",
+              "0x5E50..0x5E7B",
+              "0x5E90..0x5EBB"
+            ],
+            "range_count": 108,
+            "sha_a": "591a095e870d18e4",
+            "sha_b": "c6497dd02d20fa51"
+          },
+          {
+            "region": "gbaIntWorkRam",
+            "persistent": false,
+            "strict": false,
+            "differing_bytes": 188,
+            "inside_declared_code_image": 0,
+            "outside_volatility_mask": 0,
+            "outside_ranges": [],
+            "ranges": [
+              "0x1114..0x112D",
+              "0x1154..0x116D",
+              "0x1194..0x11AD",
+              "0x11D4..0x11ED",
+              "0x1214..0x122D",
+              "0x1254..0x126D",
+              "0x1294..0x12AD",
+              "0x12D4..0x12ED",
+              "0x1314..0x132D",
+              "0x1354..0x136D",
+              "0x1394..0x13AD",
+              "0x13D4..0x13ED"
+            ],
+            "range_count": 14,
+            "sha_a": "db46eeb73e43586c",
+            "sha_b": "a7fb279007ba27ec"
+          }
+        ],
+        "state_keys": []
+      },
+      {
+        "capture": "step_032",
+        "regions": [
+          {
+            "region": "gbaVideoRam",
+            "persistent": true,
+            "strict": false,
+            "differing_bytes": 3116,
+            "inside_declared_code_image": 0,
+            "outside_volatility_mask": 3116,
+            "outside_ranges": [
+              "0x6A21",
+              "0x6A23",
+              "0x6A24",
+              "0x6A27",
+              "0x6A29",
+              "0x6A2B",
+              "0x6A2D",
+              "0x6A2F",
+              "0x6A31",
+              "0x6A33",
+              "0x6A35",
+              "0x6A36"
+            ],
+            "ranges": [
+              "0x6A21..0x6A3B",
+              "0x6A4E..0x6A99",
+              "0x6AAD..0x6D7B",
+              "0x6D91..0x6DB9",
+              "0x6DD0..0x6DFB",
+              "0x6E11..0x6E79",
+              "0x6E91..0x6EBB",
+              "0x6ED1..0x6EFB",
+              "0x6F15..0x6F7B",
+              "0x6F91..0x6FBB",
+              "0x6FD0..0x6FF9",
+              "0x700E..0x703B"
+            ],
+            "range_count": 52,
+            "sha_a": "b44b407a245490fe",
+            "sha_b": "7a1df3538d756134"
+          }
+        ],
+        "state_keys": []
+      },
+      {
+        "capture": "step_033",
+        "regions": [
+          {
+            "region": "gbaVideoRam",
+            "persistent": true,
+            "strict": false,
+            "differing_bytes": 3116,
+            "inside_declared_code_image": 0,
+            "outside_volatility_mask": 3116,
+            "outside_ranges": [
+              "0x6A21",
+              "0x6A23",
+              "0x6A24",
+              "0x6A27",
+              "0x6A29",
+              "0x6A2B",
+              "0x6A2D",
+              "0x6A2F",
+              "0x6A31",
+              "0x6A33",
+              "0x6A35",
+              "0x6A36"
+            ],
+            "ranges": [
+              "0x6A21..0x6A3B",
+              "0x6A4E..0x6A99",
+              "0x6AAD..0x6D7B",
+              "0x6D91..0x6DB9",
+              "0x6DD0..0x6DFB",
+              "0x6E11..0x6E79",
+              "0x6E91..0x6EBB",
+              "0x6ED1..0x6EFB",
+              "0x6F15..0x6F7B",
+              "0x6F91..0x6FBB",
+              "0x6FD0..0x6FF9",
+              "0x700E..0x703B"
+            ],
+            "range_count": 52,
+            "sha_a": "b44b407a245490fe",
+            "sha_b": "7a1df3538d756134"
+          }
+        ],
+        "state_keys": []
+      },
+      {
+        "capture": "step_034",
+        "regions": [
+          {
+            "region": "gbaVideoRam",
+            "persistent": true,
+            "strict": false,
+            "differing_bytes": 10817,
+            "inside_declared_code_image": 0,
+            "outside_volatility_mask": 10817,
+            "outside_ranges": [
+              "0x2800",
+              "0x2801",
+              "0x2802",
+              "0x2803",
+              "0x2804",
+              "0x2805",
+              "0x2806",
+              "0x2807",
+              "0x2808",
+              "0x2809",
+              "0x280A",
+              "0x280B"
+            ],
+            "ranges": [
+              "0x2800..0x2DDF",
+              "0x4800..0x51BF",
+              "0x51D1..0x59F0",
+              "0x5A06..0x5A39",
+              "0x5A4E..0x5B39",
+              "0x5B4A..0x5CFB",
+              "0x5D14..0x5D3B",
+              "0x5D50..0x5DBB",
+              "0x5DD0..0x5DFA",
+              "0x5E11..0x5E3B",
+              "0x5E50..0x5E7B",
+              "0x5E90..0x5EBB"
+            ],
+            "range_count": 108,
+            "sha_a": "3952e6358fd1bc8c",
+            "sha_b": "f6ed88a6c3eb9ebd"
+          },
+          {
+            "region": "gbaIntWorkRam",
+            "persistent": false,
+            "strict": false,
+            "differing_bytes": 98,
+            "inside_declared_code_image": 0,
+            "outside_volatility_mask": 0,
+            "outside_ranges": [],
+            "ranges": [
+              "0x111C..0x1125",
+              "0x115C..0x1177",
+              "0x119C..0x11AA",
+              "0x11DC..0x11EA",
+              "0x121C..0x122A",
+              "0x125C..0x126A",
+              "0x129C..0x12AE",
+              "0x12DC..0x12F7",
+              "0x131C..0x132A",
+              "0x135C..0x136A",
+              "0x139C..0x13AA",
+              "0x13DC..0x13EA"
+            ],
+            "range_count": 14,
+            "sha_a": "731a9c3d81f6b58c",
+            "sha_b": "665005767288e320"
+          }
+        ],
+        "state_keys": []
+      },
+      {
+        "capture": "step_036",
+        "regions": [
+          {
+            "region": "gbaVideoRam",
+            "persistent": true,
+            "strict": false,
+            "differing_bytes": 3116,
+            "inside_declared_code_image": 0,
+            "outside_volatility_mask": 3116,
+            "outside_ranges": [
+              "0x6A21",
+              "0x6A23",
+              "0x6A24",
+              "0x6A27",
+              "0x6A29",
+              "0x6A2B",
+              "0x6A2D",
+              "0x6A2F",
+              "0x6A31",
+              "0x6A33",
+              "0x6A35",
+              "0x6A36"
+            ],
+            "ranges": [
+              "0x6A21..0x6A3B",
+              "0x6A4E..0x6A99",
+              "0x6AAD..0x6D7B",
+              "0x6D91..0x6DB9",
+              "0x6DD0..0x6DFB",
+              "0x6E11..0x6E79",
+              "0x6E91..0x6EBB",
+              "0x6ED1..0x6EFB",
+              "0x6F15..0x6F7B",
+              "0x6F91..0x6FBB",
+              "0x6FD0..0x6FF9",
+              "0x700E..0x703B"
+            ],
+            "range_count": 52,
+            "sha_a": "4528e2d5e59a5c08",
+            "sha_b": "6edcf2d28c0a8b82"
+          }
+        ],
+        "state_keys": []
+      },
+      {
+        "capture": "step_037",
+        "regions": [
+          {
+            "region": "gbaVideoRam",
+            "persistent": true,
+            "strict": false,
+            "differing_bytes": 7908,
+            "inside_declared_code_image": 0,
+            "outside_volatility_mask": 7908,
+            "outside_ranges": [
+              "0x4AC0",
+              "0x4AC1",
+              "0x4AC2",
+              "0x4AC3",
+              "0x4AC4",
+              "0x4AC5",
+              "0x4AC6",
+              "0x4AC7",
+              "0x4AC8",
+              "0x4AC9",
+              "0x4ACA",
+              "0x4ACB"
+            ],
+            "ranges": [
+              "0x4AC0..0x4BFF",
+              "0x4EC0..0x51BF",
+              "0x51D1..0x59F0",
+              "0x5A06..0x5A39",
+              "0x5A4E..0x5B39",
+              "0x5B4A..0x5CFB",
+              "0x5D14..0x5D3B",
+              "0x5D50..0x5DBB",
+              "0x5DD0..0x5DFA",
+              "0x5E11..0x5E3B",
+              "0x5E50..0x5E7B",
+              "0x5E90..0x5EBB"
+            ],
+            "range_count": 94,
+            "sha_a": "1f1a006a68bb7563",
+            "sha_b": "9dd50f7b961adc75"
+          },
+          {
+            "region": "gbaIntWorkRam",
+            "persistent": false,
+            "strict": false,
+            "differing_bytes": 20,
+            "inside_declared_code_image": 0,
+            "outside_volatility_mask": 0,
+            "outside_ranges": [],
+            "ranges": [
+              "0x7A7C..0x7A8F"
+            ],
+            "range_count": 1,
+            "sha_a": "88bb99f8a034d338",
+            "sha_b": "f38242d46a73a1a6"
+          }
+        ],
+        "state_keys": [
+          {
+            "key": "apu.square1.dutyPos",
+            "a": 1,
+            "b": 2,
+            "timing": true
+          }
+        ]
+      },
+      {
+        "capture": "step_039",
+        "regions": [
+          {
+            "region": "gbaVideoRam",
+            "persistent": true,
+            "strict": false,
+            "differing_bytes": 3116,
+            "inside_declared_code_image": 0,
+            "outside_volatility_mask": 3116,
+            "outside_ranges": [
+              "0x6A21",
+              "0x6A23",
+              "0x6A24",
+              "0x6A27",
+              "0x6A29",
+              "0x6A2B",
+              "0x6A2D",
+              "0x6A2F",
+              "0x6A31",
+              "0x6A33",
+              "0x6A35",
+              "0x6A36"
+            ],
+            "ranges": [
+              "0x6A21..0x6A3B",
+              "0x6A4E..0x6A99",
+              "0x6AAD..0x6D7B",
+              "0x6D91..0x6DB9",
+              "0x6DD0..0x6DFB",
+              "0x6E11..0x6E79",
+              "0x6E91..0x6EBB",
+              "0x6ED1..0x6EFB",
+              "0x6F15..0x6F7B",
+              "0x6F91..0x6FBB",
+              "0x6FD0..0x6FF9",
+              "0x700E..0x703B"
+            ],
+            "range_count": 52,
+            "sha_a": "dfb73b693aac87f6",
+            "sha_b": "270cf87afd9b6c2d"
+          }
+        ],
+        "state_keys": [
+          {
+            "key": "apu.square1.dutyPos",
+            "a": 4,
+            "b": 5,
+            "timing": true
+          }
+        ]
+      },
+      {
+        "capture": "step_040",
+        "regions": [
+          {
+            "region": "gbaVideoRam",
+            "persistent": true,
+            "strict": false,
+            "differing_bytes": 3116,
+            "inside_declared_code_image": 0,
+            "outside_volatility_mask": 3116,
+            "outside_ranges": [
+              "0x6A21",
+              "0x6A23",
+              "0x6A24",
+              "0x6A27",
+              "0x6A29",
+              "0x6A2B",
+              "0x6A2D",
+              "0x6A2F",
+              "0x6A31",
+              "0x6A33",
+              "0x6A35",
+              "0x6A36"
+            ],
+            "ranges": [
+              "0x6A21..0x6A3B",
+              "0x6A4E..0x6A99",
+              "0x6AAD..0x6D7B",
+              "0x6D91..0x6DB9",
+              "0x6DD0..0x6DFB",
+              "0x6E11..0x6E79",
+              "0x6E91..0x6EBB",
+              "0x6ED1..0x6EFB",
+              "0x6F15..0x6F7B",
+              "0x6F91..0x6FBB",
+              "0x6FD0..0x6FF9",
+              "0x700E..0x703B"
+            ],
+            "range_count": 52,
+            "sha_a": "37b992f33560af8f",
+            "sha_b": "e5321257f06e6ec7"
+          }
+        ],
+        "state_keys": [
+          {
+            "key": "apu.square1.dutyPos",
+            "a": 3,
+            "b": 4,
+            "timing": true
+          }
+        ]
+      }
+    ],
+    "strict_regions": [
+      "gbaExtWorkRam",
+      "gbaPaletteRam",
+      "gbaSpriteRam"
+    ],
+    "declared_region_differing_bytes": 48328,
+    "persistent_differing_bytes": 0,
+    "mixed_bytes_outside_volatility_mask": 0,
+    "declared_code_image_ranges": [],
+    "code_image_differing_bytes": 0,
+    "non_timing_state_differences": 0,
+    "behavioural_verdict": "NO_BEHAVIOURAL_DIFFERENCE"
+  },
+  "verdict": "NO_BEHAVIOURAL_DIFFERENCE"
+}

@@ -1,0 +1,25 @@
+E6 char / trail / predicted index / occurrences in script
+  U+97F3 音  trail=0x00  index=485  count=0
+  U+5C5E 属  trail=0x01  index=486  count=84
+  U+6027 性  trail=0x02  index=487  count=84
+  U+6301 持  trail=0x03  index=488  count=0
+  U+52DD 勝  trail=0x04  index=489  count=6
+  U+8D64 赤  trail=0x05  index=490  count=0
+  U+72AC 犬  trail=0x06  index=491  count=3
+  U+98FC 飼  trail=0x07  index=492  count=3
+  U+8352 荒  trail=0x08  index=493  count=5
+  U+4E01 丁  trail=0x09  index=494  count=0
+  U+99D2 駒  trail=0x0A  index=495  count=5
+  U+5730 地  trail=0x0B  index=496  count=34
+  U+6240 所  trail=0x0C  index=497  count=2
+  U+660E 明  trail=0x0D  index=498  count=1
+  U+5207 切  trail=0x0E  index=499  count=0
+  U+6025 急  trail=0x0F  index=500  count=0
+  U+6728 木  trail=0x10  index=501  count=83
+  U+7121 無  trail=0x11  index=502  count=2
+  U+9AD8 高  trail=0x12  index=503  count=4
+  U+99C5 駅  trail=0x13  index=504  count=5
+  U+5E97 店  trail=0x14  index=505  count=0
+  U+4E0D 不  trail=0x15  index=506  count=5
+  U+7814 研  trail=0x18  index=509  count=4
+  U+7A76 究  trail=0x19  index=510  count=4

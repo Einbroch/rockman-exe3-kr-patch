@@ -1,0 +1,52 @@
+{
+  "scope": "normal controller input only; no RAM or progress injection",
+  "load_state": null,
+  "load_state_sha256": null,
+  "rom_path": "D:\\Games\\KPatch\\CLude\\exe3\\runtime\\white_ko.gba",
+  "rom_sha256": "6ef12f39b8a2ad600f47e4924b7ffade73de849846639f971fd7c04bb0ba33a3",
+  "emulator_path": "C:\\Users\\blari\\AppData\\Local\\emucap\\mesen2\\47801\\portable\\Mesen.exe",
+  "emulator_sha256": "af60a18859e3253f09c8fd32f6b1c04637efbd98780f1427dd94d4629474f640",
+  "audio_enabled": false,
+  "probe": "none",
+  "font_base": "0x867A978",
+  "font_end": "0x8682978",
+  "capture_pc": "0x0",
+  "trace_pc": [],
+  "trace_arg": "",
+  "watch_start": "0x0",
+  "watch_end": "0x0",
+  "command": [
+    "C:\\Users\\blari\\AppData\\Local\\emucap\\mesen2\\47801\\portable\\Mesen.exe",
+    "--testRunner",
+    "--noAudio",
+    "--enableStdout",
+    "--timeout=300",
+    "C:\\Users\\Public\\Documents\\ESTsoft\\CreatorTemp\\exe3-mesen-jph5n9ml\\segment.lua",
+    "D:\\Games\\KPatch\\CLude\\exe3\\runtime\\white_ko.gba"
+  ],
+  "actions": "none:1:300,none:1:300,start:6:120,start:6:180,none:1:60,a:6:90,none:1:150,right:12:16,r:6:100,none:1:240,start:8:150,none:1:60",
+  "total_frames": 1816,
+  "return_code": 0,
+  "actions_total": 12,
+  "capture_steps": [
+    10,
+    11,
+    12
+  ],
+  "steps_expected": 3,
+  "steps_captured": 3,
+  "complete": true,
+  "artifacts": {
+    "checkpoint.mss": "f8b69e3fd6fe47d20f3d22101f518dbb34b51e4b72449e7f4ab298e80252a951",
+    "complete.txt": "36c321ad538f860b4e2875eb52eb13c962ecbbf15e87ea091460277d622bda55",
+    "segment.lua": "205a9fdb41dcd7dd65df97d4ac652879095890cfa8990b7128388db3d6fe8c19",
+    "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout.txt": "407323f3784704309c502fed7a26a2cf7f2f6dfaecb0fac7e5f152b6710d175c",
+    "step_010.json": "df46db7a26bbd3c53886d9e0ffd363411a436ad9a1628c9724e29f39f6ea98f7",
+    "step_010.png": "67214bf7be90d3a007503183bc6a39c4a4522c128b23fe90e836a9e6d4dc1912",
+    "step_011.json": "a99e55b216d45e3373a8f50f613232589baffd18074d94e7b10cadbbbb8b030a",
+    "step_011.png": "67e198b6889292f96560acafe18e364c760ee6e153392a25796422841074d589",
+    "step_012.json": "f441ea942da5be2e2617c49b2c43e24ab8a73183415b4dfd0687e86366263646",
+    "step_012.png": "07b1ff3737cfc9d70ee86cbcc66ac1ba04248524407c5bffcd8a1f4943b3f501"
+  }
+}

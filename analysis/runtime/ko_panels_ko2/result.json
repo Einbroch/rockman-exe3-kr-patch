@@ -1,0 +1,50 @@
+{
+  "scope": "resumed from a supplied savestate, then normal controller input only; no RAM written",
+  "load_state": "D:\\Games\\Kor Patch\\CLude\\록맨 에그제 3\\analysis\\runtime\\white_ko_battle_user.mss",
+  "load_state_sha256": "8741bf158d9815fd5e8bed056ed045dd01292b34c0e60b651e4964c242fa3718",
+  "rom_path": "D:\\Games\\KPatch\\CLude\\exe3\\runtime\\panels_test.gba",
+  "rom_sha256": "948a7343ada5990cb9ef8afdad15e2d09d01df604de688ec902078d76c152c80",
+  "emulator_path": "C:\\Users\\blari\\AppData\\Local\\emucap\\mesen2\\47801\\portable\\Mesen.exe",
+  "emulator_sha256": "af60a18859e3253f09c8fd32f6b1c04637efbd98780f1427dd94d4629474f640",
+  "audio_enabled": false,
+  "probe": "none",
+  "font_base": "0x867A978",
+  "font_end": "0x8682978",
+  "capture_pc": "0x0",
+  "trace_pc": [],
+  "trace_arg": "",
+  "watch_start": "0x0",
+  "watch_end": "0x0",
+  "command": [
+    "C:\\Users\\blari\\AppData\\Local\\emucap\\mesen2\\47801\\portable\\Mesen.exe",
+    "--testRunner",
+    "--noAudio",
+    "--enableStdout",
+    "--timeout=300",
+    "C:\\Users\\Public\\Documents\\ESTsoft\\CreatorTemp\\exe3-mesen-ggfzhr83\\segment.lua",
+    "D:\\Games\\KPatch\\CLude\\exe3\\runtime\\panels_test.gba"
+  ],
+  "actions": "none:1:30,a:6:25,right:6:18,right:6:18,right:6:18,right:6:18,right:6:18,none:1:30,down:6:25,none:1:40",
+  "total_frames": 285,
+  "return_code": 0,
+  "actions_total": 10,
+  "capture_steps": [
+    8,
+    10
+  ],
+  "steps_expected": 2,
+  "steps_captured": 2,
+  "complete": true,
+  "artifacts": {
+    "checkpoint.mss": "0f416be39625fdf298dda6c40f910909d2f2625ec232f35d5b96f5f79f70c476",
+    "complete.txt": "a0d177b4967a6d99f4ff117defe1c0d23d4e78ca4630febcb948ee9e4520eff3",
+    "load.mss": "8741bf158d9815fd5e8bed056ed045dd01292b34c0e60b651e4964c242fa3718",
+    "segment.lua": "2fe5234cb23cb8b76eebc1590cc1b023d0d988241833350360c84108d0e5247b",
+    "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout.txt": "890461317f76d21dc529ef3da96694ebca265da43da14dbeb34eb406fc3e8455",
+    "step_008.json": "c8da4d597c565d621ef53e5e681e9f9cede0ab1104f3bfeaade6418544cc413f",
+    "step_008.png": "1e8b602977f199e13f4fb594c87388bc2a355391ef4abf1c8b7a847a1583d6fa",
+    "step_010.json": "a4451f0cd5665b72e022b837d99eda4e8b7251c0f199f1e6fd691553f093b998",
+    "step_010.png": "c59c3202ee97a32ba9b1faacbe5bc80909c8604526bc48f7e56bef1701d36cbd"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "label": "EXE3 Black no-change round-trip",
+  "rom_a": "Battle Network Rockman EXE 3 - Black (Japan) (Rev 1).gba",
+  "rom_a_sha256": "f35f6b8a03049e4f23f8cc8c814a846bb5846b21fb8ee24ef40596a9d7554a49",
+  "rom_a_size": 8388608,
+  "rom_b": "rt_black.gba",
+  "rom_b_sha256": "526a17b2f007fcf0c8aa3f7878ec98cd655ee42cdf530df9dacf75f123cc516a",
+  "rom_b_size": 8644588,
+  "rows_a": 498,
+  "rows_b": 498,
+  "matched": 498,
+  "payload_identical": 498,
+  "payload_differs": [],
+  "unmatched_a": [],
+  "unmatched_b": [],
+  "relocated": 120,
+  "in_place": 378,
+  "stored_size_delta_total": 238,
+  "payload_bytes_total": 888561,
+  "decode_errors": [],
+  "verdict": "PAYLOAD_EQUIVALENT"
+}

@@ -1,0 +1,80 @@
+{
+  "question": "Can EXE3's glyph code space be widened past 741 records by teaching the text engine a third two-byte lead byte?",
+  "verdict": "YES - demonstrated on screen",
+  "rom": {
+    "source": "Battle Network Rockman EXE 3 (Japan) (Rev 1).gba",
+    "source_sha256": "416aa3d4be363fa3032343c754c924c4d367735dafb5b9158bb2ec234458d2f4",
+    "probe_build": "poc/output/exe3_white_third_lead_probe.gba",
+    "probe_sha256": "af6a85db82c3f08608d627d92f3fda125f4b18c8dac86b9a0b1acbb2dfa611d1",
+    "probe_size": 8676024,
+    "code_only_build": "poc/output/exe3_white_third_lead_codeonly.gba",
+    "code_only_sha256": "b671512a63e8c6b9bf9ae394edbfc6d6deee722df7daa8698aec247250ef4534"
+  },
+  "design": {
+    "new_lead_byte": "0xC5",
+    "why_that_byte": "one of only eight single-byte codes whose character never appears anywhere in the 498 extracted archives, so no existing text can be misread as a two-byte sequence. Its table entry (an obsolete kana) is removed and replaced with the new pairs.",
+    "index_formula": "index = 0xE5 + delta*256 + trail, with delta 0 for E5, 1 for E6, and a chosen constant for the new lead",
+    "delta_used": 113,
+    "new_bank_first_index": 29157,
+    "new_bank_offset": "0x8422B8",
+    "new_bank_records": 256,
+    "why_a_large_delta": "the delta chooses where the new bank sits, so it can be placed past the end of the ROM and neither the existing glyph banks nor the message archives have to move",
+    "space_for_the_patch": "none was taken from elsewhere in the ROM. The engine's E5 and E6 handlers were near-identical 14- and 16-byte blocks differing only in the constant added to the trail byte; merged into one 32-byte handler parameterised by delta they fit in the 38 bytes the two occupied. The dispatch collapses from two equality tests to one signed compare, because control only reaches it when the byte is already known to be below the 0xE7 control-code boundary, so `>= 0xE5` selects exactly E5 and E6. That frees 4 bytes for the new lead's test."
+  },
+  "patched_sites": [
+    {
+      "address": "0x08026A1E",
+      "role": "dispatch",
+      "before": "cmp r1,#0xE5 / beq E5handler / cmp r1,#0xE6 / beq E6handler",
+      "after": "cmp r1,#0xE5 / bge handler / cmp r1,#0xC5 / beq handler"
+    },
+    {
+      "address": "0x08026A34",
+      "role": "merged two-byte handler, replaces both old handlers",
+      "after": "movs r2,#113 ; cmp r1,#0xE5 ; blt +2 ; adds r2,r1,#0 ; subs r2,#0xE5 ; lsls r2,r2,#8 ; ldrb r1,[r4,#1] ; adds r1,r1,r2 ; adds r1,#0xE5 ; bl draw ; bl advance ; adds r4,#2 ; movs r0,#0 ; b loop_tail ; nop x3"
+    },
+    {
+      "address": "0x08026AAC",
+      "role": "advance-only loop, recognises a two-byte sequence to skip 2",
+      "before": "cmp r1,#0xE5 / beq skip2 / cmp r1,#0xE6 / beq skip2",
+      "after": "cmp r1,#0xE5 / bge skip2 / cmp r1,#0xC5 / beq skip2"
+    }
+  ],
+  "safety_checks": [
+    "the only branches into the rewritten handler region are the two dispatch branches being replaced, and no ROM word points into it (checked over the enclosing function and the whole ROM)",
+    "each patch site was applied only after its exact original bytes matched",
+    "the patched bytes were disassembled and the listing recorded in the build manifest",
+    "r2 is clobbered by the merged handler; it is dead at that point - the loop tail at 0x08026A62 writes r2 before reading it, and both callees (draw at 0x08026B1C, advance at 0x08026C64) write r2/r0 before any read",
+    "the arithmetic is exactly equivalent for the old leads: delta 0 gives trail+0xE5 and delta 1 gives trail+0x1E5, matching the original adds sequences"
+  ],
+  "runtime_evidence": {
+    "screen": "analysis/runtime/zoom_third_lead_all4.png",
+    "line": "새로운 200X年地・・・",
+    "paths_exercised_on_one_screen": {
+      "new_lead_0xC5": "새 로 운 -> indices 29157, 29158, 29159 in the appended bank",
+      "single_byte": "2 0 0 X and the three middle dots",
+      "lead_E5": "year kanji, E5 B3 -> index 408",
+      "lead_E6": "earth kanji, E6 0B -> index 496"
+    },
+    "note": "an E6 character does not occur anywhere in the opening archive, so one was added to the probe line specifically to exercise that path"
+  },
+  "regression_status": {
+    "method_attempted": "pixel-compare a code-patch-only build against the original over a 20-step run",
+    "result": "INCONCLUSIVE",
+    "reason": "the harness is not frame-deterministic. Two runs of the *same* unmodified ROM differ at 6 of 20 steps, in animating regions (the advance arrow, the title logo, a mugshot). The code-only build differed at 7 steps, 6 of which are in that noise set. Pixel equality is not a usable gate at this resolution.",
+    "what_is_actually_established": "the merged handler renders E5 and E6 characters correctly on the one screen where both were checked, and its arithmetic is equivalent to the original by inspection. A whole-game regression has not been run."
+  },
+  "capacity": {
+    "before": 741,
+    "after_one_new_lead": 997,
+    "with_two_new_leads": 1253,
+    "demand_reference": "EXE2's Korean translation used 1,138 distinct syllables over 363,213 Hangul characters",
+    "string_coverage_estimate": "at 997 slots roughly 98% of EXE2-corpus strings need no rewrite, versus 88% at 741; two new leads would cover the whole EXE2 corpus",
+    "second_lead_candidate": "0xC6, the other obsolete kana, also never used in the script. Whether both fit in the remaining patch space is not yet worked out - the merged handler used 32 of the 38 available bytes and the dispatch used all 8."
+  },
+  "scope_and_limits": [
+    "Only the dialogue engine's two recognition points are patched. The other three decoders (0x082366A6, 0x0823718E, 0x08237596) still do not know the new lead. Text carrying it must not reach them until they are patched too, or the stream will desynchronise - the EXE2 failure mode.",
+    "The tilemap writers store index*2 and index*2+1 as tile numbers. An index of 29157 would be absurd there, so those routines need a different arrangement, not just the same dispatch edit.",
+    "The probe ROM is a local diagnostic build. It is not a translation and is not for distribution."
+  ]
+}
