@@ -1,0 +1,40 @@
+{
+  "purpose": "map text archives larger than the EWRAM buffer kept in ROM",
+  "variant": "white",
+  "buffer": "0x02038800",
+  "budget": 14336,
+  "table_words": 77,
+  "largest_before": 16251,
+  "largest_after": 13964,
+  "moved": [
+    {
+      "archive": "0x841174",
+      "decompressed": 15856,
+      "over_budget_by": 1520,
+      "rom_copy": "0x088E5A40",
+      "stub": "0x088E9830",
+      "table_words": [
+        "0x08028A24"
+      ]
+    },
+    {
+      "archive": "0x84367C",
+      "decompressed": 16251,
+      "over_budget_by": 1915,
+      "rom_copy": "0x088E9840",
+      "stub": "0x088ED7BC",
+      "table_words": [
+        "0x080267CC"
+      ]
+    }
+  ],
+  "hooks": {
+    "start_script": "0x08026898",
+    "print_string": "0x0802884E"
+  },
+  "trampolines": {
+    "start_script": "0x088ED7CC",
+    "print_string": "0x088ED7FC"
+  },
+  "output_sha256": "fb8b4db6c1b42f2873250b55bac6e6b47f0a072168756fdbce1ce89f8b17fa16"
+}

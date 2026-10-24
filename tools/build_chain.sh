@@ -178,6 +178,16 @@ echo "== 12. redraw the FOLDER EDIT sort menu =="
 python tools/redraw_sort_menu.py   --rom "${OUT}_final.gba" --out "${OUT}_sort.gba"   --variant "$VARIANT"   --bdf "D:/Games/Kor Patch/CLude/폰트/Galmuri-v2.24.29/Galmuri9.bdf"   --manifest "analysis/exe3_sort_menu_$VARIANT.json"
 mv -f "${OUT}_sort.gba" "${OUT}_final.gba"
 
+echo "== 13. keep oversized map text in ROM =="
+# Map text is LZ77-decompressed into EWRAM 0x02038800 and 0x0203C000 holds
+# live data, so an area archive may decompress to 14,336 bytes at most.  Two
+# translated ones (Yoka town and its later variant) do not fit; past the end
+# they overwrite 0x0203C000 and My Boy! shows a black screen with music.
+# Mesen does not show it.  This keeps those two in ROM behind a stub and
+# fails the build if anything the loader reaches still overflows.
+python tools/area_text_rom_residency.py   --rom "${OUT}_final.gba" --out "${OUT}_area.gba"   --manifest "analysis/exe3_area_text_$VARIANT.json"
+mv -f "${OUT}_area.gba" "${OUT}_final.gba"
+
 echo
 echo "built ${OUT}_final.gba"
 python - "$OUT" <<'PY'
