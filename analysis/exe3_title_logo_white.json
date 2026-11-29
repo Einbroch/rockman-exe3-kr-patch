@@ -1,0 +1,23 @@
+{
+  "purpose": "title logo replaced with the user's HD Korean logo",
+  "variant": "white",
+  "art": "art\\logo_hd\\exe3_white.png",
+  "art_sha256": "1e02d6223a8cf522bee5a6efb2df0db8b587609f3fc6b28eacbdd888571c09c6",
+  "box": [
+    4,
+    16,
+    236,
+    135
+  ],
+  "scaled": [
+    232,
+    119
+  ],
+  "colours_allowed": 196,
+  "hole_pixels": 1944,
+  "tiles_before": 449,
+  "tiles_after": 383,
+  "blob": "0x088ED830",
+  "blob_bytes": 13252,
+  "map": "0x087FE68C"
+}

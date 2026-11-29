@@ -188,6 +188,13 @@ echo "== 13. keep oversized map text in ROM =="
 python tools/area_text_rom_residency.py   --rom "${OUT}_final.gba" --out "${OUT}_area.gba"   --manifest "analysis/exe3_area_text_$VARIANT.json"
 mv -f "${OUT}_area.gba" "${OUT}_final.gba"
 
+echo "== 14. title logo =="
+# The user's HD Korean logo (art/logo_hd/exe3_<variant>.png), composited into
+# BG2 of the title screen over the layer's own background and re-tiled into
+# the 456 tiles VRAM leaves free.  Palette is the game's own (Mesen dump).
+python tools/redraw_title_logo.py   --rom "${OUT}_final.gba" --out "${OUT}_logo.gba"   --manifest "analysis/exe3_title_logo_$VARIANT.json"
+mv -f "${OUT}_logo.gba" "${OUT}_final.gba"
+
 echo
 echo "built ${OUT}_final.gba"
 python - "$OUT" <<'PY'
